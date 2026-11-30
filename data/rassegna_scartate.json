@@ -1,7 +1,169 @@
 {
-  "aggiornato": "2026-11-30T09:52:14.060429+00:00",
-  "totale": 43,
+  "aggiornato": "2026-11-30T23:10:40.378991+00:00",
+  "totale": 49,
   "articoli": [
+    {
+      "id": "14b4f9f930",
+      "titolo": "Valencia, l'esultanza di Hugo Duro fa discutere: il gesto al tecnico Aguirre era una \"promessa\"",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/valencia-esultanza-hugo-duro-discutere-gesto-tecnico-aguirre-promessa-2299219",
+      "estratto": "Una scena curiosa ha animato il pareggio tra Valencia e Osasuna in Liga.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T22:56:00+00:00"
+    },
+    {
+      "id": "39d9592b82",
+      "titolo": "Tragedia tra gli studenti in vacanza: giovane promessa dello sport di 18 anni annega mentre festeggia la fine della scuola superiore",
+      "url": "https://www.dailymail.com/sport/football/article-16334151/Schoolies-tragedy-rising-sports-star-18-drowns-death-celebrating-finishing-Year-12.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Un adolescente è morto in una tragedia durante le vacanze scolastiche.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T22:16:52+00:00"
+    },
+    {
+      "id": "beb1877ef9",
+      "titolo": "McPake convinto che gli Hearts abbiano le carte in regola per fare un ulteriore passo avanti nella corsa al titolo di questa stagione",
+      "url": "https://www.dailymail.com/sport/football/article-16333975/McPake-adamant-Hearts-takes-one-step-seasons-title-race.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "L'esterno degli Hearts Josh McPake crede che lui e i suoi compagni di squadra abbiano la qualità necessaria per fare un ulteriore passo avanti in questa stagione e vincere il titolo della Premiership.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T22:09:25+00:00"
+    },
+    {
+      "id": "ea8c0382cf",
+      "titolo": "Dean Henderson guida una riunione di CRISI nello spogliatoio del Crystal Palace nel tentativo di invertire la rotta disastrosa - mentre una stagione da incubo prende un'altra brutta piega",
+      "url": "https://www.dailymail.com/sport/football/article-16333973/Dean-Henderson-leads-Crystal-Palace-squad-CRISIS-talks-attempt-turn-dismal-form-miserable-season-takes-turn.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "BOBBY MANZI: Dean Henderson ha guidato lunedì una riunione di crisi riservata ai soli giocatori al Crystal Palace nel tentativo di risollevare la disastrosa situazione di forma della squadra.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T22:04:53+00:00"
+    },
+    {
+      "id": "f6100b4767",
+      "titolo": "Dietro le quinte del lavoro del Chelsea per battere la concorrenza sui calci piazzati: come lo staff ha convinto Morgan Rogers sul piano per Jordan Henderson, i dati difensivi da sistemare e la battaglia con il loro ex analista",
+      "url": "https://www.dailymail.com/sport/football/article-16332935/Inside-Chelsea-efforts-outsmart-rivals-set-pieces-Morgan-Rogers-Jordan-Henderson-defensive-numbers-needing-fixing-battle-former-analyst.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Austin MacPhee è ora responsabile dei calci piazzati del Chelsea e si avvale di analisti che gli forniscono informazioni, tra cui uno dedicato esclusivamente allo studio delle situazioni da fermo.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T21:57:06+00:00"
+    },
+    {
+      "id": "51e87c6220",
+      "titolo": "La Ct della Scozia Melissa Andreatta è convinta di poter battere la Svezia nella finale playoff dei Mondiali",
+      "url": "https://www.dailymail.com/sport/football/article-16333851/Scotland-boss-Melissa-Andreatta-believes-stun-Sweden-World-Cup-playoff-final.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "La commissaria tecnica della Scozia Melissa Andreatta ritiene che i recenti progressi abbiano generato la consapevolezza di poter sovvertire i pronostici nella finale dei playoff per la Coppa del Mondo femminile contro la Svezia.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T21:41:23+00:00"
+    },
+    {
+      "id": "19579bfa52",
+      "titolo": "Il dirigente del Celtic Michael Nicholson difende Dermot Desmond in vista di un'assemblea degli azionisti infuocata",
+      "url": "https://www.dailymail.com/sport/football/article-16333991/Celtic-chief-Michael-Nicholson-leaps-Dermot-Desmonds-defence-club-prepare-fiery-AGM.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "L'amministratore delegato del Celtic Michael Nicholson ha preso le difese di Dermot Desmond con convinzione, ribadendo che l'azionista di maggioranza del club non esercita alcuna 'indebita influenza'.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T20:12:31+00:00"
+    },
+    {
+      "id": "d8f634f204",
+      "titolo": "Martin O'Neill non può più indorare la pillola... Il Celtic ha perso la vetta ed è in aperto conflitto con la tifoseria",
+      "url": "https://www.dailymail.com/sport/football/article-16333497/Martin-ONeill-no-longer-spin-Celtic-table-war-fanbase.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "In una stagione che continua a toccare nuovi fondi, Martin O'Neill ha dovuto trascorrere molto tempo a spegnere incendi e a inventare giustificazioni più di un addetto stampa governativo.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T19:01:09+00:00"
+    },
+    {
+      "id": "a7715fcf25",
+      "titolo": "La promozione del West Ham a rischio: il capitano Jarrod Bowen 'fuori per due o tre mesi' dopo aver lasciato lo stadio con uno stivale ortopedico",
+      "url": "https://www.dailymail.com/sport/football/article-16332853/West-Hams-promotion-bid-disarray-captain-Jarrod-Bowen-ruled-two-three-months-leaving-stadium-protective-boot.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Le speranze di promozione del West Ham sono in frantumi dopo che il club ha confermato che il suo trascinatore e capitano Jarrod Bowen dovrà stare fermo per due o tre mesi a causa di un infortunio alla parte bassa della gamba.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T18:37:36+00:00"
+    },
+    {
+      "id": "0220048a5f",
+      "titolo": "L'ANALISI: Come il Bournemouth è diventata la squadra più in forma d'Europa - Le geniali modifiche di Marco Rose all'idea di Andoni Iraola, perché Marcus Tavernier merita la chiamata dell'Inghilterra e la prova che la striscia positiva dei Cherries non è un caso",
+      "url": "https://www.dailymail.com/sport/football/article-16332725/bournemouth-marco-rose-tavernier-champions-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Non si tratta solo di un momento favorevole. Molte squadre infilano una buona serie grazie a un pizzico di fortuna, ma questo Bournemouth sta letteralmente demolendo gli avversari.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T17:15:59+00:00"
+    },
+    {
+      "id": "3f7031d390",
+      "titolo": "Il fallo di mano di Viktor Gyokeres era un rigore netto. Ufficiali di gara confusi dai loro stessi processi decisionali, lasciando il calcio in attesa dell'ennesima richiesta di scuse, scrive OLIVER HOLT",
+      "url": "https://www.dailymail.com/sport/football/article-16331225/Viktor-Gyokeres-handball-obvious-penalty-Dithering-officials-confused-decision-processes-leaving-football-waiting-apology-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "OLIVER HOLT: La sfida tra Arsenal e Manchester City è stata decisa da una scelta arbitrale tanto incomprensibile quanto infuriante.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T16:33:28+00:00"
+    },
+    {
+      "id": "2d9b310e63",
+      "titolo": "Il Crystal Palace doveva ascoltare Oliver Glasner: la retrocessione in Championship sembra scritta dopo la disastrosa sconfitta interna per 3-2 contro l'Hull, mentre l'investimento da 75 milioni per gli attaccanti si rivela un flop, scrive BOBBY MANZI",
+      "url": "https://www.dailymail.com/sport/football/article-16324593/Crystal-Palace-Hull-City-Thomas-Frank.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "BOBBY MANZI A SELHURST PARK: Il Palace è destinato alla Championship. In tre partite contro le squadre neopromosse.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T16:19:55+00:00"
+    },
+    {
+      "id": "424c5c0f44",
+      "titolo": "Will Still si confida sulla \"terribile\" battaglia di salute della fidanzata e presentatrice di Sky Sports Emma Saunders - mentre l'ex tecnico del Southampton ammette che avrebbe dovuto prendersi una pausa dalla gestione tecnica",
+      "url": "https://www.dailymail.com/sport/football/article-16332169/Will-Sky-Sports-presenter-girlfriend-Emma-Saunders-health-battle-former-Southampton-taken-break-management.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "La coppia ha parlato della battaglia di Saunders contro la malattia in un'intervista rilasciata a Ligue 1+, con Still tornato in Francia per assumere la guida dell'Auxerre la scorsa estate.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T16:13:18+00:00"
+    },
+    {
+      "id": "10a5451723",
+      "titolo": "Tragedia per il portiere dell'Algeria: morta la figlia di soli 3 giorni",
+      "url": "https://www.corrieredellosport.it/news/calcio/2026/11/30-152952252/tragedia_per_il_portiere_dell_algeria_morta_la_figlia_di_soli_3_giorni/",
+      "estratto": "Il doloroso annuncio di Alexis Guendouz è arrivato sui social",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T14:36:10+00:00"
+    },
+    {
+      "id": "019417e3bc",
+      "titolo": "L'avventura del Troon in Scottish Cup mette in ombra il golf per un giorno... e oscura persino Pelé!",
+      "url": "https://www.dailymail.com/sport/football/article-16330735/Troons-Scottish-Cup-adventure-trumps-golf-day-puts-Pele-shade.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Non si tratta di pittura con i numeri, quindi i dati non possono catturare appieno le scene viste a Portland Park, ma offrono un'indicazione di quanto accaduto in un angolo di Troon sabato.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T14:15:02+00:00"
+    },
+    {
+      "id": "0146395057",
+      "titolo": "Il VAR preso in giro dalla sicurezza aeroportuale per la 'posizione naturale' di Viktor Gyökeres",
+      "url": "https://www.espn.com/soccer/story/_/id/50644509/viktor-gyokeres-var-arsenal-man-city-airport",
+      "estratto": "Un aeroporto ha preso in giro la decisione del VAR di non punire un presunto fallo di mano di Viktor Gyökeres contro il Manchester City pubblicando l'immagine virale di uno scanner di sicurezza.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T14:04:23+00:00"
+    },
+    {
+      "id": "5787fdb500",
+      "titolo": "Ronnie O'Sullivan si confessa sui problemi di salute mentale 'maledettamente orribili' e ammette che è un 'miracolo' se gioca ancora a snooker a 50 anni: 'Negli ultimi tre anni è stato un inferno'",
+      "url": "https://www.dailymail.com/sport/football/article-16332239/Ronnie-OSullivan-horrible-mental-health-struggles-miracle-playing-snooker-50.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Il sette volte campione del mondo, considerato da molti il più grande giocatore di snooker di tutti i tempi, ha ammesso che la sua crisi di rendimento ha inciso sulla sua salute mentale.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T12:41:02+00:00"
+    },
+    {
+      "id": "5c3ff3198b",
+      "titolo": "Bradley Barcola è un povero bambino sperduto da 123 milioni di sterline, Mauricio Pochettino dovrebbe preferire Karl Darlow a Senne Lammens, il nuovo opinionista TV rivelazione - e il problema più grande della Premier League: IAN LADYMAN sul mio fine settimana di calcio",
+      "url": "https://www.dailymail.com/sport/football/article-16332531/bradley-barcola-mauricio-pochettino-premier-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "IAN LADYMAN: Non fatevi ingannare nel pensare che questo sia stato un fine settimana negativo per la Premier League. Nella sede della Premier a Paddington non la vedono affatto così.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-11-30T12:07:58+00:00"
+    },
     {
       "id": "514fefca79",
       "titolo": "L'entourage di Ismaila Sarr è furioso con la CAF, ma meritava la nomination come giocatore dell'anno?",
@@ -12,15 +174,6 @@
       "pubblicato": "2026-11-30T09:20:24+00:00"
     },
     {
-      "id": "2d9b310e63",
-      "titolo": "Il Crystal Palace doveva ascoltare Oliver Glasner: la retrocessione in Championship sembra scritta dopo la disastrosa sconfitta interna per 3-2 contro l'Hull, mentre l'investimento da 75 milioni per gli attaccanti si rivela un flop, scrive BOBBY MANZI",
-      "url": "https://www.dailymail.com/sport/football/article-16324593/Crystal-Palace-Hull-City-Thomas-Frank.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "BOBBY MANZI A SELHURST PARK: Il Palace è destinato alla Championship. In tre partite contro le squadre neopromosse.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-30T09:14:52+00:00"
-    },
-    {
       "id": "b7efc61d70",
       "titolo": "L'Arsenal ha bisogno di comprare un attaccante a gennaio?",
       "url": "https://www.espn.com/video/clip/_/id/50642879/do-arsenal-need-sign-striker-january",
@@ -28,15 +181,6 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "pubblicato": "2026-11-30T08:38:33+00:00"
-    },
-    {
-      "id": "3f7031d390",
-      "titolo": "Il fallo di mano di Viktor Gyokeres era un rigore netto. Ufficiali di gara confusi dai loro stessi processi decisionali, lasciando il calcio in attesa dell'ennesima richiesta di scuse, scrive OLIVER HOLT",
-      "url": "https://www.dailymail.com/sport/football/article-16331225/Viktor-Gyokeres-handball-obvious-penalty-Dithering-officials-confused-decision-processes-leaving-football-waiting-apology-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "OLIVER HOLT: La sfida tra Arsenal e Manchester City è stata decisa da una scelta arbitrale tanto incomprensibile quanto infuriante.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-30T07:10:19+00:00"
     },
     {
       "id": "9fa3796680",
@@ -100,24 +244,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-11-29T17:54:49+00:00"
-    },
-    {
-      "id": "019417e3bc",
-      "titolo": "L'avventura del Troon in Scottish Cup mette in ombra il golf per un giorno... e oscura persino Pelé!",
-      "url": "https://www.dailymail.com/sport/football/article-16330735/Troons-Scottish-Cup-adventure-trumps-golf-day-puts-Pele-shade.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Non si tratta di pittura con i numeri, quindi i dati non possono catturare appieno le scene viste a Portland Park, ma offrono un'indicazione di quanto accaduto in un angolo di Troon sabato.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-29T17:49:17+00:00"
-    },
-    {
-      "id": "cb8410021f",
-      "titolo": "Il Crystal Palace resta fanalino di coda dopo il trionfo dell'Hull a Londra che vale la seconda vittoria consecutiva",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879230",
-      "estratto": "L'Hull ha ottenuto la sua seconda vittoria consecutiva in Premier League imponendosi per 3-2 in casa del Crystal Palace, fanalino di coda del torneo, a Selhurst Park.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-11-29T16:36:29+00:00"
     },
     {
       "id": "b86e8bcabd",
@@ -316,78 +442,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-11-28T11:33:52+00:00"
-    },
-    {
-      "id": "f1c4101bc2",
-      "titolo": "Kasper Hogh, l'enigma da 11 milioni di sterline: finché il Celtic non potrà limitare i danni con l'attaccante fuori sintonia, Martin O'Neill avrà un problema da risolvere",
-      "url": "https://www.dailymail.com/sport/football/article-16327281/kasper-hogh-celtic-martin-oneill-europa-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Sul sito web di Pluto Data Analytics, ai potenziali clienti viene offerto un assaggio di ciò che possono aspettarsi se intraprendono una collaborazione con la società con sede a Londra.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-27T22:47:27+00:00"
-    },
-    {
-      "id": "97a054fda4",
-      "titolo": "Ha assaporato i trofei, ha snobbato i 49ers e ha spinto Derek McInnes sulla strada del successo in panchina... ma tutto ciò che l'ex presidente del St Johnstone Geoff Brown voleva era rendere orgogliosa la gente di Perth",
-      "url": "https://www.dailymail.com/sport/football/article-16325157/Hes-savoured-silverware-snubbed-49ers-set-Derek-McInnes-path-managerial-success-former-St-Johnstone-chairman-Geoff-Brown-wanted-make-people-Perth-proud.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il fanciullo è padre dell'uomo.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-27T22:32:27+00:00"
-    },
-    {
-      "id": "50a3be132a",
-      "titolo": "L'anteprima: la Scottish Cup è il banco di prova perfetto per il Clydebank e le altre, mentre un gruppo di club della Lowland League cerca di lasciare il segno",
-      "url": "https://www.dailymail.com/sport/football/article-16327535/scottish-cup-clydebank-livingston-raith-rovers-troon-ross-county-brora-rangers-morton.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Se il Clydebank non sta attento, avere la meglio su squadre della SPFL diventerà presto un'aspettativa piuttosto che una speranza.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-27T21:44:57+00:00"
-    },
-    {
-      "id": "e886a21852",
-      "titolo": "Le scelte di formazione di Martin O'Neill in Europa League dicono tutto sulla palese mancanza di ambizione del Celtic",
-      "url": "https://www.dailymail.com/sport/football/article-16327299/Martin-ONeill-playing-reserve-teams-Europe-says-Celtics-glaring-lack-ambition.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Ross Desmond ha iniziato durante la tragicomica assemblea degli azionisti del Celtic della scorsa stagione, ammettendo più o meno che le finanze impongono di alzare bandiera bianca quando si cerca di competere in Europa.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-27T21:44:39+00:00"
-    },
-    {
-      "id": "6b400448f4",
-      "titolo": "Dai giovani al calcio femminile fino alla Nazionale, come si può pensare di affidarsi al duo della SFA Maxwell e Mulholland per fare progressi?",
-      "url": "https://www.dailymail.com/sport/football/article-16327233/From-youth-football-womens-game-national-team-SFA-duo-Maxwell-Mulholland-possibly-trusted-things-forward.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Con il tanto strombazzato piano della SFA per garantire più spazio in campo ai giovani ormai finito in un fosso lungo la M74, era difficile non abbozzare un sorriso amaro sentendo parlare di nuove proposte per il nuovo anno.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-27T20:30:46+00:00"
-    },
-    {
-      "id": "5ef09e47ea",
-      "titolo": "Colin Farrell trattiene le lacrime dopo aver ricevuto in dono un \"cimelio di famiglia\" appartenuto al defunto padre e allo zio, entrambi stelle del calcio",
-      "url": "https://www.dailymail.com/sport/football/article-16326521/Colin-Farrell-fights-tears-receiving-family-heirloom-gift-late-football-star-father-uncle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "L'attore di Hollywood Colin Farrell si è commosso fino alle lacrime dopo aver ricevuto un dono straordinario in onore del padre calciatore e dello zio, entrambi scomparsi.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-27T16:12:53+00:00"
-    },
-    {
-      "id": "b6ac8a7960",
-      "titolo": "La stella della Germania Manuel Neuer, 40 anni, travolto da accuse di tradimento: la moglie separata suggerisce che il portiere sia stato infedele mentre lei era incinta, mentre lui si avvicina a una fisioterapista di 23 anni",
-      "url": "https://www.dailymail.com/sport/football/article-16326145/Germany-star-Manuel-Neuer-40-hit-cheating-claims-estranged-wife-suggests-goalkeeper-unfaithful-pregnant-grows-closer-physio-23.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Neuer è stato successivamente fotografato con una donna non identificata, che secondo il quotidiano BILD sarebbe una fisioterapista di 23 anni con cui il portiere ha lavorato.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-27T12:24:51+00:00"
-    },
-    {
-      "id": "d8739e521c",
-      "titolo": "Una rottura tra power couple scuote la A-League: l'ex portiere del Brisbane Roar Jamie Young e l'affascinante avvocatessa Abbey John in una separazione \"al veleno\"",
-      "url": "https://www.dailymail.com/sport/football/article-16322725/jamie-young-abbey-john-split-lawyer-partner-aleague-Melbourne-City-FC-Brisbane-Roar.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Lei ha seguito la sua carriera in tutto il paese, ha messo in pausa le proprie ambizioni e ha festeggiato i suoi trionfi da bordo campo. Ora la separazione di una coppia della A-League è diventata burrascosa.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-11-27T11:46:07+00:00"
     }
   ]
 }
