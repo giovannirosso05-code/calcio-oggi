@@ -1,33 +1,114 @@
 {
-  "aggiornato": "2026-12-04T16:59:58.871844+00:00",
-  "totale": 44,
+  "aggiornato": "2026-12-04T23:47:59.198015+00:00",
+  "totale": 51,
   "articoli": [
     {
-      "id": "5b7824c8fd",
-      "titolo": "Il Botafogo retrocede 2 anni dopo la Libertadores. E il biscotto tra Gremio e Mirassol fa discutere",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/botafogo-retrocede-2-libertadores-biscotto-gremio-mirassol-discutere-2300428",
-      "estratto": "Il calcio brasiliano ha vissuto ieri una delle pagine più incredibili della sua storia recente.",
+      "id": "2df101dbd6",
+      "titolo": "Paris FC 2° in Ligue 1, ma il club cambia allenatore... dei portieri: Boully lascia dopo 9 anni",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/paris-fc-2-ligue-1-club-cambia-allenatore-portieri-boully-lascia-9-2300497",
+      "estratto": "Mickael Boully si prepara a lasciare il Paris FC.",
       "fonte": "TMW",
       "serie": "Estero",
-      "pubblicato": "2026-12-04T16:42:46+00:00"
+      "pubblicato": "2026-12-04T23:12:39+00:00"
     },
     {
-      "id": "61c02e89fc",
-      "titolo": "Santiago Beltran ha rinnovato col River: clausola da 100 milioni e futuro in Europa",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/santiago-beltran-rinnovato-river-clausola-100-europa-2300424",
-      "estratto": "Santiago Beltran e il River Plate hanno raggiunto l'accordo per il rinnovo del contratto.",
-      "fonte": "TMW",
+      "id": "40ce9e2f74",
+      "titolo": "Il manager del Celtic Martin O'Neill esclude la cessione di Haissem Hassan mentre svela i piani per il mercato di gennaio",
+      "url": "https://www.dailymail.com/sport/football/article-16346063/celtic-martin-oneill-haissem-hassan-scottish-premiership.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Martin O'Neill è categorico: Haissem Hassan non si muoverà a gennaio, mentre il tecnico si prepara ad aggiungere maggiore fisicità alla sua rosa.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
-      "pubblicato": "2026-12-04T16:27:25+00:00"
+      "pubblicato": "2026-12-04T22:48:02+00:00"
     },
     {
-      "id": "501e4e3db0",
-      "titolo": "Andorra-Tenerife, prima sfida dopo la tragedia De Miguel: sorteggio amaro in Coppa del Re",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/andorra-tenerife-sfida-tragedia-de-miguel-sorteggio-amaro-coppa-re-2300385",
-      "estratto": "A un mese dalla morte di Jesús de Miguel, il sorteggio della Coppa del Re ha messo nuovamente di fronte Andorra e Tenerife, le due squadre coinvolte nella tragedia che ha sconvolto il calcio spagnolo lo scorso 3 novembre.",
-      "fonte": "TMW",
+      "id": "22826c1b1e",
+      "titolo": "Jota sa che il compagno di squadra Osmand, perseguitato dagli infortuni, ha davanti una montagna da scalare... ma è pronto ad aiutarlo passo dopo passo",
+      "url": "https://www.dailymail.com/sport/football/article-16346019/jota-callum-osmand-celtic-martin-oneill-camilo-duran-premiership.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Ci sono ben poche consolazioni nell'appartenere all'unico club di cui nessun calciatore vorrebbe mai fare parte.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
-      "pubblicato": "2026-12-04T15:56:00+00:00"
+      "pubblicato": "2026-12-04T22:30:49+00:00"
+    },
+    {
+      "id": "ef9fd89477",
+      "titolo": "L'Alavés trova il 2-2 al 95': finale con rosso e rigore contro l'Espanyol",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/liga/2026/12/04-153046292/l_alavs_trova_il_2-2_al_95_finale_con_rosso_e_rigore_contro_l_espanyol/",
+      "estratto": "L'anticipo di Liga regala gol e spettacolo fino all'ultimo minuto, quando l'espulsione e il secondo penalty di serata cambiano la gara",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T22:26:41+00:00"
+    },
+    {
+      "id": "0ca101bd01",
+      "titolo": "Il manager dei Rangers Derek McInnes vuole mandare un segnale contro l'Hibs prima della finale di coppa",
+      "url": "https://www.dailymail.com/sport/football/article-16345959/derek-mcinnes-rangers-hibernian-scottish-premiership-premier-sports-cup.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Derek McInnes resta concentrato sul campionato, nonostante manchi poco più di una settimana all'opportunità di conquistare il suo primo trofeo alla guida dei Rangers.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T21:17:25+00:00"
+    },
+    {
+      "id": "6cd5c1f564",
+      "titolo": "Verso la sfida: la lotta salvezza in Scottish Premiership è appena iniziata",
+      "url": "https://www.dailymail.com/sport/football/article-16346101/scottish-premiership-kilmarnock-dundee-st-mirren-hibernian.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "L'Hibernian è stato il primo a cedere, seguito a poche settimane di distanza dall'Aberdeen, e ora anche il Kilmarnock si è unito alla lista dei club della massima serie costretti a misure drastiche per raddrizzare una stagione fallimentare.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T21:16:07+00:00"
+    },
+    {
+      "id": "0debcdefda",
+      "titolo": "Gli Hearts devono trovare un nuovo AD pronto ad alzare la voce e a sfidare a viso aperto l'Old Firm se vogliono davvero rivoluzionare il campionato",
+      "url": "https://www.dailymail.com/sport/football/article-16345753/Hearts-need-new-CEO-willing-noisy-toe-toe-Old-Firm-really-want-shake-game.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "La notizia che gli Hearts siano in trattative per un \"consistente\" nuovo investimento appare chiaramente come il segnale di voler portare alla fase successiva il piano a lungo termine per diventare contendenti stabili dell'Old Firm.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T21:12:20+00:00"
+    },
+    {
+      "id": "663abda729",
+      "titolo": "Dietro le quinte dei metodi non convenzionali che hanno trasformato Dominic Calvert-Lewin: dalle frecciate sui troppi infortuni a superstar «imprendibile» del Leeds – tra matite, addio ai pesi e viaggi a Monaco",
+      "url": "https://www.dailymail.com/sport/football/article-16338525/Calvert-Lewin-Munich-clinic-injury-prone-Leeds.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Dominic Calvert-Lewin segue una matita con lo sguardo. Più vicina, più lontana, su, giù, a sinistra, a destra, in diagonale. Ovunque la mano che la guida decida di andare. Il compito di questo piccolo strumento di grafite è salvare la sua carriera.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T19:02:04+00:00"
+    },
+    {
+      "id": "848221ec7d",
+      "titolo": "Martin O'Neill sta diventando una parte importante del problema al Celtic",
+      "url": "https://www.dailymail.com/sport/football/article-16345825/Martin-ONeill-making-big-problem-Celtic.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Diventa sempre più difficile immaginare un epilogo diverso da un addio di Martin O'Neill al Celtic tra le polemiche. Ed è un vero peccato. Ma è stato lui stesso a mettersi in questa situazione.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T18:03:27+00:00"
+    },
+    {
+      "id": "f090ced679",
+      "titolo": "Il piano \"senza scuse\" di Graham Alexander per salvare il Preston: il confronto con la squadra che ha avviato la striscia di imbattibilità, il ruolo degli storici ex nello staff tecnico, gli obiettivi di gennaio e come ha conquistato i giocatori furiosi per l'esonero di Heckingbottom",
+      "url": "https://www.dailymail.com/sport/football/article-16335163/Preston-Graham-Alexander-transfers-Heckingbottom.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Per il momento, l'obiettivo immediato è la salvezza a ogni costo. Ma Alexander sogna di essere l'uomo che riporterà i primi campioni della storia del calcio inglese nella massima serie per la prima volta dal 1961.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T17:57:39+00:00"
+    },
+    {
+      "id": "d3b85f4cf4",
+      "titolo": "Un bambino di 10 anni accusato di razzismo, baby gang con il passamontagna e genitori assenti: l'allarme dei giovani hooligan da Grimsby a Wrexham – e come club e polizia stanno intervenendo",
+      "url": "https://www.dailymail.com/sport/football/article-16345193/grimsby-colchester-united-schooligans-racism-police.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Nei forum dei tifosi del Grimsby si è abituati a discutere di promozione, ma nelle ultime 48 ore i toni sono cambiati radicalmente dopo una notte inquietante che ha posto la città e il club di fronte a interrogativi scomodi.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T17:32:32+00:00"
+    },
+    {
+      "id": "74b864d4b5",
+      "titolo": "Come il calcio può risvegliare i ricordi... Alan Rough ha visto da vicino i danni della demenza, ma sa che lo sport può ancora accendere memorie vivide e momenti di pura gioia",
+      "url": "https://www.dailymail.com/sport/football/article-16321807/How-football-bring-memories-life-Alan-Rough-seen-hand-ravages-dementia-knows-sport-spark-vivid-recollections-moments-sheer-joy.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Il portiere ha la prospettiva più illuminante. Tutto si svolge davanti ai suoi occhi.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T17:20:08+00:00"
     },
     {
       "id": "7ef2b44f82",
@@ -39,6 +120,42 @@
       "pubblicato": "2026-12-04T13:13:12+00:00"
     },
     {
+      "id": "29f10e1e70",
+      "titolo": "Fabian Hürzeler chiede chiarezza alla Premier League sulla «zona grigia» dei falli di mano",
+      "url": "https://www.espn.com/soccer/story/_/id/50683669/fabian-hurzeler-brighton-premier-league-handball-grey-zone",
+      "estratto": "L'allenatore del Brighton Fabian Hürzeler ha invitato la Premier League a risolvere le incoerenze nell'applicazione dei falli di mano, affermando che manca chiarezza sugli episodi che rientrano nella \"zona grigia\".",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T12:15:21+00:00"
+    },
+    {
+      "id": "10b0fba64f",
+      "titolo": "Maresca auspica la pubblicazione dell'audio del VAR sul presunto fallo di mano di Gyökeres",
+      "url": "https://www.espn.com/video/clip/_/id/50683728/maresca-hopes-audio-var-gyokeres-handball-decision-released",
+      "estratto": "Enzo Maresca chiede la diffusione dell'audio relativo alla decisione del VAR di non concedere un rigore nel finale al Manchester City contro l'Arsenal.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T12:13:50+00:00"
+    },
+    {
+      "id": "eb82278978",
+      "titolo": "Salviamo il nostro stadio! I tifosi del Man United organizzeranno una protesta contro i piani di demolizione di Old Trafford per costruire un 'Wembley del Nord' da 2 miliardi di sterline - e dicono che l'82% è d'accordo con loro",
+      "url": "https://www.dailymail.com/sport/football/article-16344867/Save-stadium-Man-United-fans-stage-protest-against-plans-knock-Old-Trafford-build-2bn-Wembley-North-say-82-CENT-agree-them.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "I tifosi del Manchester United daranno vita a una protesta contro i progetti del club per un nuovo stadio da 2 miliardi di sterline prima della sfida di Premier League contro il Coventry in programma sabato.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T11:00:50+00:00"
+    },
+    {
+      "id": "b63c3b0b47",
+      "titolo": "Quando apre e chiude il mercato di riparazione di gennaio 2027 per la Premier League e gli altri tornei?",
+      "url": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
+      "estratto": "Scopri quando terminerà la sessione invernale di calciomercato 2027 in Premier League, LaLiga, Serie A, Bundesliga e Ligue 1.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T09:58:08+00:00"
+    },
+    {
       "id": "641d4cfcde",
       "titolo": "L'ex stella della Premier League Wilfried Zaha attacca duramente l'ex compagna per avergli negato di vedere suo figlio nonostante abbia pagato avvocati per \"milioni\"",
       "url": "https://www.dailymail.com/sport/football/article-16340075/Former-Premier-League-star-Wilfried-Zaha-ex-partner-refusing-access-son-paying-lawyers-millions-social-media-rant.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -46,6 +163,15 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-04T09:44:13+00:00"
+    },
+    {
+      "id": "be5b1e23b0",
+      "titolo": "Statistiche sui chilometri percorsi in Premier League: correre di più equivale a vincere?",
+      "url": "https://www.espn.com/soccer/story/_/id/50669348/premier-league-distance-data-sprinting-running-teams-ranked",
+      "estratto": "Quanta distanza copre ciascuna squadra di Premier League? La classifica di tutte le 20 formazioni: ma serve davvero a qualcosa?",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-04T08:34:38+00:00"
     },
     {
       "id": "14012c2817",
@@ -334,69 +460,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-02T07:46:15+00:00"
-    },
-    {
-      "id": "9bcb9c70a4",
-      "titolo": "Martin O'Neill ammette che non escluderebbe di sostituire Brian Wilson come presidente del Celtic",
-      "url": "https://www.dailymail.com/sport/football/article-16336945/Martin-ONeill-admits-wouldnt-rule-replacing-Brian-Wilson-Celtic-chairman.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Martin O'Neill ha confermato che sarebbe interessato a diventare il prossimo presidente del Celtic.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-01T23:34:07+00:00"
-    },
-    {
-      "id": "c3e85b3053",
-      "titolo": "SCOZIA 0 SVEZIA 2 Pesante battuta d'arresto per le speranze di qualificazione ai Mondiali femminili... ma Cuthbert non si arrende",
-      "url": "https://www.dailymail.com/sport/football/article-16337387/Scotland-Sweden-Women.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il sogno Mondiale della Scozia femminile ha subito un duro colpo dopo la sconfitta per 2-0 subita contro una spietata Svezia nell'andata del secondo turno dei playoff a Paisley.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-01T23:02:04+00:00"
-    },
-    {
-      "id": "272b41c157",
-      "titolo": "Robbie Fowler ha sostenuto i portuali, Sol Campbell si è candidato a sindaco di Londra... e George Weah è stato eletto presidente! Dopo che Cesc Fàbregas ha negato di aver appoggiato il partito di destra spagnolo, cosa succede quando i calciatori fanno politica",
-      "url": "https://www.dailymail.com/sport/football/article-16335071/Robbie-Fowler-backed-dockers-Sol-Campbell-tried-London-mayor-George-Weah-elected-president-Cesc-Fabregas-denies-backing-Spanish-right-wing-party-happens-footballers-political.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Mentre Fàbregas ha cercato di prendere le distanze dalla politica con le sue dichiarazioni, Daily Mail Sport dà uno sguardo ai calciatori che si sono tuffati nel mondo della politica.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-01T22:36:55+00:00"
-    },
-    {
-      "id": "ca56b49a37",
-      "titolo": "Tregua armata all'assemblea degli azionisti del Celtic... ma la fiducia scarseggia ancora",
-      "url": "https://www.dailymail.com/sport/football/article-16337137/agm-Celtic-Desmond-ONeill-Rodgers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Quest'anno, gli unici stridii uditi all'interno di Kerrydale Street sono stati causati dai problemi di feedback dell'impianto audio del Celtic.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-01T21:40:24+00:00"
-    },
-    {
-      "id": "255fdc2ab7",
-      "titolo": "Tutte queste parole... e l'unica cosa assolutamente chiara è che il consiglio di amministrazione del Celtic pensa che i tifosi del club siano nati ieri",
-      "url": "https://www.dailymail.com/sport/football/article-16337113/Celtic-AGM-Dermot-Desmond.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il consiglio d'amministrazione del Celtic, finito nell'occhio del ciclone, ha reso chiaro ed evidente un solo elemento del loro piuttosto incomprensibile modus operandi.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-01T21:25:04+00:00"
-    },
-    {
-      "id": "eba58fabb1",
-      "titolo": "Il calcio scozzese ha fornito argomenti ai critici con un sorteggio di coppa degno dei dilettanti",
-      "url": "https://www.dailymail.com/sport/football/article-16336721/SFA-BBC-cupdraw.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Quando personaggi come Barry da Brentford chiamano talkSPORT per definire il calcio scozzese una lega da pub, ci indigniamo tutti.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-01T19:02:07+00:00"
-    },
-    {
-      "id": "f55a6ede2c",
-      "titolo": "Svelato: le verità scomode che Unai Emery ha detto ai suoi giocatori dell'Aston Villa durante la striscia di sette gare senza vittorie, la sua frustrazione per gli acquisti estivi mentre emergono i dubbi della squadra su Alejandro Garnacho - e il terzetto destinato a essere esiliato a gennaio",
-      "url": "https://www.dailymail.com/sport/football/article-16335841/unai-emery-aston-villa-players-exile-garnacho.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Unai Emery è raramente un allenatore che perde la calma, ma arriva un momento in cui anche la sua pazienza comincia a esaurirsi, scrive TOM COLLOMOSSE.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-01T17:07:51+00:00"
     }
   ]
 }
