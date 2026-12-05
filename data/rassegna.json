@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-04T23:47:59.250550+00:00",
+  "aggiornato": "2026-12-05T06:04:24.668910+00:00",
   "totale": 150,
   "articoli": [
     {
@@ -27,6 +27,18 @@
       "squadra": "Man Utd"
     },
     {
+      "id": "d08a1e30c4",
+      "titolo": "Gasperini: \"L'ha sprecata la Roma, infortunio Wesley peggio del ko\". Palladino: \"Questo è il mio Bologna\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153046494/gasperini_l_ha_sprecata_la_roma_infortunio_wesley_peggio_del_ko_palladino_questo_il_mio_bologna/",
+      "estratto": "Il tecnico giallorosso ha parlato al termine della sconfitta contro i felsinei. Il tecnico rossoblù esulta, ma sull'Europa...",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 210,
+      "pubblicato": "2026-12-04T22:25:58+00:00",
+      "squadra": "AS Roma"
+    },
+    {
       "id": "2b721afb2a",
       "titolo": "Zanetti studia la Juve, l'indizio su Alaba e il paragone con Zaniolo: \"Un grandissimo talento\"",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/udinese/2026/12/04-153032579/zanetti_studia_la_juve_l_indizio_su_alaba_e_il_paragone_con_zaniolo_un_grandissimo_talento/",
@@ -37,6 +49,30 @@
       "punteggio": 190,
       "pubblicato": "2026-12-04T14:46:19+00:00",
       "squadra": "Juventus"
+    },
+    {
+      "id": "4572d0151b",
+      "titolo": "Bologna stregata per la Roma: Wesley ko, Malen sbaglia un rigore e Gasperini perde la prima partita",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153045309/bologna_stregata_per_la_roma_wesley_ko_malen_sbaglia_un_rigore_e_gasperini_perde_la_prima_partita/",
+      "estratto": "I giallorossi raccolgono il primo ko stagionale in Serie A al Dall'Ara: il gol di Pobega affonda il club capitolino",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 170,
+      "pubblicato": "2026-12-04T21:47:42+00:00",
+      "squadra": "Bologna"
+    },
+    {
+      "id": "32c7942b99",
+      "titolo": "Tramoni e Marras: Pisa batte Samp. La Pro Vercelli pareggia col Lumezzane e aggancia la Juve Next Gen",
+      "url": "https://www.tuttosport.com/news/calcio/serie-b/2026/12/04-153037021/tramoni_e_marras_pisa_batte_samp_la_pro_vercelli_pareggia_col_lumezzane_e_aggancia_la_juve_next_gen/",
+      "estratto": "I nerazzurri rafforzano la loro posizione in zona playoff, secondo ko per i blucerchiati. I risultati dei match di Serie C",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 150,
+      "pubblicato": "2026-12-04T21:34:23+00:00",
+      "squadra": "Pisa"
     },
     {
       "id": "9051f02d05",
@@ -51,6 +87,30 @@
       "squadra": "Man Utd"
     },
     {
+      "id": "53c23ed9aa",
+      "titolo": "Il Paris Saint-Germain batte il Tolosa e centra la decima vittoria consecutiva in Ligue 1",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401876378",
+      "estratto": "Venerdì il Paris Saint-Germain ha portato a 10 partite la propria striscia di vittorie consecutive in Ligue 1 grazie a un successo per 2-0 sul campo del Tolosa, portandosi a nove punti di vantaggio in vetta.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 120,
+      "pubblicato": "2026-12-05T00:38:51+00:00",
+      "squadra": "PSG"
+    },
+    {
+      "id": "66fbbd5c3f",
+      "titolo": "Le prodezze del terzo portiere Ulreich salvano un Bayern decimato contro il Paderborn",
+      "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga",
+      "estratto": "Il terzo portiere Sven Ulreich ha offerto una prestazione da migliore in campo in una rara presenza da titolare, permettendo al Bayern Monaco di strappare un faticato successo per 1-0 contro la neopromossa Paderborn nella sfida di venerdì.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 120,
+      "pubblicato": "2026-12-04T23:31:35+00:00",
+      "squadra": "Bayern"
+    },
+    {
       "id": "34362dd069",
       "titolo": "Tottenham - Fulham, Premier League: gli Spurs frenati da un pareggio deludente, il gol del pari di Bergvall salva la squadra di Roberto De Zerbi",
       "url": "https://www.dailymail.com/sport/football/article-16341843/Tottenham-vs-Fulham-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -63,42 +123,6 @@
       "squadra": "Fulham"
     },
     {
-      "id": "ce1ba7c944",
-      "titolo": "Pavarese: \"Napoli, rimonta Champions ancora possibile. Manna? Va sostenuto\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/pavarese-napoli-rimonta-champions-possibile-manna-sostenuto-2300494",
-      "estratto": "Intervenuto ai microfoni di Radio Tutto Napoli, l'ex direttore sportivo azzurro Luigi Pavarese ha parlato delle possibilità del Napoli di recuperare terreno in campionato: “Non dimentichiamo che in questa stagione il Napoli era considerato la vera an",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 90,
-      "pubblicato": "2026-12-04T23:30:08+00:00",
-      "squadra": "Napoli"
-    },
-    {
-      "id": "d08a1e30c4",
-      "titolo": "Gasperini: \"L'ha sprecata la Roma, infortunio Wesley peggio del ko\". Palladino: \"Questo è il mio Bologna\"",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153046494/gasperini_l_ha_sprecata_la_roma_infortunio_wesley_peggio_del_ko_palladino_questo_il_mio_bologna/",
-      "estratto": "Il tecnico giallorosso ha parlato al termine della sconfitta contro i felsinei. Il tecnico rossoblù esulta, ma sull'Europa...",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 90,
-      "pubblicato": "2026-12-04T22:25:58+00:00",
-      "squadra": "AS Roma"
-    },
-    {
-      "id": "fa681045c1",
-      "titolo": "Verso Lazio-Atalanta, Giordano: \"Il bel gioco di Sarri si è visto soltanto al Napoli\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/lazio-atalanta-giordano-il-bel-gioco-sarri-napoli-2300431",
-      "estratto": "Intervenuto ai microfoni di Radiosei, l'ex attaccante della Lazio Bruno Giordano ha parlato della corsa scudetto e dell'importanza di Bologna-Roma per i biancocelesti: “È anche bello pensare che una squadra che ha grandi propositi sia sotto alla Lazi",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 70,
-      "pubblicato": "2026-12-04T23:15:41+00:00",
-      "squadra": "Lazio"
-    },
-    {
       "id": "ade89ebf16",
       "titolo": "Fabregas: \"Come stanno Diao e Baturina per il Monza. Prima della Juve in spogliatoio ha parlato...\"",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/como/2026/12/04-153035282/fabregas_come_stanno_diao_e_baturina_per_il_monza_prima_della_juve_in_spogliatoio_ha_parlato_/",
@@ -109,6 +133,30 @@
       "punteggio": 70,
       "pubblicato": "2026-12-04T19:28:53+00:00",
       "squadra": "Monza"
+    },
+    {
+      "id": "3eaa910d18",
+      "titolo": "Di Francesco ritrova Berisha prima di Napoli-Lecce: \"È un calciatore diverso dagli altri\"",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/04-153031786/di_francesco_ritrova_berisha_prima_di_napoli-lecce_un_calciatore_diverso_dagli_altri/",
+      "estratto": "Le parole del tecnico dei salentini alla vigilia della sfida del Maradona: \"Siamo in un momento di difficoltà\"",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 70,
+      "pubblicato": "2026-12-04T13:27:35+00:00",
+      "squadra": "Napoli"
+    },
+    {
+      "id": "0b34ed5627",
+      "titolo": "Mandas: \"Alla Lazio ogni giorno spingiamo forte\". E poi elogia la mentalità di Gattuso",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/04-153031299/mandas_alla_lazio_ogni_giorno_spingiamo_forte_e_poi_elogia_la_mentalit_di_gattuso/",
+      "estratto": "Il portiere: \"L'Atalanta è una squadra che ha l'indole di attaccare, ma non cambieremo il nostro modo di giocare\"",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 70,
+      "pubblicato": "2026-12-04T12:52:39+00:00",
+      "squadra": "Lazio"
     },
     {
       "id": "7b05dbed10",
@@ -147,18 +195,6 @@
       "squadra": "Milan"
     },
     {
-      "id": "4572d0151b",
-      "titolo": "Bologna stregata per la Roma: Wesley ko, Malen sbaglia un rigore e Gasperini perde la prima partita",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/04-153045309/bologna_stregata_per_la_roma_wesley_ko_malen_sbaglia_un_rigore_e_gasperini_perde_la_prima_partita/",
-      "estratto": "I giallorossi raccolgono il primo ko stagionale in Serie A al Dall'Ara: il gol di Pobega affonda il club capitolino",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 50,
-      "pubblicato": "2026-12-04T21:47:42+00:00",
-      "squadra": "Bologna"
-    },
-    {
       "id": "51a555bce6",
       "titolo": "Como, Fabregas dimentica la Coppa Italia e fa notare: \"9 vittorie nelle ultime 11 sono normali?\"",
       "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/como-fabregas-dimentica-coppa-italia-notare-9-vittorie-ultime-11-normali-2300486",
@@ -169,52 +205,6 @@
       "punteggio": 40,
       "pubblicato": "2026-12-04T23:45:00+00:00",
       "squadra": "Como"
-    },
-    {
-      "id": "9574d8f366",
-      "titolo": "La riflessione di Fabregas: \"Con Instagram è più dura. Io avevo Wenger a proteggermi\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/riflessione-fabregas-con-instagram-dura-wenger-proteggermi-2300509",
-      "estratto": "Nel corso della conferenza stampa tenuta oggi (rileggila qui) il tecnico del Como, Cesc Fabregas, ha parlato anche di alcune differenze che ci sono fra il calcio vissuto da lui e quello di oggi, per i giocatori che allena.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-04T23:23:00+00:00"
-    },
-    {
-      "id": "d65b90b9b1",
-      "titolo": "Catanzaro, Antonini: \"Mignani ha toccato le corde giuste. Sogno la Serie A\"",
-      "url": "https://www.tuttomercatoweb.com/serie-b/catanzaro-antonini-mignani-toccato-corde-giuste-sogno-serie-a-2300502",
-      "estratto": "Matias Antonini, difensore del Catanzaro, ha rilasciato una lunga intervista ai microfoni di Gianlucadimarzio.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-04T23:19:03+00:00",
-      "squadra": "Catanzaro"
-    },
-    {
-      "id": "e5ffbbbce3",
-      "titolo": "Hellas Verona, Sogliano: \"Non siamo contenti, ma non siamo morti. Dobbiamo ripartire\"",
-      "url": "https://www.tuttomercatoweb.com/serie-b/hellas-verona-sogliano-non-contenti-morti-dobbiamo-ripartire-2300504",
-      "estratto": "Sean Sogliano, direttore sportivo dell'Hellas Verona, è stato protagonista di un breve discorso a margine del pranzo natalizio organizzato con la stampa locale.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-04T23:04:44+00:00",
-      "squadra": "Verona"
-    },
-    {
-      "id": "87ecb9bd9a",
-      "titolo": "Deco punge il Real: \"Alcuni giocatori non sanno nemmeno chi sia Negreira, ma parlano\"",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/deco-punge-real-alcuni-giocatori-sanno-negreira-parlano-2300493",
-      "estratto": "In casa Barcellona cresce il fastidio per i continui richiami del Real Madrid al caso Negreira ogni volta che arriva un risultato negativo.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-04T22:56:52+00:00"
     },
     {
       "id": "656e4b386a",
@@ -309,74 +299,141 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "433f6e4bd7",
-      "titolo": "Palladino-De Roon, abbraccio in sala stampa: i due hanno lavorato insieme all'Atalanta",
-      "url": "https://www.tuttomercatoweb.com/serie-a/palladino-de-roon-abbraccio-sala-stampa-lavorato-atalanta-2300553",
-      "estratto": "Durante la conferenza stampa di Raffaele Palladino, dopo la vittoria del Bologna contro la Roma, è arrivata una sorpresa: Marten De Roon ha fatto irruzione in sala stampa per salutare l'allenatore rossoblù.",
+      "id": "51152ab94e",
+      "titolo": "Atalanta, scatta il tour de force di dicembre: dalla Lazio alla Conference (fino al mercato)",
+      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-sarri-lazio-mercato-serie-a-tour-de-force-conference-league-2300452",
+      "estratto": "Un’Atalanta pronta a tutto.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 30,
-      "pubblicato": "2026-12-04T22:51:37+00:00",
+      "pubblicato": "2026-12-05T06:00:00+00:00",
       "squadra": "Atalanta"
     },
     {
-      "id": "32c7942b99",
-      "titolo": "Tramoni e Marras: Pisa batte Samp. La Pro Vercelli pareggia col Lumezzane e aggancia la Juve Next Gen",
-      "url": "https://www.tuttosport.com/news/calcio/serie-b/2026/12/04-153037021/tramoni_e_marras_pisa_batte_samp_la_pro_vercelli_pareggia_col_lumezzane_e_aggancia_la_juve_next_gen/",
-      "estratto": "I nerazzurri rafforzano la loro posizione in zona playoff, secondo ko per i blucerchiati. I risultati dei match di Serie C",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 30,
-      "pubblicato": "2026-12-04T21:34:23+00:00",
-      "squadra": "Pisa"
-    },
-    {
-      "id": "66fbbd5c3f",
-      "titolo": "Le prodezze del terzo portiere Ulreich salvano un Bayern decimato contro il Paderborn",
-      "url": "https://www.espn.com/soccer/story/_/id/50687523/ulreich-heroics-send-depleted-bayern-top-bundesliga",
-      "estratto": "Il terzo portiere Sven Ulreich ha offerto una prestazione da migliore in campo in una rara presenza da titolare, permettendo al Bayern Monaco di strappare un faticato successo per 1-0 contro la neopromossa Paderborn nella sfida di venerdì.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-04T23:31:35+00:00",
-      "squadra": "Bayern"
-    },
-    {
-      "id": "8d5a94bbd7",
-      "titolo": "PSG, due gioielli del vivaio pronti al grande salto: proposti i primi contratti da professionisti",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/psg-gioielli-vivaio-pronti-salto-proposti-primi-contratti-professionisti-2300487",
-      "estratto": "Il Paris Saint-Germain prova a cambiare strategia per evitare di perdere i propri migliori prospetti del settore giovanile.",
+      "id": "a26b15f68c",
+      "titolo": "Finalmente Yildiz: il turco si avvicina al rientro, ma Spalletti perde Cabal",
+      "url": "https://www.tuttomercatoweb.com/serie-a/yildiz-turco-avvicina-rientro-spalletti-perde-cabal-2300475",
+      "estratto": "La Juventus, ieri, si è allenata in mattinata e ha subito ripreso la preparazione in vista della sfida contro l’Udinese.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2026-12-04T23:26:12+00:00"
+      "pubblicato": "2026-12-05T05:45:44+00:00"
     },
     {
-      "id": "be71fcbda7",
-      "titolo": "5 dicembre 1970, Diego Maradona va al primo provino con l'Argentino Juniors. Preso subito",
-      "url": "https://www.tuttomercatoweb.com/accadde-oggi/5-dicembre-1970-diego-maradona-provino-argentino-juniors-preso-2299804",
-      "estratto": "Il 5 dicembre 1970, a Buenos Aires, è in corso una violenta tempesta.",
+      "id": "eb461e065a",
+      "titolo": "L’uomo del gol e del destino; Klaus Allofs, la leggenda che ha attraversato tre ere del calcio tedesco",
+      "url": "https://www.tuttomercatoweb.com/storie-di-calcio/l-uomo-gol-destino-klaus-allofs-leggenda-attraversato-ere-calcio-tedesco-2300407",
+      "estratto": "C’è un filo invisibile che lega un tram sferragliante nella Düsseldorf degli anni Settanta alle luci dei grandi stadi europei, fino agli uffici ovattati della dirigenza moderna, quel filo ha il nome e il volto di Klaus Allofs, nato il 5 dicembre 1956",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2026-12-04T23:00:01+00:00"
+      "pubblicato": "2026-12-05T05:31:26+00:00"
     },
     {
-      "id": "d1a35d8897",
-      "titolo": "Venezia, già in vendita le suite private del nuovo stadio: l'esordio nel 2028, di cosa si tratta",
-      "url": "https://www.tuttomercatoweb.com/serie-a/venezia-vendita-suite-private-stadio-esordio-2028-tratta-2300499",
-      "estratto": "Dal 2 dicembre il Venezia FC ha aperto le vendite delle Suite Private del nuovo stadio del Bosco dello Sport.",
+      "id": "9d49a98f65",
+      "titolo": "Serie B, Padova-Vicenza: un derby che vale più di 3 punti",
+      "url": "https://www.tuttomercatoweb.com/serie-b/serie-b-padova-vicenza-derby-3-punti-2300525",
+      "estratto": "Un appuntamento per cuori forti, in un pomeriggio dove i punti valgono doppio.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2026-12-04T22:52:00+00:00",
-      "squadra": "Venezia"
+      "pubblicato": "2026-12-05T05:24:33+00:00",
+      "squadra": "Padova"
+    },
+    {
+      "id": "8ddea1cc98",
+      "titolo": "Azzurrini da urlo, adesso il Brasile! Croci incanta, la baby Italia sogna in grande",
+      "url": "https://www.tuttomercatoweb.com/altre-notizie/azzurrini-urlo-brasile-croci-incanta-baby-italia-sogna-2300371",
+      "estratto": "Non chiamatela più sorpresa; questa Italia Under 17 ha ormai i contorni della meravigliosa certezza.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-05T05:21:54+00:00"
+    },
+    {
+      "id": "facd054517",
+      "titolo": "Serie B, Modena-Arezzo: al Braglia il classico testacoda",
+      "url": "https://www.tuttomercatoweb.com/serie-b/serie-b-modena-arezzo-braglia-classico-testa-coda-2300562",
+      "estratto": "Dopo aver vinto nell’ultimo turno di campionato, Modena e Arezzo si affrontano quest’oggi per la quindicesima giornata del campionato di Serie B.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-05T05:18:00+00:00",
+      "squadra": "Modena"
+    },
+    {
+      "id": "4255ee5371",
+      "titolo": "Serie B, Mantova-Ascoli: sfida d'alta quota al Martelli",
+      "url": "https://www.tuttomercatoweb.com/serie-b/serie-b-mantova-ascoli-sfida-alta-quota-martelli-2300406",
+      "estratto": "È uno scontro d’alta quota dal peso specifico già rilevante quello che alle 15:00, accenderà lo stadio \"Danilo Martelli\" per la quindicesima giornata del campionato di Serie B 2026-2027.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-05T05:12:24+00:00",
+      "squadra": "Mantova"
+    },
+    {
+      "id": "1d7b59c98c",
+      "titolo": "Serie B, Cesena-Carrarese: di fronte le squadre più in forma del torneo",
+      "url": "https://www.tuttomercatoweb.com/serie-b/serie-b-cesena-carrarese-fronte-squadre-forma-torneo-2300559",
+      "estratto": "C’è grande interesse per la sfida in programma al Manuzzi-Orogel di questo pomeriggio ore 15 fra Cesena e Carrarese, gara valida per la 15^ giornata di serie BKT.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-05T05:06:00+00:00",
+      "squadra": "Cesena"
+    },
+    {
+      "id": "eabcc8aa4f",
+      "titolo": "Un talento al giorno, Orian Goren: il centrocampista israeliano con il DNA blaugrana",
+      "url": "https://www.tuttomercatoweb.com/il-talento-del-giorno/i-un-talento-giorno-i-orian-goren-centrocampista-israeliano-dna-blaugrana-2299912",
+      "estratto": "Orian Goren è un centrocampista di 17 anni del Barcelona Atlètic, nato il 15 marzo 2009 in Israele.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-05T05:00:04+00:00"
+    },
+    {
+      "id": "eb0ecba0ca",
+      "titolo": "Randal Kolo Muani, il pugno ad Alex Valle lo mette sul banco degli imputati. Più degli altri",
+      "url": "https://www.tuttomercatoweb.com/nato-oggi/randal-kolo-muani-pugno-alex-valle-mette-banco-imputati-2299800",
+      "estratto": "Kolo Muani era l'attaccante che la Juventus voleva? Sicuramente sì, visto che hanno cercato di acquistarlo per tre sessioni di mercato consecutive, riuscendoci solamente nell'ultima.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-05T04:00:01+00:00"
+    },
+    {
+      "id": "a1cbae9f77",
+      "titolo": "Le partite di oggi: il programma di sabato 5 dicembre",
+      "url": "https://www.tuttomercatoweb.com/altre-notizie/i-le-partite-oggi-i-programma-sabato-5-dicembre-2300358",
+      "estratto": "Sabato ricco di calcio internazionale, con i principali campionati europei protagonisti e un programma che accompagnerà gli appassionati dal primo pomeriggio fino a tarda sera.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-05T03:30:29+00:00"
+    },
+    {
+      "id": "a69e9fdfef",
+      "titolo": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 4 dicembre",
+      "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-stop-i-indiscrezioni-trattative-retroscena-4-dicembre-2300471",
+      "estratto": "MILAN PRONTO A TUTTO PER ENDRICK, JUVE SU PALMA.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-05T00:00:00+00:00"
     },
     {
       "id": "6ee42ba3bc",
@@ -655,16 +712,16 @@
       "squadra": "Dortmund"
     },
     {
-      "id": "66e65dd9ab",
-      "titolo": "Il Coventry City mostra al Manchester United la portata della lotta per la salvezza in vista dello scontro cruciale, mentre la doppietta di Brandon Thomas-Asante porta i padroni di casa a più sei sulla zona retrocessione con la vittoria sull'Ipswich",
-      "url": "https://www.dailymail.com/sport/football/article-16335425/Coventry-City-Man-United-Ipswich-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "TOM COLLOMOSSE: Frank Lampard ha guidato il Coventry alla quinta vittoria in nove partite, portandosi a sei punti di vantaggio sulla zona retrocessione in vista della trasferta di sabato contro il Manchester United.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-01T23:48:13+00:00",
-      "squadra": "Coventry"
+      "id": "a927a9f937",
+      "titolo": "Pellegrini nostalgico per la Roma: \"Potrei tornare addirittura prima di gennaio, ma vediamo\"",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153030862/pellegrini_nostalgico_per_la_roma_potrei_tornare_addirittura_prima_di_gennaio_ma_vediamo/",
+      "estratto": "Procede a gonfie vele il recupero del centrocampista, che è fermo ai box da ottobre per un infortunio muscolare e ora freme per rientrare: co's'ha detto",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": -10,
+      "pubblicato": "2026-12-04T12:32:46+00:00",
+      "squadra": "AS Roma"
     },
     {
       "id": "66a56a5d9b",
@@ -677,6 +734,42 @@
       "punteggio": -10,
       "pubblicato": "2026-12-04T09:59:57+00:00",
       "squadra": "Juventus"
+    },
+    {
+      "id": "5194c6aabd",
+      "titolo": "Miranda e il curioso caso della scarpa durante Bologna-Roma: il siparietto con l'arbitro e Cambiaghi",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/04-153041183/miranda_e_il_curioso_caso_della_scarpa_durante_bologna-roma_il_siparietto_con_l_arbitro_e_cambiaghi/",
+      "estratto": "Al 33' del match al Dall'Ara gioco momentaneamente sospeso per un singolare problema sotto gli occhi di Marcenaro, Theate e Dybala",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -30,
+      "pubblicato": "2026-12-04T20:42:48+00:00",
+      "squadra": "Bologna"
+    },
+    {
+      "id": "58371f61f8",
+      "titolo": "Il Bayern deve intervenire sul mercato nonostante la vittoria contro il Paderborn?",
+      "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn",
+      "estratto": "Dan Thomas, insieme a Steve Nicol, Shaka Hislop, Nedum Onuoha e Archie Rhind-Tutt, commenta il successo per 1-0 del Bayern Monaco sul Paderborn in Bundesliga.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -80,
+      "pubblicato": "2026-12-04T22:56:01+00:00",
+      "squadra": "Bayern"
+    },
+    {
+      "id": "60fb1cad6c",
+      "titolo": "Il Pisa torna a vincere: Sampdoria piegata nel finale con Tramoni e Marras",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/04-153045212/il_pisa_torna_a_vincere_sampdoria_piegata_nel_finale_con_tramoni_e_marras/",
+      "estratto": "Nell'anticipo della 15ª giornata di Serie B, successo per 2-0 per i toscani di Bianco, che salgono momentaneamente al quinto posto in classifica",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -80,
+      "pubblicato": "2026-12-04T21:59:34+00:00",
+      "squadra": "Pisa"
     },
     {
       "id": "38cde5d590",
@@ -703,42 +796,6 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "4488539b0e",
-      "titolo": "Franco Ceravolo: \"Gattuso, staff di qualità e idee da grande allenatore. Roma l'anti Inter. Palermo in A, Modena top\"",
-      "url": "https://www.tuttomercatoweb.com/a-tu-per-tu/franco-ceravolo-gattuso-staff-qualita-idee-allenatore-roma-anti-inter-palermo-a-modena-top-2300556",
-      "estratto": "\"Gattuso è uno che ha uno staff di qualità, ha idee e ha dimostrato che non è solo grinta.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -130,
-      "pubblicato": "2026-12-04T23:09:00+00:00",
-      "squadra": "AS Roma"
-    },
-    {
-      "id": "aed5a22180",
-      "titolo": "Taylor al top alla Lazio, de Boer: \"Sono stato il suo mentore, è un grande giocatore\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/taylor-top-lazio-de-boer-sono-mentore-giocatore-2300526",
-      "estratto": "La crescita di Kenneth Taylor con la maglia della Lazio non è passata inosservata neanche in Olanda.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -130,
-      "pubblicato": "2026-12-04T23:08:15+00:00",
-      "squadra": "Lazio"
-    },
-    {
-      "id": "3eaa910d18",
-      "titolo": "Di Francesco ritrova Berisha prima di Napoli-Lecce: \"È un calciatore diverso dagli altri\"",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/04-153031786/di_francesco_ritrova_berisha_prima_di_napoli-lecce_un_calciatore_diverso_dagli_altri/",
-      "estratto": "Le parole del tecnico dei salentini alla vigilia della sfida del Maradona: \"Siamo in un momento di difficoltà\"",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -130,
-      "pubblicato": "2026-12-04T13:27:35+00:00",
-      "squadra": "Napoli"
-    },
-    {
       "id": "8dccd997d0",
       "titolo": "La scelta di Gila: \"Amorim mi ha convinto, con il Milan puoi godere tantissimo\"",
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/milan/2026/12/04-153028181/la_scelta_di_gila_amorim_mi_ha_convinto_con_il_milan_puoi_godere_tantissimo/",
@@ -749,18 +806,6 @@
       "punteggio": -130,
       "pubblicato": "2026-12-04T10:38:18+00:00",
       "squadra": "Milan"
-    },
-    {
-      "id": "5194c6aabd",
-      "titolo": "Miranda e il curioso caso della scarpa durante Bologna-Roma: il siparietto con l'arbitro e Cambiaghi",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/04-153041183/miranda_e_il_curioso_caso_della_scarpa_durante_bologna-roma_il_siparietto_con_l_arbitro_e_cambiaghi/",
-      "estratto": "Al 33' del match al Dall'Ara gioco momentaneamente sospeso per un singolare problema sotto gli occhi di Marcenaro, Theate e Dybala",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -150,
-      "pubblicato": "2026-12-04T20:42:48+00:00",
-      "squadra": "Bologna"
     },
     {
       "id": "3d3d0b5ffe",
@@ -799,40 +844,76 @@
       "squadra": "Man City"
     },
     {
-      "id": "c53bf47c20",
-      "titolo": "Bisseck dopo Bastoni e Calhanoglu, altro ko Inter: chi gioca con il Frosinone",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/04-153032482/bisseck_dopo_bastoni_e_calhanoglu_altro_ko_inter_chi_gioca_con_il_frosinone/",
-      "estratto": "Continuano i problemi per Cristian Chivu che dovrà fare a meno anche del difensore tedesco",
-      "fonte": "Tuttosport",
+      "id": "98a8aa4c32",
+      "titolo": "Inter, serve una svolta in trasferta. Chivu lancia la ThuLa, ma Alvini in casa è un maestro",
+      "url": "https://www.tuttomercatoweb.com/serie-a/inter-serve-svolta-trasferta-chivu-lancia-thula-alvini-casa-maestro-2300408",
+      "estratto": "Sette punti lasciati per strada, tutti lontano da San Siro.",
+      "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -170,
-      "pubblicato": "2026-12-04T14:15:50+00:00",
+      "pubblicato": "2026-12-05T05:53:00+00:00",
       "squadra": "Inter Milan"
     },
     {
-      "id": "58371f61f8",
-      "titolo": "Il Bayern deve intervenire sul mercato nonostante la vittoria contro il Paderborn?",
-      "url": "https://www.espn.com/video/clip/_/id/50687290/do-bayern-need-enter-transfer-market-victory-vs-paderborn",
-      "estratto": "Dan Thomas, insieme a Steve Nicol, Shaka Hislop, Nedum Onuoha e Archie Rhind-Tutt, commenta il successo per 1-0 del Bayern Monaco sul Paderborn in Bundesliga.",
-      "fonte": "ESPN",
-      "serie": "Estero",
+      "id": "a7a88869e2",
+      "titolo": "Lazio, precauzione assoluta: Taylor e Tavares ancora out. L'unico dubbio di Gattuso",
+      "url": "https://www.tuttomercatoweb.com/serie-a/lazio-precauzione-assoluta-taylor-tavares-out-unico-dubbio-gattuso-2300557",
+      "estratto": "Allerta massima in casa Lazio, con Gennaro Gattuso che non vuole assolutamente distrazioni per la sfida di domani contro l'Atalanta.",
+      "fonte": "TMW",
+      "serie": "Serie A",
       "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-04T22:56:01+00:00",
-      "squadra": "Bayern"
+      "punteggio": -170,
+      "pubblicato": "2026-12-05T05:30:27+00:00",
+      "squadra": "Lazio"
     },
     {
-      "id": "60fb1cad6c",
-      "titolo": "Il Pisa torna a vincere: Sampdoria piegata nel finale con Tramoni e Marras",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/04-153045212/il_pisa_torna_a_vincere_sampdoria_piegata_nel_finale_con_tramoni_e_marras/",
-      "estratto": "Nell'anticipo della 15ª giornata di Serie B, successo per 2-0 per i toscani di Bianco, che salgono momentaneamente al quinto posto in classifica",
-      "fonte": "Corriere dello Sport",
+      "id": "bed499ec64",
+      "titolo": "Un Napoli inedito col Lecce? De Bruyne dà forfait e Allegri studia il doppio centravanti",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/napoli-inedito-lecce-de-bruyne-da-forfait-allegri-studia-centravanti-2300548",
+      "estratto": "Secondo forfait consecutivo per Kevin De Bruyne.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -170,
+      "pubblicato": "2026-12-04T23:49:50+00:00",
+      "squadra": "Napoli"
+    },
+    {
+      "id": "575e0aaa70",
+      "titolo": "Il Modena sogna una notte in testa",
+      "url": "https://www.tuttosport.com/news/calcio/serie-b/modena/2026/12/05-153041083/il_modena_sogna_una_notte_in_testa/",
+      "estratto": "Al Braglia c'è l'Arezzo, rivitalizzato dal derby col Pisa",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -200,
-      "pubblicato": "2026-12-04T21:59:34+00:00",
-      "squadra": "Pisa"
+      "pubblicato": "2026-12-05T05:15:00+00:00",
+      "squadra": "Modena"
+    },
+    {
+      "id": "4aaa56d250",
+      "titolo": "\"Capisci quanto sia stato speciale solo con il tempo\": KEVIN NOLAN racconta la sua tripletta nel derby Tyne-Wear con il Newcastle, i tifosi che gli offrono ancora da bere, il pallone della partita scomparso, la \"lista nera\" di Alan Shearer e il giorno in cui l'auto di Andy Carroll andò a fuoco nel suo vialetto",
+      "url": "https://www.dailymail.com/sport/football/article-16338813/Kevin-Nolan-interview-Newcastle-Sunderland-hat-trick-Carroll.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "È stato lo scorso Natale, in un ristorante cinese nella sua città natale di Liverpool, che Kevin Nolan si è reso conto di quanto a lungo e fino a che punto possa spingersi l'eredità di una tripletta segnata in un derby Tyne-Wear.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": true,
+      "punteggio": -200,
+      "pubblicato": "2026-12-05T02:52:02+00:00",
+      "squadra": "Derby"
+    },
+    {
+      "id": "293ce5fdaf",
+      "titolo": "Come Virgil van Dijk ha aiutato il Liverpool a ritrovare la propria identità: il capitano dei Reds tiene discorsi alla squadra, impartisce lezioni di storia ai giovani e offre quella leadership che manca disperatamente al Chelsea, suo pretendente di un tempo, scrive LEWIS STEELE",
+      "url": "https://www.dailymail.com/sport/football/article-16344665/virgil-van-dijk-liverpool-identity-leadership.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Durante una recente visita a una mostra con i suoi figli, il capitano del Liverpool ha appreso alcune cose che riteneva necessario trasmettere allo spogliatoio dei Reds, e così li ha portati a fare lo stesso viaggio.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -200,
+      "pubblicato": "2026-12-05T02:00:59+00:00",
+      "squadra": "Liverpool"
     },
     {
       "id": "5de29b11de",
@@ -859,18 +940,6 @@
       "squadra": "Chelsea"
     },
     {
-      "id": "0a2ecd608c",
-      "titolo": "James Maddison pronto al rientro per il Tottenham nel derby del nord di Londra",
-      "url": "https://www.espn.com/soccer/story/_/id/50683882/james-maddison-tottenham-arsenal-north-london-derby",
-      "estratto": "James Maddison dovrebbe tornare a disposizione del Tottenham per dare manforte alla squadra in vista del derby del nord di Londra di domenica contro l'Arsenal.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-04T12:55:54+00:00",
-      "squadra": "Derby"
-    },
-    {
       "id": "60da3ce306",
       "titolo": "Il capitano del Real Madrid Federico Valverde firma il rinnovo e prolunga fino al 2031",
       "url": "https://www.espn.com/soccer/story/_/id/50683595/real-madrid-federico-valverde-new-deal-2031",
@@ -881,18 +950,6 @@
       "punteggio": -200,
       "pubblicato": "2026-12-04T11:41:47+00:00",
       "squadra": "Real Madrid"
-    },
-    {
-      "id": "11bb25cc7b",
-      "titolo": "Voci di mercato e news: Virgil van Dijk resta al Liverpool?",
-      "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara",
-      "estratto": "Secondo quanto riferito, il Liverpool si sta prendendo del tempo prima di offrire un nuovo contratto al capitano Virgil van Dijk. Tutte le ultime novità in Transfer Talk.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-03T21:48:10+00:00",
-      "squadra": "Liverpool"
     },
     {
       "id": "ce9ad49c6c",
@@ -907,6 +964,18 @@
       "squadra": "Barcelona"
     },
     {
+      "id": "3967ad0283",
+      "titolo": "Infortunio muscolare per Wesley, Roma in emergenza sulle fasce per Champions e derby: come stanno le cose",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153044529/infortunio_muscolare_per_wesley_roma_in_emergenza_sulle_fasce_per_champions_e_derby_come_stanno_le_cose/",
+      "estratto": "Brutte notizie da Bologna: le possibili soluzioni per Gasperini sugli esterni in vista dei match contro lo Sporting e la Lazio",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -230,
+      "pubblicato": "2026-12-04T21:32:26+00:00",
+      "squadra": "AS Roma"
+    },
+    {
       "id": "89c02fb4cc",
       "titolo": "Juve, arriva un nuovo infortunio per Spalletti: Cabal dovrà operarsi",
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/04-153035542/juve_arriva_un_nuovo_infortunio_per_spalletti_cabal_dovr_operarsi/",
@@ -917,6 +986,30 @@
       "punteggio": -230,
       "pubblicato": "2026-12-04T17:46:25+00:00",
       "squadra": "Juventus"
+    },
+    {
+      "id": "37f9a46b42",
+      "titolo": "Gasperini sorride, la novità su Malen e De Roon in vista di Bologna-Roma",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/roma/2026/12/04-153031641/gasperini_sorride_la_novit_su_malen_e_de_roon_in_vista_di_bologna-roma/",
+      "estratto": "I giallorossi impegnati nella trasferta emiliana possono contare sull'attaccante olandese: la situazione dopo la rifinitura",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -250,
+      "pubblicato": "2026-12-04T12:58:28+00:00",
+      "squadra": "Bologna"
+    },
+    {
+      "id": "524fae69bc",
+      "titolo": "I vertici del Bayern Monaco sono 'furiosi' con Joshua Kimmich dopo le sue critiche pubbliche al trattamento 'inaccettabile' riservato a Jamal Musiala, mentre la polemica continua",
+      "url": "https://www.dailymail.com/sport/football/article-16346407/Bayern-Munich-Joshua-Kimmich-Jamal-Musiala-interview-angry.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "I dirigenti del Bayern Monaco sono irritati per le dichiarazioni di Joshua Kimmich contro la gestione del club nei confronti di Jamal Musiala.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -280,
+      "pubblicato": "2026-12-04T22:25:56+00:00",
+      "squadra": "Bayern"
     },
     {
       "id": "e7d03eb0b9",
@@ -931,30 +1024,6 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "732a03449c",
-      "titolo": "Roma, Balerdi: \"La parte più difficile? Quando il pallone non entra\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/roma-balerdi-2300550",
-      "estratto": "Leonardo Balerdi, difensore della Roma, ha parlato ai microfoni di Dazn dopo la prima sconfitta in campionato, contro il Bologna: \"Siamo venuti qua per vincere, ma è stata tosta.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -330,
-      "pubblicato": "2026-12-04T22:58:00+00:00",
-      "squadra": "AS Roma"
-    },
-    {
-      "id": "0b34ed5627",
-      "titolo": "Mandas: \"Alla Lazio ogni giorno spingiamo forte\". E poi elogia la mentalità di Gattuso",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/04-153031299/mandas_alla_lazio_ogni_giorno_spingiamo_forte_e_poi_elogia_la_mentalit_di_gattuso/",
-      "estratto": "Il portiere: \"L'Atalanta è una squadra che ha l'indole di attaccare, ma non cambieremo il nostro modo di giocare\"",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -330,
-      "pubblicato": "2026-12-04T12:52:39+00:00",
-      "squadra": "Lazio"
-    },
-    {
       "id": "0b718bf84d",
       "titolo": "Come Neymar Jr è andato vicino a vestire la maglia del MAN CITY dopo aver lasciato il Paris Saint-Germain - mentre il brasiliano ammette che la superstar rivale Kylian Mbappe ha giocato un ruolo nel suo addio ai giganti della Ligue 1",
       "url": "https://www.dailymail.com/sport/football/article-16337303/Neymar-Jr-joining-MAN-CITY-leaving-PSG-rival-superstar-Kylian-Mbappe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -965,18 +1034,6 @@
       "punteggio": -360,
       "pubblicato": "2026-12-02T18:39:32+00:00",
       "squadra": "Man City"
-    },
-    {
-      "id": "826b92dbe4",
-      "titolo": "Milan, sfuma Endrick? Il Real Madrid chiude alla cessione a gennaio",
-      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/milan-sfuma-endrick-real-madrid-chiude-cessione-gennaio-2300534",
-      "estratto": "Il Milan dovrà probabilmente guardare altrove per rinforzare il proprio attacco a gennaio.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -370,
-      "pubblicato": "2026-12-04T23:34:43+00:00",
-      "squadra": "Milan"
     },
     {
       "id": "793ec600f0",
@@ -991,40 +1048,40 @@
       "squadra": "Napoli"
     },
     {
-      "id": "37f9a46b42",
-      "titolo": "Gasperini sorride, la novità su Malen e De Roon in vista di Bologna-Roma",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/roma/2026/12/04-153031641/gasperini_sorride_la_novit_su_malen_e_de_roon_in_vista_di_bologna-roma/",
-      "estratto": "I giallorossi impegnati nella trasferta emiliana possono contare sull'attaccante olandese: la situazione dopo la rifinitura",
+      "id": "c53bf47c20",
+      "titolo": "Bisseck dopo Bastoni e Calhanoglu, altro ko Inter: chi gioca con il Frosinone",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/04-153032482/bisseck_dopo_bastoni_e_calhanoglu_altro_ko_inter_chi_gioca_con_il_frosinone/",
+      "estratto": "Continuano i problemi per Cristian Chivu che dovrà fare a meno anche del difensore tedesco",
       "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -370,
-      "pubblicato": "2026-12-04T12:58:28+00:00",
-      "squadra": "Bologna"
-    },
-    {
-      "id": "6e09b6f69d",
-      "titolo": "Il codice Chivu tra ballottaggi, infortuni e calendario pieno: nell'Inter mai dire...",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/04-153023194/il_codice_chivu_tra_ballottaggi_infortuni_e_calendario_pieno_nell_inter_mai_dire_/",
-      "estratto": "A Frosinone la 20ª formazione diversa: in media l’allenatore cambia quattro giocatori tra una gara e l’altra",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -370,
-      "pubblicato": "2026-12-04T08:43:55+00:00",
+      "pubblicato": "2026-12-04T14:15:50+00:00",
       "squadra": "Inter Milan"
     },
     {
-      "id": "524fae69bc",
-      "titolo": "I vertici del Bayern Monaco sono 'furiosi' con Joshua Kimmich dopo le sue critiche pubbliche al trattamento 'inaccettabile' riservato a Jamal Musiala, mentre la polemica continua",
-      "url": "https://www.dailymail.com/sport/football/article-16346407/Bayern-Munich-Joshua-Kimmich-Jamal-Musiala-interview-angry.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "I dirigenti del Bayern Monaco sono irritati per le dichiarazioni di Joshua Kimmich contro la gestione del club nei confronti di Jamal Musiala.",
-      "fonte": "Daily Mail",
+      "id": "d824645555",
+      "titolo": "Rodriguez via dal Torino: lo Zurigo si muove",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/05-153040888/rodriguez_via_dal_torino_lo_zurigo_si_muove/",
+      "estratto": "È rottura con il club che intende anche risparmiare sull'ingaggio: separazione a gennaio",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -400,
+      "pubblicato": "2026-12-05T05:00:00+00:00",
+      "squadra": "Torino"
+    },
+    {
+      "id": "0a2ecd608c",
+      "titolo": "James Maddison pronto al rientro per il Tottenham nel derby del nord di Londra",
+      "url": "https://www.espn.com/soccer/story/_/id/50683882/james-maddison-tottenham-arsenal-north-london-derby",
+      "estratto": "James Maddison dovrebbe tornare a disposizione del Tottenham per dare manforte alla squadra in vista del derby del nord di Londra di domenica contro l'Arsenal.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -400,
-      "pubblicato": "2026-12-04T22:25:56+00:00",
-      "squadra": "Bayern"
+      "pubblicato": "2026-12-04T12:55:54+00:00",
+      "squadra": "Derby"
     },
     {
       "id": "7e2316172f",
@@ -1063,15 +1120,15 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "1aaea950a8",
-      "titolo": "Liverpool Confidential: la verità sui contatti tra Rio Ngumoha e il Bayern Monaco, il piano per il rientro dall'infortunio di Hugo Ekitike e i Reds che si assicurano un prodigio senegalese",
-      "url": "https://www.dailymail.com/sport/football/article-16342345/Liverpool-Rio-Ngumoha-Bayern-Munich-Ekitike-Senegal-transfers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Si susseguono le voci che accostano il diciottenne Ngumoha al Bayern, con alcune indiscrezioni che suggeriscono come sia il principale obiettivo della dirigenza del colosso tedesco.",
-      "fonte": "Daily Mail",
+      "id": "11bb25cc7b",
+      "titolo": "Voci di mercato e news: Virgil van Dijk resta al Liverpool?",
+      "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara",
+      "estratto": "Secondo quanto riferito, il Liverpool si sta prendendo del tempo prima di offrire un nuovo contratto al capitano Virgil van Dijk. Tutte le ultime novità in Transfer Talk.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -400,
-      "pubblicato": "2026-12-03T16:34:34+00:00",
+      "pubblicato": "2026-12-03T21:48:10+00:00",
       "squadra": "Liverpool"
     },
     {
@@ -1099,6 +1156,18 @@
       "squadra": "Barcelona"
     },
     {
+      "id": "ee868d425e",
+      "titolo": "La Roma cade a Bologna: segna Pobega, Malen sbaglia un rigore. E a rovinare la serata di Gasperini c'è l'infortunio di Wesley",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/04-153036612/bologna-roma_diretta_segui_la_sfida_di_serie_a_il_risultato_in_tempo_reale_aggiornamenti_live/",
+      "estratto": "Al Dall'Ara nell'anticipo della 14ª giornata decisive anche le parate di Skorupski",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -430,
+      "pubblicato": "2026-12-04T18:31:13+00:00",
+      "squadra": "AS Roma"
+    },
+    {
       "id": "88244bbc22",
       "titolo": "Infortunio Cabal, si opera! Tempi lunghi e altro ko per Spalletti: il comunicato Juve",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/04-153034935/infortunio_cabal_si_opera_tempi_lunghi_e_altro_ko_per_spalletti_il_comunicato_juve/",
@@ -1109,6 +1178,18 @@
       "punteggio": -430,
       "pubblicato": "2026-12-04T16:36:26+00:00",
       "squadra": "Juventus"
+    },
+    {
+      "id": "f89d79c6e6",
+      "titolo": "Olise riporta il Bayern in vetta, Ferran Torres protagonista della vittoria Psg",
+      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/2026/12/04-153037780/olise_riporta_il_bayern_in_vetta_ferran_torres_protagonista_della_vittoria_psg/",
+      "estratto": "Basta il francese per battere il Paderborn, lo spagnolo protagonista nel successo per 2-0 a Tolosa dei ragazzi di Luis Enrique",
+      "fonte": "Tuttosport",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -480,
+      "pubblicato": "2026-12-04T21:56:34+00:00",
+      "squadra": "Bayern"
     },
     {
       "id": "0c3a6df197",
@@ -1123,28 +1204,16 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "7ec3be46d5",
-      "titolo": "Roma ko, Balerdi pensa al derby: \"Quest'anno ancora più speciale, siamo entrambe lì\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/roma-ko-balerdi-pensa-derby-quest-speciale-entrambe-li-2300536",
-      "estratto": "La Roma cade al Dall'Ara contro il Bologna.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -530,
-      "pubblicato": "2026-12-04T22:49:00+00:00",
-      "squadra": "AS Roma"
-    },
-    {
-      "id": "6039102f2f",
-      "titolo": "Lazio, Taylor e Tavares ancora parzialmente con il gruppo: la gestione fra Atalanta e derby",
-      "url": "https://www.tuttomercatoweb.com/serie-a/lazio-taylor-tavares-parzialmente-gruppo-gestione-atalanta-derby-2300513",
-      "estratto": "Arrivano novità dal campo d'allenamento della Lazio, in vista della sfida che la squadra di Gennaro Gattuso affronterà contro l'Atalanta dell'ex Maurizio Sarri.",
-      "fonte": "TMW",
+      "id": "6e09b6f69d",
+      "titolo": "Il codice Chivu tra ballottaggi, infortuni e calendario pieno: nell'Inter mai dire...",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/04-153023194/il_codice_chivu_tra_ballottaggi_infortuni_e_calendario_pieno_nell_inter_mai_dire_/",
+      "estratto": "A Frosinone la 20ª formazione diversa: in media l’allenatore cambia quattro giocatori tra una gara e l’altra",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -570,
-      "pubblicato": "2026-12-04T22:59:00+00:00",
-      "squadra": "Lazio"
+      "pubblicato": "2026-12-04T08:43:55+00:00",
+      "squadra": "Inter Milan"
     },
     {
       "id": "e2863d6fb0",
@@ -1157,18 +1226,6 @@
       "punteggio": -600,
       "pubblicato": "2026-12-04T23:39:48+00:00",
       "squadra": "Man City"
-    },
-    {
-      "id": "f89d79c6e6",
-      "titolo": "Olise riporta il Bayern in vetta, Ferran Torres protagonista della vittoria Psg",
-      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/2026/12/04-153037780/olise_riporta_il_bayern_in_vetta_ferran_torres_protagonista_della_vittoria_psg/",
-      "estratto": "Basta il francese per battere il Paderborn, lo spagnolo protagonista nel successo per 2-0 a Tolosa dei ragazzi di Luis Enrique",
-      "fonte": "Tuttosport",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -600,
-      "pubblicato": "2026-12-04T21:56:34+00:00",
-      "squadra": "Bayern"
     },
     {
       "id": "76e32ac902",
@@ -1195,15 +1252,15 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "450a202e87",
-      "titolo": "Il gol vittoria al 95° minuto di Bradley Barcola per il Liverpool contro il Sunderland vale oro colato e deve essere il momento della svolta per la sua carriera ad Anfield dopo il trasferimento da 123 milioni, scrive LEWIS STEELE",
-      "url": "https://www.dailymail.com/sport/football/article-16338643/Bradley-Barcola-Liverpool-Sunderland-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "LEWIS STEELE AD ANFIELD: Come abbiamo imparato nelle ultime settimane con Florian Wirtz e Alexander Isak, i giocatori da 100 milioni di sterline costano così tanto denaro per un motivo preciso.",
+      "id": "1aaea950a8",
+      "titolo": "Liverpool Confidential: la verità sui contatti tra Rio Ngumoha e il Bayern Monaco, il piano per il rientro dall'infortunio di Hugo Ekitike e i Reds che si assicurano un prodigio senegalese",
+      "url": "https://www.dailymail.com/sport/football/article-16342345/Liverpool-Rio-Ngumoha-Bayern-Munich-Ekitike-Senegal-transfers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Si susseguono le voci che accostano il diciottenne Ngumoha al Bayern, con alcune indiscrezioni che suggeriscono come sia il principale obiettivo della dirigenza del colosso tedesco.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -600,
-      "pubblicato": "2026-12-03T12:19:50+00:00",
+      "pubblicato": "2026-12-03T16:34:34+00:00",
       "squadra": "Liverpool"
     },
     {
@@ -1231,18 +1288,6 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "935530aa21",
-      "titolo": "Rumor di mercato, news: il Milan punta Van Dijk del Liverpool e Fernandes del Manchester United",
-      "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
-      "estratto": "Il difensore del Liverpool Virgil van Dijk e il centrocampista del Manchester United Bruno Fernandes sono nel mirino del Milan. Transfer Talk riporta le ultime novità.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -600,
-      "pubblicato": "2026-12-01T23:58:21+00:00",
-      "squadra": "Milan"
-    },
-    {
       "id": "7ba748c8a4",
       "titolo": "Sviste Di Marco, lento su Turati e quel rigore... La moviola di Juve-Sassuolo",
       "url": "https://www.corrieredellosport.it/news/calcio/moviola/2026/12/04-153027753/sviste_di_marco_lento_su_turati_e_quel_rigore_la_moviola_di_juve-sassuolo/",
@@ -1253,6 +1298,30 @@
       "punteggio": -630,
       "pubblicato": "2026-12-04T09:41:49+00:00",
       "squadra": "Juventus"
+    },
+    {
+      "id": "b1dc379750",
+      "titolo": "La Roma trova la prima sconfitta in A dopo 8 mesi. Il Bologna con Palladino continua a volare",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/roma-trova-sconfitta-8-mesi-bologna-palladino-continua-volare-2300554",
+      "estratto": "Prima sconfitta in campionato per la Roma, che non conosceva una sensazione simile in Serie A da 8 mesi.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -650,
+      "pubblicato": "2026-12-04T23:53:00+00:00",
+      "squadra": "AS Roma"
+    },
+    {
+      "id": "2c680ae6b5",
+      "titolo": "Il Bayern Monaco torna alla vittoria: Olise stende il Paderborn",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/bundesliga/2026/12/04-153041941/il_bayern_monaco_torna_alla_vittoria_olise_stende_il_paderborn/",
+      "estratto": "La squadra di Kompany ritrova i tre punti in Bundesliga grazie al sigillo della stella francese e alle parate di Ulreich",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -680,
+      "pubblicato": "2026-12-04T21:28:56+00:00",
+      "squadra": "Bayern"
     },
     {
       "id": "227ea6e861",
@@ -1267,40 +1336,16 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "a927a9f937",
-      "titolo": "Pellegrini nostalgico per la Roma: \"Potrei tornare addirittura prima di gennaio, ma vediamo\"",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153030862/pellegrini_nostalgico_per_la_roma_potrei_tornare_addirittura_prima_di_gennaio_ma_vediamo/",
-      "estratto": "Procede a gonfie vele il recupero del centrocampista, che è fermo ai box da ottobre per un infortunio muscolare e ora freme per rientrare: co's'ha detto",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -730,
-      "pubblicato": "2026-12-04T12:32:46+00:00",
-      "squadra": "AS Roma"
-    },
-    {
-      "id": "aacaf09b36",
-      "titolo": "Manchester City, il giorno del giudizio si avvicina: la stangata sembra ormai inevitabile",
-      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/manchester-city-giudizio-avvicina-stangata-ormai-inevitabile-2300538",
-      "estratto": "Mancano pochi giorni all’udienza d’appello sul caso che coinvolge il Manchester City e ovviamente l'attesa è enorme.",
-      "fonte": "TMW",
+      "id": "b6454e6d37",
+      "titolo": "Il tecnico del Man City Enzo Maresca: fate ascoltare ai tifosi l'audio delle decisioni del VAR",
+      "url": "https://www.espn.com/soccer/story/_/id/50683392/enzo-maresca-man-city-transfers",
+      "estratto": "Enzo Maresca vorrebbe che i tifosi potessero ascoltare i dialoghi tra gli arbitri durante gli episodi al VAR, all'indomani del controverso pareggio tra Manchester City e Arsenal.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -800,
-      "pubblicato": "2026-12-04T23:37:36+00:00",
+      "pubblicato": "2026-12-04T12:14:24+00:00",
       "squadra": "Man City"
-    },
-    {
-      "id": "2c680ae6b5",
-      "titolo": "Il Bayern Monaco torna alla vittoria: Olise stende il Paderborn",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/bundesliga/2026/12/04-153041941/il_bayern_monaco_torna_alla_vittoria_olise_stende_il_paderborn/",
-      "estratto": "La squadra di Kompany ritrova i tre punti in Bundesliga grazie al sigillo della stella francese e alle parate di Ulreich",
-      "fonte": "Corriere dello Sport",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -800,
-      "pubblicato": "2026-12-04T21:28:56+00:00",
-      "squadra": "Bayern"
     },
     {
       "id": "8ba72766a1",
@@ -1313,6 +1358,18 @@
       "punteggio": -800,
       "pubblicato": "2026-12-03T12:20:14+00:00",
       "squadra": "Arsenal"
+    },
+    {
+      "id": "450a202e87",
+      "titolo": "Il gol vittoria al 95° minuto di Bradley Barcola per il Liverpool contro il Sunderland vale oro colato e deve essere il momento della svolta per la sua carriera ad Anfield dopo il trasferimento da 123 milioni, scrive LEWIS STEELE",
+      "url": "https://www.dailymail.com/sport/football/article-16338643/Bradley-Barcola-Liverpool-Sunderland-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "LEWIS STEELE AD ANFIELD: Come abbiamo imparato nelle ultime settimane con Florian Wirtz e Alexander Isak, i giocatori da 100 milioni di sterline costano così tanto denaro per un motivo preciso.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -800,
+      "pubblicato": "2026-12-03T12:19:50+00:00",
+      "squadra": "Liverpool"
     },
     {
       "id": "fafa6ef24a",
@@ -1351,39 +1408,51 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "cb40a92a9e",
-      "titolo": "Yildiz vede la luce, ma per Cabal è buio pesto. E la Juventus completa l'aumento di capitale",
-      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/yildiz-vede-luce-cabal-buio-pesto-juventus-completa-aumento-capitale-2300539",
-      "estratto": "Archiviata la qualificazione ai quarti di finale di Coppa Italia grazie alla vittoria contro il Sassuolo, la Juventus ha subito rivolto la propria attenzione al campionato.",
+      "id": "dbcdeb4b02",
+      "titolo": "Serie B, Juve Stabia-Benevento: derby campano al Menti",
+      "url": "https://www.tuttomercatoweb.com/serie-b/serie-b-juve-stabia-benevento-derby-campano-menti-2300317",
+      "estratto": "La 15ª giornata di Serie BKT è pronta a scendere in campo con le gare del sabato.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -850,
-      "pubblicato": "2026-12-04T23:41:40+00:00",
+      "pubblicato": "2026-12-05T05:29:00+00:00",
       "squadra": "Juventus"
     },
     {
-      "id": "3967ad0283",
-      "titolo": "Infortunio muscolare per Wesley, Roma in emergenza sulle fasce per Champions e derby: come stanno le cose",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153044529/infortunio_muscolare_per_wesley_roma_in_emergenza_sulle_fasce_per_champions_e_derby_come_stanno_le_cose/",
-      "estratto": "Brutte notizie da Bologna: le possibili soluzioni per Gasperini sugli esterni in vista dei match contro lo Sporting e la Lazio",
+      "id": "1614b41a88",
+      "titolo": "Buone notizie per Gasperini, Malen ci sarà: le ultime sulla rifinitura della Roma prima del Bologna",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153033404/buone_notizie_per_gasperini_malen_ci_sar_le_ultime_sulla_rifinitura_della_roma_prima_del_bologna/",
+      "estratto": "L'olandese ha recuperato dopo il problema accusato contro il Monza e farà parte dei convocati per la trasferta del 'Dall'Ara', ballottaggio De Roon-Koné: i dettagli",
       "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": false,
-      "punteggio": -950,
-      "pubblicato": "2026-12-04T21:32:26+00:00",
+      "punteggio": -850,
+      "pubblicato": "2026-12-04T15:09:53+00:00",
       "squadra": "AS Roma"
     },
     {
-      "id": "b6454e6d37",
-      "titolo": "Il tecnico del Man City Enzo Maresca: fate ascoltare ai tifosi l'audio delle decisioni del VAR",
-      "url": "https://www.espn.com/soccer/story/_/id/50683392/enzo-maresca-man-city-transfers",
-      "estratto": "Enzo Maresca vorrebbe che i tifosi potessero ascoltare i dialoghi tra gli arbitri durante gli episodi al VAR, all'indomani del controverso pareggio tra Manchester City e Arsenal.",
+      "id": "072be8a9e4",
+      "titolo": "Michael Olise segna nella vittoria per 6-1, ma il Bayern ha una nuova grana per l'infortunio del portiere",
+      "url": "https://www.espn.com/soccer/story/_/id/50661798/bayern-munich-hertha-berlin-german-cup",
+      "estratto": "Il portiere del Bayern Monaco Jonas Urbig ha riportato una contusione cranica nella vittoria della squadra in Coppa di Germania contro l'Hertha Berlino, ha fatto sapere il club mercoledì.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
+      "punteggio": -880,
+      "pubblicato": "2026-12-02T17:52:04+00:00",
+      "squadra": "Bayern"
+    },
+    {
+      "id": "12b704eab8",
+      "titolo": "Alti funzionari del governo si preparano alla sconfitta del Manchester City nel ricorso contro il verdetto di colpevolezza mentre lavorano a una risposta: l'appello sarà discusso la prossima settimana",
+      "url": "https://www.dailymail.com/sport/football/article-16343715/Man-City-appeal-guilty-government-response-Andy-Burnham.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "JACK GAUGHAN: I funzionari governativi si stanno preparando all'eventualità che il Manchester City perda l'imminente appello per gravi violazioni delle regole finanziarie.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
       "punteggio": -1000,
-      "pubblicato": "2026-12-04T12:14:24+00:00",
+      "pubblicato": "2026-12-04T08:47:39+00:00",
       "squadra": "Man City"
     },
     {
@@ -1411,18 +1480,6 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "072be8a9e4",
-      "titolo": "Michael Olise segna nella vittoria per 6-1, ma il Bayern ha una nuova grana per l'infortunio del portiere",
-      "url": "https://www.espn.com/soccer/story/_/id/50661798/bayern-munich-hertha-berlin-german-cup",
-      "estratto": "Il portiere del Bayern Monaco Jonas Urbig ha riportato una contusione cranica nella vittoria della squadra in Coppa di Germania contro l'Hertha Berlino, ha fatto sapere il club mercoledì.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1000,
-      "pubblicato": "2026-12-02T17:52:04+00:00",
-      "squadra": "Bayern"
-    },
-    {
       "id": "b8b5945d2a",
       "titolo": "L'ex stella di Chelsea e Arsenal da 50 milioni di sterline Jorginho, 34 anni, fallisce un test antidoping - e rischia una squalifica di quattro anni che potrebbe di fatto chiudere la sua carriera",
       "url": "https://www.dailymail.com/sport/football/article-16338383/jorginho-fails-drugs-test-chelsea-flamengo.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1433,18 +1490,6 @@
       "punteggio": -1000,
       "pubblicato": "2026-12-02T09:23:36+00:00",
       "squadra": "Chelsea"
-    },
-    {
-      "id": "7e5c1c6c67",
-      "titolo": "Bruno Guimaraes sta 'prendendo in giro' i tifosi dell'Arsenal facendo credere loro di essere più forte di quello che è con dimostrazioni di passione, sostiene Jamie Carragher",
-      "url": "https://www.dailymail.com/sport/football/article-16335571/bruno-guimaraes-arsenal-jamie-carragher.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Jamie Carragher ha accusato Bruno Guimaraes di compiacerà il pubblico - e di 'prendere in giro' i tifosi dell'Arsenal facendo credere loro di essere migliore di quanto sia attraverso teatrali dimostrazioni di passione.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1000,
-      "pubblicato": "2026-12-01T23:54:43+00:00",
-      "squadra": "Arsenal"
     },
     {
       "id": "ae8daca028",
@@ -1459,15 +1504,15 @@
       "squadra": "Juventus"
     },
     {
-      "id": "ee868d425e",
-      "titolo": "La Roma cade a Bologna: segna Pobega, Malen sbaglia un rigore. E a rovinare la serata di Gasperini c'è l'infortunio di Wesley",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/04-153036612/bologna-roma_diretta_segui_la_sfida_di_serie_a_il_risultato_in_tempo_reale_aggiornamenti_live/",
-      "estratto": "Al Dall'Ara nell'anticipo della 14ª giornata decisive anche le parate di Skorupski",
+      "id": "fe3d2eca5e",
+      "titolo": "Dzeko non resiste a Trinità dei Monti: la dolce dedica della moglie Amra per il ritorno a Roma",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153030052/dzeko_non_resiste_a_trinit_dei_monti_la_dolce_dedica_della_moglie_amra_per_il_ritorno_a_roma/",
+      "estratto": "L'attaccante bosniaco, fresco di addio alla Nazionale, ha fatto nuovamente capolino nella Capitale, a cui è rimasto particolarmente legato",
       "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": false,
-      "punteggio": -1150,
-      "pubblicato": "2026-12-04T18:31:13+00:00",
+      "punteggio": -1050,
+      "pubblicato": "2026-12-04T11:41:25+00:00",
       "squadra": "AS Roma"
     },
     {
@@ -1483,15 +1528,15 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "12b704eab8",
-      "titolo": "Alti funzionari del governo si preparano alla sconfitta del Manchester City nel ricorso contro il verdetto di colpevolezza mentre lavorano a una risposta: l'appello sarà discusso la prossima settimana",
-      "url": "https://www.dailymail.com/sport/football/article-16343715/Man-City-appeal-guilty-government-response-Andy-Burnham.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "JACK GAUGHAN: I funzionari governativi si stanno preparando all'eventualità che il Manchester City perda l'imminente appello per gravi violazioni delle regole finanziarie.",
+      "id": "cdf7c42ea1",
+      "titolo": "Erling Haaland punta dritto al record di Sergio Aguero al Manchester City dopo la prestazione da 'autotreno' contro il Leeds che fa dimenticare i sussurri sul suo futuro, scrive JACK GAUGHAN",
+      "url": "https://www.dailymail.com/sport/football/article-16338645/Erling-Haaland-sights-set-firmly-Sergio-Agueros-Man-City-record-bulldozing-display-against-Leeds-helps-forget-murmurs-future-writes-JACK-GAUGHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Il modo in cui Erling Haaland si è fatto strada a suon di gol per diventare il secondo miglior marcatore di tutti i tempi del Manchester City aveva quell'inevitabile senso di predestinazione.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -1200,
-      "pubblicato": "2026-12-04T08:47:39+00:00",
+      "pubblicato": "2026-12-03T07:17:48+00:00",
       "squadra": "Man City"
     },
     {
@@ -1519,18 +1564,6 @@
       "squadra": "Barcelona"
     },
     {
-      "id": "0f5bc418ac",
-      "titolo": "Perché l'iper-fiducioso Emmanuel Emegha è la soluzione ai problemi di attacco del Chelsea - e come l'ex portiere ha smentito Xabi Alonso",
-      "url": "https://www.dailymail.com/sport/football/article-16333099/Emmanuel-Emegha-Chelsea-Alonso.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "KIERAN GILL: È stato chiesto a Emegha quale sia il suo mestiere. Un uomo è intervenuto dicendo che gioca nel Chelsea, ovvio. 'No, non sono un calciatore', ha risposto, guardando dritto negli occhi. 'Sono un artista'.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1200,
-      "pubblicato": "2026-12-02T02:00:46+00:00",
-      "squadra": "Chelsea"
-    },
-    {
       "id": "b7320b3ca0",
       "titolo": "Yildiz si allena in parte con il gruppo: la Juve sta per ritrovare la sua stella",
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/04-153033406/yildiz_si_allena_in_parte_con_il_gruppo_la_juve_sta_per_ritrovare_la_sua_stella/",
@@ -1555,30 +1588,6 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "1614b41a88",
-      "titolo": "Buone notizie per Gasperini, Malen ci sarà: le ultime sulla rifinitura della Roma prima del Bologna",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153033404/buone_notizie_per_gasperini_malen_ci_sar_le_ultime_sulla_rifinitura_della_roma_prima_del_bologna/",
-      "estratto": "L'olandese ha recuperato dopo il problema accusato contro il Monza e farà parte dei convocati per la trasferta del 'Dall'Ara', ballottaggio De Roon-Koné: i dettagli",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -1370,
-      "pubblicato": "2026-12-04T15:09:53+00:00",
-      "squadra": "AS Roma"
-    },
-    {
-      "id": "cdf7c42ea1",
-      "titolo": "Erling Haaland punta dritto al record di Sergio Aguero al Manchester City dopo la prestazione da 'autotreno' contro il Leeds che fa dimenticare i sussurri sul suo futuro, scrive JACK GAUGHAN",
-      "url": "https://www.dailymail.com/sport/football/article-16338645/Erling-Haaland-sights-set-firmly-Sergio-Agueros-Man-City-record-bulldozing-display-against-Leeds-helps-forget-murmurs-future-writes-JACK-GAUGHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il modo in cui Erling Haaland si è fatto strada a suon di gol per diventare il secondo miglior marcatore di tutti i tempi del Manchester City aveva quell'inevitabile senso di predestinazione.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1400,
-      "pubblicato": "2026-12-03T07:17:48+00:00",
-      "squadra": "Man City"
-    },
-    {
       "id": "0fb46cae2a",
       "titolo": "Yildiz parzialmente in gruppo, il 10 della Juve continua nel suo percorso di recupero",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/04-153031792/yildiz_parzialmente_in_gruppo_il_10_della_juve_continua_nel_suo_percorso_di_recupero/",
@@ -1591,18 +1600,6 @@
       "squadra": "Juventus"
     },
     {
-      "id": "fe3d2eca5e",
-      "titolo": "Dzeko non resiste a Trinità dei Monti: la dolce dedica della moglie Amra per il ritorno a Roma",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153030052/dzeko_non_resiste_a_trinit_dei_monti_la_dolce_dedica_della_moglie_amra_per_il_ritorno_a_roma/",
-      "estratto": "L'attaccante bosniaco, fresco di addio alla Nazionale, ha fatto nuovamente capolino nella Capitale, a cui è rimasto particolarmente legato",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -1570,
-      "pubblicato": "2026-12-04T11:41:25+00:00",
-      "squadra": "AS Roma"
-    },
-    {
       "id": "46bb635fac",
       "titolo": "Perché Mauricio Pochettino ha escluso Matheus Cunha e Bryan Mbeumo nonostante la disastrosa crisi del Man United - e i dubbi su altri due big in vista della delicata sfida con il Coventry, scrive CHRIS WHEELER",
       "url": "https://www.dailymail.com/sport/football/article-16346129/Why-Mauricio-Pochettino-dropped-Matheus-Cunha-Bryan-Mbeumo-despite-dismal-Man-Uniteds-struggles-reservations-two-stars-ahead-crunch-Coventry-clash-writes-CHRIS-WHEELER.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1611,7 +1608,7 @@
       "serie": "Estero",
       "citazione": false,
       "punteggio": -1600,
-      "pubblicato": "2026-12-04T22:47:39+00:00",
+      "pubblicato": "2026-12-05T03:47:47+00:00",
       "squadra": "Man Utd"
     },
     {
