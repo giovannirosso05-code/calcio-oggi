@@ -1,7 +1,43 @@
 {
-  "aggiornato": "2026-12-05T22:29:00.444100+00:00",
-  "totale": 48,
+  "aggiornato": "2026-12-06T03:25:52.382067+00:00",
+  "totale": 45,
   "articoli": [
+    {
+      "id": "756d285dae",
+      "titolo": "Prosegue la ricerca del nuovo commissario tecnico degli USA: il candidato numero uno Pellegrino Matarazzo \"rifiuta il colloquio\" per restare in Spagna",
+      "url": "https://www.dailymail.com/sport/football/article-16347501/USAs-search-new-soccer-head-coach-goes-No-1-candidate-turns-interview-stay-Spain.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Il tecnico Mauricio Pochettino ha lasciato la nazionale statunitense per passare al Manchester United dopo aver guidato gli americani agli ottavi di finale della Coppa del Mondo della scorsa estate.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-06T03:16:34+00:00"
+    },
+    {
+      "id": "6bd9161a06",
+      "titolo": "CELTIC 5 ST JOHNSTONE 1: Forrest eguaglia il record, ma a dei Bhoys a rilento serve un pizzico di fortuna per piegare i Saints",
+      "url": "https://www.dailymail.com/sport/football/article-16347603/CELTIC-5-ST-JOHNSTONE-1-Forrest-equals-record-sluggish-Bhoys-need-little-bit-luck-Saints.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Ed ecco che il piccolo Jamesy Forrest ha trovato il suo gol anche quest'anno. Pratica archiviata: a segno per la diciottesima stagione consecutiva.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-05T23:48:42+00:00"
+    },
+    {
+      "id": "82e9a227da",
+      "titolo": "Brentford, Andrews: \"Nella ripresa abbiamo dominato il City. Siamo una squadra di talento\"",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/brentford-andrews-nella-ripresa-dominato-city-squadra-talento-2300904",
+      "estratto": "Grande soddisfazione per Keith Andrews dopo l'1-1 conquistato contro il Manchester City.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "pubblicato": "2026-12-05T23:26:01+00:00"
+    },
+    {
+      "id": "237870b9b6",
+      "titolo": "Il Crystal Palace crolla ancora nel finale per la seconda volta in una settimana: subisce TRE gol negli ultimi 11 minuti e pareggia con l'Aston Villa. E la squadra di Unai Emery trasforma ancora una volta i fischi in applausi, scrive JAMES SHARPE",
+      "url": "https://www.dailymail.com/sport/football/article-16342503/Crystal-Palace-suffer-dramatic-late-collapse-second-time-week-conceding-THREE-times-final-11-minutes-draw-Aston-Villa-Unai-Emerys-transform-boos-cheers-writes-JAMES-SHARPE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "JAMES SHARPE A VILLA PARK: Eppure, in qualche modo, stava accadendo a loro. \"Possiamo giocare contro di voi ogni settimana?\", cantavano. Nel finale non lo cantavano più.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-05T23:02:48+00:00"
+    },
     {
       "id": "4538a40427",
       "titolo": "Vrancken soddisfatto della reazione della squadra: la svolta nel secondo tempo scatena la pioggia di gol",
@@ -48,15 +84,6 @@
       "pubblicato": "2026-12-05T20:05:23+00:00"
     },
     {
-      "id": "6bd9161a06",
-      "titolo": "CELTIC 5 ST JOHNSTONE 1: Forrest eguaglia il record, ma a dei Bhoys a rilento serve un pizzico di fortuna per piegare i Saints",
-      "url": "https://www.dailymail.com/sport/football/article-16347603/CELTIC-5-ST-JOHNSTONE-1-Forrest-equals-record-sluggish-Bhoys-need-little-bit-luck-Saints.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Ed ecco che il piccolo Jamesy Forrest ha trovato il suo gol anche quest'anno. Pratica archiviata: a segno per la diciottesima stagione consecutiva.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-05T20:04:20+00:00"
-    },
-    {
       "id": "63199fa4a7",
       "titolo": "Tris del Villarreal sulla Real Sociedad, colpaccio Deportivo",
       "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/liga/2026/12/05-153051971/tris_del_villarreal_sulla_real_sociedad_colpaccio_deportivo/",
@@ -91,15 +118,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-05T18:56:47+00:00"
-    },
-    {
-      "id": "237870b9b6",
-      "titolo": "Il Crystal Palace crolla ancora nel finale per la seconda volta in una settimana: subisce TRE gol negli ultimi 11 minuti e pareggia con l'Aston Villa. E la squadra di Unai Emery trasforma ancora una volta i fischi in applausi, scrive JAMES SHARPE",
-      "url": "https://www.dailymail.com/sport/football/article-16342503/Crystal-Palace-suffer-dramatic-late-collapse-second-time-week-conceding-THREE-times-final-11-minutes-draw-Aston-Villa-Unai-Emerys-transform-boos-cheers-writes-JAMES-SHARPE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "JAMES SHARPE A VILLA PARK: Eppure, in qualche modo, stava accadendo a loro. \"Possiamo giocare contro di voi ogni settimana?\", cantavano. Nel finale non lo cantavano più.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-05T18:14:19+00:00"
     },
     {
       "id": "74346fd98f",
@@ -388,51 +406,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-03T07:46:43+00:00"
-    },
-    {
-      "id": "02321b89b7",
-      "titolo": "O'Neill dice che a gennaio \"chiuderà a chiave Duran\" per tenerlo lontano da occhi indiscreti dopo che l'attaccante ha steso il Dundee",
-      "url": "https://www.dailymail.com/sport/football/article-16340645/ONeill-Duran-Celtic.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Martin O'Neill ha ribadito che Camilo Duran non si muoverà a gennaio dopo che la sua doppietta a Dens Park ha portato il suo bottino stagionale a 18 reti.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-02T23:55:56+00:00"
-    },
-    {
-      "id": "673adf0d9f",
-      "titolo": "L'Inghilterra compie un PASSO DA GIGANTE verso la qualificazione ai Mondiali femminili dopo aver travolto l'Ucraina nell'andata dei playoff, ma restano interrogativi per la squadra di Sarina Wiegman",
-      "url": "https://www.dailymail.com/sport/football/article-16335427/england-ukraine-world-cup-qualifier.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "TARA ANSON-WALSH AL PINATAR ARENA: L'Inghilterra ha un piede e mezzo nei Mondiali femminili della prossima estate dopo aver sconfitto l'Ucraina 4-0 in Spagna grazie a",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-02T23:44:31+00:00"
-    },
-    {
-      "id": "72edd73dd3",
-      "titolo": "Derek McInnes prevede una crescita costante per il suo uomo chiave Minsu dopo che si è sbloccato con i Rangers",
-      "url": "https://www.dailymail.com/sport/football/article-16340665/Derek-McInnes-tips-star-man-Minsu-strength-strength-getting-mark-Rangers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il tecnico dei Rangers Derek McInnes è fiducioso che i gol cominceranno ad arrivare per Minsu Kim, dopo che il sudcoreano ha finalmente rotto il ghiaccio con il club di Ibrox.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-02T23:43:34+00:00"
-    },
-    {
-      "id": "7a13e5754e",
-      "titolo": "'Voglio farmi un nome. Credo che sarò inarrestabile': ANTHONY ELANGA sul potenziale 'spaventoso' del Newcastle, sui 'miglioramenti dell'un per cento' ottenuti da Zlatan e Ronaldo, e sul parlare in spagnolo con ChatGPT",
-      "url": "https://www.dailymail.com/sport/football/article-16333097/Anthony-Elanga-interview-Newcastle-Zlatan-Ronaldo.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "INTERVISTA ESCLUISVA DI CRAIG HOPE: Anthony Elanga chiede se può dire una parolaccia. Per un uomo che parla quattro lingue, solo un linguaggio scurrile può catturare ciò che si prova dopo due sconfitte contro il Sunderland.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-02T23:42:39+00:00"
-    },
-    {
-      "id": "a9efe2dad5",
-      "titolo": "HEARTS 4 ABERDEEN 1: Braga torna ai suoi livelli mentre gli uomini di Gorgie travolgono gli avversari e riportano alla realtà il tecnico dei Dons Frick",
-      "url": "https://www.dailymail.com/sport/football/article-16340727/Hearts-Aberdeen-Braga-Frick.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "A voler essere completamente onesti, gli Hearts – al di là dei toni enfatici seguiti alla vittoria di domenica contro il Celtic – non vinceranno il campionato in questa stagione.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-02T23:40:48+00:00"
     }
   ]
 }
