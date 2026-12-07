@@ -1,7 +1,16 @@
 {
-  "aggiornato": "2026-12-07T02:15:40.640108+00:00",
-  "totale": 39,
+  "aggiornato": "2026-12-07T11:54:42.364861+00:00",
+  "totale": 37,
   "articoli": [
+    {
+      "id": "aeb051f928",
+      "titolo": "Un disastro in 154 secondi. Dedic rovina il derby a Jaissle: \"È stato poco intelligente\"",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/disastro-154-secondi-dedic-rovina-derby-jaissle-e-intelligente-2301352",
+      "estratto": "La domenica da incubo di Amar Dedic costa carissima al Newcastle.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "pubblicato": "2026-12-07T11:44:15+00:00"
+    },
     {
       "id": "df66c31354",
       "titolo": "Verso Wembley: come il Chesterfield è risorto dagli anni bui per sognare di nuovo la gloria in FA Cup",
@@ -9,7 +18,34 @@
       "estratto": "Dopo la vittoria al primo turno di FA Cup del Cheltenham, Steve Cotterill sembrava un uomo tornato a casa, all'opera con la sua solita magia. La sfortuna di Cotterill è quella di arrivare in un club in ascesa dopo periodi molto bui.",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "pubblicato": "2026-12-07T02:00:46+00:00"
+      "pubblicato": "2026-12-07T07:58:18+00:00"
+    },
+    {
+      "id": "0395b287aa",
+      "titolo": "L'Inghilterra rischia una controversa sfida con Israele nel girone di qualificazione a Euro 2028 e potrebbe giocare in campo neutro: gli uomini di Thomas Tuchel conoscono il proprio destino",
+      "url": "https://www.dailymail.com/sport/football/article-16342583/england-israel-euro-2028-qualifiers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "I Three Lions sono stati inseriti in due possibili gruppi di qualificazione durante il sorteggio di domenica a Belfast, con il calendario finale che dipenderà dal quarto di finale di Nations League contro la Norvegia.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-07T07:58:15+00:00"
+    },
+    {
+      "id": "edc01c7cbe",
+      "titolo": "Alvaro Arbeloa è furioso per l'infortunio di Josh King - mentre i tifosi dell'Everton contestano la squadra dopo il pari con il Fulham: \"Se dico quello che penso, mi mandano in Spagna\"",
+      "url": "https://www.dailymail.com/sport/football/article-16349283/Everton-2-2-Fulham-Premier-League-2026-27-Result.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "MIKE WHALLEY ALL'HILL DICKINSON STADIUM: Alvaro Arbeloa non ha osato dire ciò che pensa veramente del duro intervento che ha lasciato King con una caviglia danneggiata.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-07T07:53:41+00:00"
+    },
+    {
+      "id": "88b56b1239",
+      "titolo": "La Scozia di Sebastien Pocognoli affronterà Danimarca e Svizzera nelle qualificazioni a Euro 2028",
+      "url": "https://www.dailymail.com/sport/football/article-16349331/Pocognoli-Scotland-Denmark-Switzerland.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "La Scozia ha ricevuto un incarico impegnativo nelle qualificazioni a Euro 2028 dopo un sorteggio che l'ha inserita nello stesso gruppo di Danimarca, Svizzera, Lettonia e Malta.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-07T07:52:41+00:00"
     },
     {
       "id": "a7db4ea1e6",
@@ -21,15 +57,6 @@
       "pubblicato": "2026-12-06T23:41:37+00:00"
     },
     {
-      "id": "0395b287aa",
-      "titolo": "L'Inghilterra rischia una controversa sfida con Israele nel girone di qualificazione a Euro 2028 e potrebbe giocare in campo neutro: gli uomini di Thomas Tuchel conoscono il proprio destino",
-      "url": "https://www.dailymail.com/sport/football/article-16342583/england-israel-euro-2028-qualifiers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "I Three Lions sono stati inseriti in due possibili gruppi di qualificazione durante il sorteggio di domenica a Belfast, con il calendario finale che dipenderà dal quarto di finale di Nations League contro la Norvegia.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-06T23:09:29+00:00"
-    },
-    {
       "id": "d3cf9133a1",
       "titolo": "Addio a Brian Scovell: la leggenda del Daily Mail ed ex firma di punta del calcio e del cricket si spegne a 91 anni",
       "url": "https://www.dailymail.com/sport/football/article-16349583/Brian-Scovell-Daily-Mails-legendary-former-senior-football-cricket-writer-dies-aged-91.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -39,15 +66,6 @@
       "pubblicato": "2026-12-06T21:10:37+00:00"
     },
     {
-      "id": "88b56b1239",
-      "titolo": "La Scozia di Sebastien Pocognoli affronterà Danimarca e Svizzera nelle qualificazioni a Euro 2028",
-      "url": "https://www.dailymail.com/sport/football/article-16349331/Pocognoli-Scotland-Denmark-Switzerland.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "La Scozia ha ricevuto un incarico impegnativo nelle qualificazioni a Euro 2028 dopo un sorteggio che l'ha inserita nello stesso gruppo di Danimarca, Svizzera, Lettonia e Malta.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-06T20:48:08+00:00"
-    },
-    {
       "id": "5d67f376b7",
       "titolo": "Ammonizione di Sandro Tonali \"ridicola\" nel derby del nord di Londra - Gary Neville",
       "url": "https://www.espn.com/soccer/story/_/id/50704957/gary-neville-sandro-tonali-tottenham-arsenal",
@@ -55,15 +73,6 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "pubblicato": "2026-12-06T19:25:24+00:00"
-    },
-    {
-      "id": "edc01c7cbe",
-      "titolo": "Alvaro Arbeloa è furioso per l'infortunio di Josh King - mentre i tifosi dell'Everton contestano la squadra dopo il pari con il Fulham: \"Se dico quello che penso, mi mandano in Spagna\"",
-      "url": "https://www.dailymail.com/sport/football/article-16349283/Everton-2-2-Fulham-Premier-League-2026-27-Result.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "MIKE WHALLEY ALL'HILL DICKINSON STADIUM: Alvaro Arbeloa non ha osato dire ciò che pensa veramente del duro intervento che ha lasciato King con una caviglia danneggiata.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-06T19:08:02+00:00"
     },
     {
       "id": "0e572dd6b6",
@@ -109,15 +118,6 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "pubblicato": "2026-12-06T16:32:08+00:00"
-    },
-    {
-      "id": "b6007d8fe9",
-      "titolo": "Pochettino dà la colpa al riscaldamento affrettato dopo le proteste per l'infortunio di Yoro e chiede una revisione alla PL",
-      "url": "https://www.espn.com/soccer/story/_/id/50702448/man-united-leny-yoro-injury-pochettino-protests",
-      "estratto": "Mauricio Pochettino ha attribuito il riscaldamento affrettato, a causa dei pesanti ritardi del Manchester United, all'infortunio di Leny Yoro e ha chiesto alla Premier League di rivedere i protocolli associati.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-06T15:49:49+00:00"
     },
     {
       "id": "018a02445a",
@@ -334,24 +334,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-04T13:13:12+00:00"
-    },
-    {
-      "id": "b63c3b0b47",
-      "titolo": "Quando apre e chiude il mercato di riparazione di gennaio 2027 per la Premier League e gli altri tornei?",
-      "url": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
-      "estratto": "Scopri quando terminerà la sessione invernale di calciomercato 2027 in Premier League, LaLiga, Serie A, Bundesliga e Ligue 1.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-04T09:58:08+00:00"
-    },
-    {
-      "id": "641d4cfcde",
-      "titolo": "L'ex stella della Premier League Wilfried Zaha attacca duramente l'ex compagna per avergli negato di vedere suo figlio nonostante abbia pagato avvocati per \"milioni\"",
-      "url": "https://www.dailymail.com/sport/football/article-16340075/Former-Premier-League-star-Wilfried-Zaha-ex-partner-refusing-access-son-paying-lawyers-millions-social-media-rant.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "L'ex stella della Premier League Wilfried Zaha ha lanciato un attacco clamoroso contro la sua ex compagna e le \"leggi imperfette nel Regno Unito\" che, a suo dire, gli impediscono di vedere suo figlio.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-04T09:44:13+00:00"
     }
   ]
 }
