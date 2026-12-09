@@ -1,15 +1,42 @@
 {
-  "aggiornato": "2026-12-08T23:34:07.895992+00:00",
-  "totale": 32,
+  "aggiornato": "2026-12-09T07:58:59.056476+00:00",
+  "totale": 30,
   "articoli": [
     {
-      "id": "75297b3068",
-      "titolo": "Enzo Maresca: la sostituzione anticipata di Elliot Anderson contro il Barcellona dovuta al timore di un'espulsione",
-      "url": "https://www.espn.com/soccer/story/_/id/50726039/enzo-maresca-elliot-anderson-man-city-barcelona",
-      "estratto": "Enzo Maresca ha dichiarato di aver sostituito Elliot Anderson dopo 49 minuti della sconfitta per 2-1 del Manchester City contro il Barcellona per evitargli un cartellino rosso al Camp Nou.",
+      "id": "afc156e609",
+      "titolo": "Classifica di 10 delle migliori squadre d'Europa per profondità di rosa: chi è il numero 1 in ogni ruolo?",
+      "url": "https://www.espn.com/soccer/story/_/id/50683796/ranking-european-team-squad-depth-transfers",
+      "estratto": "Quali sono i reparti più forti e più deboli dei principali club europei? Abbiamo messo alla prova questa domanda per analizzare perché l'Arsenal fatica in attacco e il Barcellona ha bisogno di maggiore qualità difensiva.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-09T07:49:16+00:00"
+    },
+    {
+      "id": "edb1cba94c",
+      "titolo": "Calciomercato, indiscrezioni e notizie: Man United e Chelsea su Martin Baturina del Como",
+      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
+      "estratto": "Due colossi della Premier League puntano a rinforzare il centrocampo acquistando Martin Baturina del Como. Tutti gli aggiornamenti su Transfer Talk.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-09T02:11:32+00:00"
+    },
+    {
+      "id": "2175d5cdbf",
+      "titolo": "L'astro nascente del Lille Maxima Goffi spera di seguire le orme del colpo da 52 milioni Leny Yoro, mentre i club di Premier League puntano il nuovo talento francese",
+      "url": "https://www.dailymail.com/sport/football/article-16354869/Lilles-teenage-sensation-Maxima-Goffi-hoping-follow-52m-Leny-Yoros-footsteps-Premier-League-clubs-circle-Frances-latest-rising-star.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Una delle migliori fucine di talenti all'estero per la Premier League sta plasmando un altro gioiello destinato ad attirare l'attenzione dei top club inglesi.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-09T00:02:12+00:00"
+    },
+    {
+      "id": "8d4f6ac4af",
+      "titolo": "Chi detiene il record di gol e assist di tutti i tempi in Champions League?",
+      "url": "https://www.espn.com/soccer/story/_/id/43810752/who-most-champions-league-goals-assists-all",
+      "estratto": "Cristiano Ronaldo guida la classifica all-time di gol e assist in Champions League. Scopri quali altre stelle del calcio si trovano dietro di lui.",
       "fonte": "ESPN",
       "serie": "Champions",
-      "pubblicato": "2026-12-08T23:30:27+00:00"
+      "pubblicato": "2026-12-08T23:50:54+00:00"
     },
     {
       "id": "18430cb5a5",
@@ -19,24 +46,6 @@
       "fonte": "ESPN",
       "serie": "Champions",
       "pubblicato": "2026-12-08T23:13:42+00:00"
-    },
-    {
-      "id": "2175d5cdbf",
-      "titolo": "L'astro nascente del Lille Maxima Goffi spera di seguire le orme del colpo da 52 milioni Leny Yoro, mentre i club di Premier League puntano il nuovo talento francese",
-      "url": "https://www.dailymail.com/sport/football/article-16354869/Lilles-teenage-sensation-Maxima-Goffi-hoping-follow-52m-Leny-Yoros-footsteps-Premier-League-clubs-circle-Frances-latest-rising-star.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Una delle migliori fucine di talenti all'estero per la Premier League sta plasmando un altro gioiello destinato ad attirare l'attenzione dei top club inglesi.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-08T22:43:25+00:00"
-    },
-    {
-      "id": "edb1cba94c",
-      "titolo": "Calciomercato, indiscrezioni e notizie: Man United e Chelsea su Martin Baturina del Como",
-      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-      "estratto": "Due colossi della Premier League puntano a rinforzare il centrocampo acquistando Martin Baturina del Como. Tutti gli aggiornamenti su Transfer Talk.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-08T22:34:45+00:00"
     },
     {
       "id": "5a387fae2f",
@@ -73,15 +82,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-08T10:24:38+00:00"
-    },
-    {
-      "id": "6997bdf0af",
-      "titolo": "Un derby alla Maestrelli",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/08-153138049/un_derby_alla_maestrelli/",
-      "estratto": "Dalla Lazio di Tommaso a quella di Rino: a 54 anni di distanza, un derby per il primato che sembra già visto",
-      "fonte": "Corriere dello Sport",
-      "serie": "Estero",
-      "pubblicato": "2026-12-08T09:19:15+00:00"
     },
     {
       "id": "b64714e8c6",
@@ -127,15 +127,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-07T18:38:19+00:00"
-    },
-    {
-      "id": "90ae1e1c3c",
-      "titolo": "Luis Enrique alla vigilia della sfida di Champions League con l'Aston Villa: \"Peccato\" aver perso Ibrahim Mbaye",
-      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
-      "estratto": "L'allenatore del Paris Saint-Germain Luis Enrique ha ammesso il proprio rammarico per aver lasciato partire Ibrahim Mbaye quest'estate, mentre si prepara ad affrontare il giovane talento dell'Aston Villa nella notte di martedì in Champions League.",
-      "fonte": "ESPN",
-      "serie": "Champions",
-      "pubblicato": "2026-12-07T18:23:44+00:00"
     },
     {
       "id": "f420956f0d",
@@ -280,15 +271,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-06T09:15:53+00:00"
-    },
-    {
-      "id": "756d285dae",
-      "titolo": "Prosegue la ricerca del nuovo commissario tecnico degli USA: il candidato numero uno Pellegrino Matarazzo \"rifiuta il colloquio\" per restare in Spagna",
-      "url": "https://www.dailymail.com/sport/football/article-16347501/USAs-search-new-soccer-head-coach-goes-No-1-candidate-turns-interview-stay-Spain.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il tecnico Mauricio Pochettino ha lasciato la nazionale statunitense per passare al Manchester United dopo aver guidato gli americani agli ottavi di finale della Coppa del Mondo della scorsa estate.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-06T03:16:34+00:00"
     }
   ]
 }
