@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-17T19:32:26.765138+00:00",
-  "totale": 136,
+  "aggiornato": "2026-12-17T23:04:57.656494+00:00",
+  "totale": 138,
   "articoli": [
     {
       "id": "c8c24a0427",
@@ -15,6 +15,17 @@
       "squadra": "Man Utd"
     },
     {
+      "id": "dcf118a311",
+      "titolo": "Marsiglia penalizzato di un punto in Ligue 1 e ora a -9 dal Psg: il motivo e perché non farà ricorso",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/ligue-1/2026/12/17-153368539/marsiglia_penalizzato_di_un_punto_in_ligue_1_e_ora_a_-9_dal_psg_il_motivo_e_perch_non_far_ricorso/",
+      "estratto": "Il club marsigliese sanzionato dall'organismo di controllo finanziario del calcio francese: i dettagli",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 300,
+      "pubblicato": "2026-12-17T21:11:51+00:00"
+    },
+    {
       "id": "815dee892d",
       "titolo": "Conte torna a Napoli: \"Nasco tifoso della Juve, qui due anni intensi. Che soddisfazione vincere con una squadra del Sud\"",
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/17-153360760/conte_due_anni_intensi_a_napoli_primo_allenatore_del_sud_a_vincere_con_una_squadra_del_sud/",
@@ -27,15 +38,15 @@
       "squadra": "Napoli"
     },
     {
-      "id": "84b0f13b1c",
-      "titolo": "Chelsea e Manchester United su Quansah: il Leverkusen non vuole cederlo a gennaio",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/chelsea-manchester-united-quansah-leverkusen-vuole-cederlo-gennaio-2304786",
-      "estratto": "Chelsea e Manchester United sono tra i club interessati a riportare Jarell Quansah in Premier League.",
-      "fonte": "TMW",
+      "id": "f5e24ba8ff",
+      "titolo": "João Pedro verso il rientro nel Chelsea contro l'Aston Villa dopo 2 mesi di stop",
+      "url": "https://www.espn.com/soccer/story/_/id/50810749/chelsea-joao-pedro-injury-return-aston-villa",
+      "estratto": "João Pedro è in lizza per tornare a disposizione del Chelsea nella sfida di lunedì contro l'Aston Villa, come confermato giovedì dal tecnico Xabi Alonso.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": 120,
-      "pubblicato": "2026-12-17T18:42:19+00:00",
+      "pubblicato": "2026-12-17T18:25:33+00:00",
       "squadra": "Chelsea "
     },
     {
@@ -75,52 +86,51 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "ba379859e8",
-      "titolo": "Cardinale: \"Amo questo Milan, potremmo non fare mercato. E non è questione di budget\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/cardinale-mercato-miglioriamo-milan-questione-budget-2304808",
-      "estratto": "Gerry Cardinale, proprietario del Milan, ha parlato dalla festa di Natale dei rossoneri: \"Per me spendere del tempo qui oggi è stato veramente speciale.",
+      "id": "7dcfe740f6",
+      "titolo": "Atalanta, Sarri: \"Complimenti ai ragazzi. Rigore? Doveva batterlo Ederson\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/sarri-atalanta-mjallby-conference-league-dichiarazioni-conferenza-stampa-2304633",
+      "estratto": "23:00 - Maurizio Sarri, allenatore dell’Atalanta, ha commentato così in conferenza stampa il match contro il Mjallby nel post gara.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
-      "punteggio": 70,
-      "pubblicato": "2026-12-17T19:26:03+00:00",
-      "squadra": "Milan"
-    },
-    {
-      "id": "2a06b0c4c7",
-      "titolo": "Atalanta, Sarri: \"Formazione? Non penso al Napoli, siamo concentrati sul Mjallby\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-sarri-formazione-penso-napoli-concentrati-mjallby-2304806",
-      "estratto": "L'Atalanta si prepara ad affrontare il Mjallby nella sesta giornata della fase a campionato di Europa Conference League.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 70,
-      "pubblicato": "2026-12-17T19:22:53+00:00",
+      "punteggio": 90,
+      "pubblicato": "2026-12-17T22:44:00+00:00",
       "squadra": "Atalanta"
     },
     {
-      "id": "5aff81b25b",
-      "titolo": "Giovanni Galli: \"Juve senza identità e storia condivisa, nonostante Spalletti. E chi li fa i gol?",
-      "url": "https://www.tuttomercatoweb.com/serie-a/giovanni-galli-juve-identita-storia-condivisa-spalletti-gol-2304729",
-      "estratto": "Ospite degli studi di TUTTOmercatoWEB.",
+      "id": "b39941a419",
+      "titolo": "Milan, che assist da Endrick: \"Decisione chiara\", palla a Cardinale. E Mourinho?",
+      "url": "https://www.tuttomercatoweb.com/serie-a/milan-assist-endrick-decisione-chiara-palla-cardinale-mourinho-2304875",
+      "estratto": "\"Voglio andarmene\": che assist da Endrick per il Milan.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 70,
-      "pubblicato": "2026-12-17T19:19:00+00:00",
-      "squadra": "Juventus"
+      "pubblicato": "2026-12-17T22:57:00+00:00",
+      "squadra": "Milan"
     },
     {
-      "id": "864f6a96c7",
-      "titolo": "Hernanes: \"La Lazio lassù mi gasa. Inter e Roma sono entrambe più forti come rosa\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/hernanes-la-lazio-lassu-gasa-inter-roma-entrambe-forti-rosa-2304793",
-      "estratto": "L'ex centrocampista Hernanes è stato intervistato dall'edizione online del Corriere della Sera e dice la sua sui principali temi di Serie A.",
-      "fonte": "TMW",
+      "id": "64b20b4cf0",
+      "titolo": "Nuove rivelazioni su Bakola e la rissa tra Rabiot e Rowe: “Perché è crollato a terra”",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/2026/12/17-153368743/nuove_rivelazioni_su_bakola_e_la_rissa_tra_rabiot_e_rowe_perch_crollato_a_terra/",
+      "estratto": "A quasi un anno e mezzo dalla lite nello spogliatoio del Marsiglia emergono nuovi dettagli sulle condizioni del giovane centrocampista, oggi al Sassuolo",
+      "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 70,
-      "pubblicato": "2026-12-17T18:38:27+00:00",
-      "squadra": "Lazio"
+      "pubblicato": "2026-12-17T21:33:12+00:00"
+    },
+    {
+      "id": "3493b29d33",
+      "titolo": "\"Da ABC del calcio\", Ravanelli spiana la Juve: \"In campo la paura e senza dignità, manca disciplina\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/17-153367149/da_abc_del_calcio_ravanelli_spiana_la_juve_in_campo_la_paura_e_senza_dignit_manca_disciplina/",
+      "estratto": "Penna Bianca durissimo a Tuttosport: \"A Roma per fare risultato serve una squadra che quest'anno non abbiamo mai visto. Su Woltemade e Yildiz...\"",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 70,
+      "pubblicato": "2026-12-17T19:44:32+00:00",
+      "squadra": "Juventus"
     },
     {
       "id": "355217070b",
@@ -147,6 +157,88 @@
       "squadra": "Inter Milan"
     },
     {
+      "id": "d46d55e9c8",
+      "titolo": "Mandas al veleno: \"Tutti credevano in me, tranne Sarri. Sono tornato alla Lazio grazie a Gattuso\"",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/17-153362281/mandas_al_veleno_tutti_credevano_in_me_tranne_sarri_sono_tornato_alla_lazio_grazie_a_gattuso/",
+      "estratto": "Il portiere biancoceleste si racconta e svela alcuni retroscena sulla scorsa stagione e il trasferimento al Bournemouth: \"Dovevo andarmene, non vedevo futuro\"",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 70,
+      "pubblicato": "2026-12-17T12:02:50+00:00",
+      "squadra": "Lazio"
+    },
+    {
+      "id": "16b473f695",
+      "titolo": "Vicenza, Zonta: \"Concentrati per l'obiettivo. Parole Rosso? Con Gallo avevamo un buon rapporto\"",
+      "url": "https://www.tuttomercatoweb.com/serie-b/vicenza-zonta-concentrati-obiettivo-parole-rosso-gallo-buon-rapporto-2304869",
+      "estratto": "“Qualche pensiero c’è e ne abbiamo parlato però badiamo solo al campo e cerchiamo di assorbire il prima possibile certe notizie”.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 40,
+      "pubblicato": "2026-12-17T23:04:27+00:00",
+      "squadra": "Vicenza"
+    },
+    {
+      "id": "3bc5f8d4f3",
+      "titolo": "Ghoulam controcorrente: \"La reazione di McTominay non è di una rosa che ha mollato Allegri\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/ghoulam-controcorrente-la-reazione-mctominay-rosa-mollato-allegri-2304753",
+      "estratto": "\"Napoli mi manca, ho vissuto nove anni della mia vita lì\".",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 40,
+      "pubblicato": "2026-12-17T22:59:43+00:00"
+    },
+    {
+      "id": "bacf94d866",
+      "titolo": "Riecco il vero Scamacca? Minotti: \"Il secondo è un gol dei suoi: attacco registrato per Sarri\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/vero-scamacca-minotti-il-gol-suoi-attacco-registrato-sarri-2304860",
+      "estratto": "L'Atalanta sbriga facilmente la pratica Mjallby: 4-0 agli svedesi nell'ultima giornata della League Phase di Conference League e accesso diretto agli ottavi di finale di Conference League.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 40,
+      "pubblicato": "2026-12-17T22:53:00+00:00"
+    },
+    {
+      "id": "98026a93a0",
+      "titolo": "Ascoli, i tifosi scaldano la sfida col Modena: \"Coreografia coordinata fra Curva e Tribuna\"",
+      "url": "https://www.tuttomercatoweb.com/serie-b/ascoli-tifosi-scaldano-sfida-modena-coreografia-coordinata-curva-tribuna-2304863",
+      "estratto": "\"Sabato è una partita molto importante.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 40,
+      "pubblicato": "2026-12-17T22:49:18+00:00",
+      "squadra": "Ascoli"
+    },
+    {
+      "id": "af38839b15",
+      "titolo": "Lecce, Di Francesco 'risponde' ai fischi dopo il Sassuolo: \"Servirebbe più sostegno e fiducia\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/lecce-francesco-risponde-fischi-sassuolo-servirebbe-sostegno-fiducia-2304741",
+      "estratto": "Il ko incassato contro il Sassuolo ha lasciato qualche scoria in casa Lecce, fischiatissimo dal Via del Mare lo scorso weekend.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 40,
+      "pubblicato": "2026-12-17T22:45:09+00:00",
+      "squadra": "Lecce"
+    },
+    {
+      "id": "48e86a3ca8",
+      "titolo": "Benevento, Simonetti: \"Momento positivo per me e il club. Futuro? Voglio restare qui\"",
+      "url": "https://www.tuttomercatoweb.com/serie-b/benevento-simonetti-momento-positivo-club-futuro-voglio-restare-qui-2304843",
+      "estratto": "Rientrato in campo a pieno regime nelle ultime settimane dopo l’infortunio al legamento crociato il centrocampista Pier Luigi Simonetti ha parlato delle due gare da titolare giocate contro Padova e Mantova in cui sono arrivati quattro punti: “È un mo",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 40,
+      "pubblicato": "2026-12-17T22:36:18+00:00",
+      "squadra": "Benevento"
+    },
+    {
       "id": "93b7f197ca",
       "titolo": "Italia, Galliani e Mancini primo contatto: \"Per voi come fossi un presidente di club\"",
       "url": "https://www.tuttosport.com/news/calcio/italia/2026/12/17-153367169/italia_galliani_e_mancini_primo_contatto_per_voi_come_fossi_un_presidente_di_club/",
@@ -156,28 +248,6 @@
       "citazione": true,
       "punteggio": 40,
       "pubblicato": "2026-12-17T19:20:13+00:00"
-    },
-    {
-      "id": "a508aeaaec",
-      "titolo": "Il segreto dell'energia di Zappacosta: \"Negli anni capisci le partite in cui puoi riposarti\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/segreto-energia-zappacosta-negli-capisci-partite-puoi-riposarti-2304799",
-      "estratto": "Davide Zappacosta, esterno dell'Atalanta, ha parlato a Sky Sport prima della partita di stasera contro gli svedesi del Mjallby che chiuderà il cammino nella Fase Campionato di Conference League: \"Abbiamo un obiettivo chiaro e siamo nelle condizioni d",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-17T18:45:43+00:00"
-    },
-    {
-      "id": "4443e9e68d",
-      "titolo": "La FA scarica Infantino: \"Il caso Balogun il punto di svolta, meritiamo di sapere cosa è successo\"",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/scarica-infantino-il-balogun-punto-svolta-meritiamo-sapere-successo-2304784",
-      "estratto": "La Federazione inglese prende ufficialmente le distanze da Gianni Infantino, presidente della FIFA e già candidato a un nuovo mandato nelle elezioni del 2027.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-17T18:19:08+00:00"
     },
     {
       "id": "42ed68bbe4",
@@ -235,30 +305,6 @@
       "pubblicato": "2026-12-17T09:04:37+00:00"
     },
     {
-      "id": "3b285bdcff",
-      "titolo": "Mourinho ribadisce: “Endrick resterà al Real Madrid”",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/2026/12/17-153357702/mourinho_ribadisce_endrick_rester_al_real_madrid/",
-      "estratto": "L'allenatore portoghese blinda il baby brasiliano che piace tanto al Milan: i dettagli",
-      "fonte": "Corriere dello Sport",
-      "serie": "Estero",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-17T08:01:04+00:00",
-      "squadra": "Real Madrid"
-    },
-    {
-      "id": "70a8ee75a6",
-      "titolo": "Guido Pagliuca: \"Carrarese ambiziosa e umile\"",
-      "url": "https://www.tuttosport.com/news/calcio/serie-b/carrarese/2026/12/17-153349091/guido_pagliuca_carrarese_ambiziosa_e_umile/",
-      "estratto": "Subentrato dopo cinque giornate con la squadra a 1 punto, l'ha portata in zona playoff",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-17T05:30:00+00:00",
-      "squadra": "Carrarese"
-    },
-    {
       "id": "6951cd7a2f",
       "titolo": "Steven Gerrard dice ad Arne Slot di stare zitto: la leggenda del Liverpool afferma che la sua ex squadra è stata 'terribile' e 'noiosa' con l'olandese la scorsa stagione - dopo che l'ex tecnico si è lamentato del fatto che sarebbe ancora in carica se non avesse vinto il campionato",
       "url": "https://www.dailymail.com/sport/football/article-16369047/Steven-Gerrard-tells-Arne-Slot-quiet-Liverpool-legend-says-former-team-terrible-boring-Dutchman-season-ex-boss-complained-hed-charge-hadnt-won-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -294,6 +340,109 @@
       "pubblicato": "2026-12-16T20:08:12+00:00"
     },
     {
+      "id": "da979c224c",
+      "titolo": "Ranking UEFA per il 5° posto Champions: l'Italia scende 4^ ma riduce il gap sulle prime due",
+      "url": "https://www.tuttomercatoweb.com/serie-a/ranking-uefa-5-champions-italia-scende-4-riduce-gap-prime-2304862",
+      "estratto": "Con l'ultima giornata di Fase Campionato della Conference League si aggiorna anche il Ranking UEFA per il 2026/27, che assegna un posto extra in Champions League alle due squadre meglio classificate in campionato.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 20,
+      "pubblicato": "2026-12-17T22:25:00+00:00"
+    },
+    {
+      "id": "2b2755de03",
+      "titolo": "18 dicembre 1999, la notte di Antonio Cassano. Un gol da cineteca per diventare grande",
+      "url": "https://www.tuttomercatoweb.com/accadde-oggi/18-dicembre-199-notte-antonio-cassano-gol-cineteca-2304693",
+      "estratto": "Il 18 dicembre 1999, al San Nicola di Bari, i padroni di casa ospitano l'Inter.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-17T23:00:44+00:00"
+    },
+    {
+      "id": "1de73df6bf",
+      "titolo": "Coppa di Portogallo, il Benfica rimonta il Tondela e vola ai quarti",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/coppa-portogallo-benfica-rimonta-tondela-vola-quarti-2304870",
+      "estratto": "Il Benfica conquista i quarti di finale di Coppa di Portogallo superando il Tondela per 3-1.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-17T22:43:21+00:00",
+      "squadra": "Benfica"
+    },
+    {
+      "id": "ad99ab6605",
+      "titolo": "Dumfries in gol e il Real Madrid vola agli ottavi di Coppa del Re, avanti anche l'Athletic Bilbao",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/2026/12/17-153369457/dumfries_in_gol_e_il_real_madrid_vola_agli_ottavi_di_coppa_del_re_avanti_anche_l_athletic_bilbao/",
+      "estratto": "La squadra di Mourinho passa sul campo del Real Avila (1-3), mentre i baschi travolgono a domicilio il Granada (0-6). Qualificate anche Tenerife e Sporting Gijon",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-17T22:38:12+00:00",
+      "squadra": "Real Madrid"
+    },
+    {
+      "id": "449f32c9d0",
+      "titolo": "Come Cristiano Ronaldo ha esagerato nella sua disperata ricerca dei 1.000 gol: la leggenda del Portogallo ha preso in giro gli steward, ha litigato con i compagni di squadra e ha fatto sciopero dal suo lavoro da 488.000 sterline al giorno in Arabia Saudita",
+      "url": "https://www.dailymail.com/sport/football/article-16376545/cristiano-ronaldo-1-000-goals-saudi-arabia.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Quando Cristiano Ronaldo segnerà il millesimo gol in carriera che desidera così ardentemente, non sarà in un famoso stadio di Inghilterra, Spagna o Italia. Sarà su un campo con una media di 2.582 spettatori.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-17T22:26:15+00:00"
+    },
+    {
+      "id": "a6d9de166a",
+      "titolo": "Coppa del Re, goleada dell'Athletic Club: il Real Madrid avanza con Endrick titolare",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/coppa-re-goleada-athletic-club-real-madrid-avanza-endrick-titolare-2304859",
+      "estratto": "Prosegue il cammino di Athletic Club e Real Madrid in Coppa del Re.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-17T22:17:22+00:00",
+      "squadra": "Athletic "
+    },
+    {
+      "id": "f729a921e0",
+      "titolo": "I palloni della Premier League sotto INVESTIGAZIONE da parte del fornitore Puma dopo i ripetuti sgonfiamenti durante le partite di questa stagione, un duro colpo d'immagine dopo aver sostituito la Nike",
+      "url": "https://www.dailymail.com/sport/football/article-16377739/premier-league-match-balls-investigated-puma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "La Puma ha iniziato a fornire i palloni la scorsa stagione con un accordo milionario, ma i portieri si sono subito detti preoccupati per la loro traiettoria in aria, in particolare David Raya, che lo ha fatto presente pubblicamente.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-17T21:35:45+00:00"
+    },
+    {
+      "id": "0ae43bb933",
+      "titolo": "La polizia si precipita al centro d'allenamento del Bayern Monaco dopo che un uomo mascherato si è arrampicato su una torre faro",
+      "url": "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man",
+      "estratto": "La polizia e i vigili del fuoco sono intervenuti giovedì al centro d'allenamento del Bayern Monaco dopo che un uomo mascherato si è arrampicato su una torre faro e avrebbe chiesto di parlare con Joshua Kimmich.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-17T21:29:01+00:00",
+      "squadra": "Bayern"
+    },
+    {
+      "id": "f61128b919",
+      "titolo": "La memoria corta di Abodi: in una stagione impatto del calcio sul Pil di 13,2 miliardi",
+      "url": "https://www.tuttosport.com/news/calcio/2026/12/17-153368230/la_memoria_corta_di_abodi_in_una_stagione_impatto_del_calcio_sul_pil_di_13_2_miliardi/",
+      "estratto": "Vantando gli interventi governativi (altrimenti il dicastero per lo sport che cosa ci sta a fare?), il ministro ha dichiarato: \"Dal calcio niente da prendere, solo dare\". Peccato che il Report Figc 2026 dica che il gettito per il Fisco sia stato di q",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-17T20:44:21+00:00"
+    },
+    {
       "id": "a126bbe007",
       "titolo": "L'ex capitano dell'Inghilterra Paul Ince accusato di aggressione a pubblico ufficiale e infrazioni stradali",
       "url": "https://www.espn.com/soccer/story/_/id/50811182/paul-ince-england-manchester-united-liverpool",
@@ -303,78 +452,6 @@
       "citazione": false,
       "punteggio": 0,
       "pubblicato": "2026-12-17T19:25:08+00:00"
-    },
-    {
-      "id": "20f8cd6d32",
-      "titolo": "Momenti di terrore: un uomo si arrampica su una torre faro e minaccia di darsi fuoco al centro d'allenamento del Bayern Monaco, con la polizia in stato di massima allerta e l'area in stato di emergenza",
-      "url": "https://www.dailymail.com/sport/football/article-16378105/Police-high-alert-Bayern-Munich-training-ground-man-climbs-floodlight-threatens-set-fire-terrifying-ordeal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Crescevano la tensione e la preoccupazione giovedì al centro d'allenamento del Bayern Monaco quando un uomo mascherato si è arrampicato su una torre faro minacciando di darsi fuoco se non avesse potuto parlare con il nazionale tedesco Joshua Kimmich.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-17T19:23:26+00:00",
-      "squadra": "Bayern"
-    },
-    {
-      "id": "9f0776ece0",
-      "titolo": "Mateta vuole lasciare il Crystal Palace: il Manchester United prepara l'assalto a gennaio",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/mateta-vuole-lasciare-crystal-palace-manchester-united-prepara-assalto-gennaio-2304791",
-      "estratto": "Il Manchester United punta Jean-Philippe Mateta per rinforzare il proprio attacco nella sessione invernale.",
-      "fonte": "TMW",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-17T19:11:30+00:00",
-      "squadra": "C Palace"
-    },
-    {
-      "id": "2f2b3b524b",
-      "titolo": "Dobbiamo parlare di Ivan Juric e del progetto tecnico del Monza. Scoperta la chiave 'segreta' del calciomercato, ora tutto passa da Varela (e da un grande dubbio): è un top per tutte o un rischio tattico per le big?",
-      "url": "https://www.tuttomercatoweb.com/editoriale/dobbiamo-parlare-ivan-juric-progetto-tecnico-monza-scoperta-chiave-segreta-calciomercato-passa-varel-2304302",
-      "estratto": "Quando il Monza ha segnato il gol del due a uno contro la Juventus, Matteo Pessina è corso ad abbracciare Ivan Juric.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-17T19:05:00+00:00",
-      "squadra": "Monza"
-    },
-    {
-      "id": "8baa27c3a0",
-      "titolo": "Newcastle in pole per El Khannouss: lo Stoccarda chiede oltre 30 milioni",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/newcastle-pole-el-khannouss-stoccarda-chiede-30-2304789",
-      "estratto": "Il Newcastle è attualmente in pole position per Bilal El Khannouss, centrocampista offensivo dello Stoccarda, davanti al Leeds.",
-      "fonte": "TMW",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-17T18:57:34+00:00",
-      "squadra": "Newcastle"
-    },
-    {
-      "id": "360f68516c",
-      "titolo": "Effetto Mondiale Under 17, prima convocazione con l'Hellas Verona per Casagrande",
-      "url": "https://www.tuttomercatoweb.com/serie-b/effetto-mondiale-under-17-convocazione-hellas-verona-casagrande-2304801",
-      "estratto": "La vittoria del Mondiale Under17 da parte dell’Italia dà i suoi primi frutti anche nelle squadre di club.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-17T18:53:16+00:00",
-      "squadra": "Verona"
-    },
-    {
-      "id": "b39970ba6b",
-      "titolo": "Da Hellas-Cremonese a Palermo-Entella, i convocati per la 18ª giornata di Serie B",
-      "url": "https://www.tuttomercatoweb.com/serie-b/pisa-sampdoria-entella-empoli-convocati-18a-giornata-serie-b-2304666",
-      "estratto": "Per la 18ª giornata del campionato di Serie B la redazione di TuttoMercatoWeb.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-17T18:40:30+00:00",
-      "squadra": "Cremonese"
     },
     {
       "id": "819c0d8c26",
@@ -431,6 +508,18 @@
       "punteggio": 0,
       "pubblicato": "2026-12-17T13:19:44+00:00",
       "squadra": "Arsenal"
+    },
+    {
+      "id": "f369365362",
+      "titolo": "Le 10 partite più memorabili del Newcastle a St James' Park mentre il club annuncia il cambio di stadio: dalle goleade nei derby alle storiche notti europee, la classifica di CRAIG HOPE",
+      "url": "https://www.dailymail.com/sport/football/article-16370763/newcastle-st-james-park-memorable-games.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "CRAIG HOPE: Dopo 134 anni, il Newcastle United si prepara a lasciare St James' Park per un nuovo super stadio da 1,3 miliardi di sterline nel vicino Leazes Park. Ecco le sue 10 partite più memorabili.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-17T12:16:16+00:00",
+      "squadra": "Newcastle"
     },
     {
       "id": "cc7264028d",
@@ -557,40 +646,6 @@
       "pubblicato": "2026-12-17T08:51:50+00:00"
     },
     {
-      "id": "cd407468db",
-      "titolo": "Proprietà straniere in Serie A: ecco perché investire è ancora un affare",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/17-153358103/propriet_straniere_in_serie_a_ecco_perch_investire_ancora_un_affare/",
-      "estratto": "Strategie, introiti, costi e debiti: negli ultimi 15 anni sei miliardi di ricapitalizzazioni, ma il calcio ne ha bruciati dieci in perdite",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-17T08:28:26+00:00"
-    },
-    {
-      "id": "f502f3850f",
-      "titolo": "Toro, Abate prepara due difese: tutti i dubbi da Gineitis a Comert",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/17-153356736/toro_abate_prepara_due_difese_tutti_i_dubbi_da_gineitis_a_comert/",
-      "estratto": "I dubbi del tecnico, tra il 3-5-2 con Cömert e il 4-4-2 con Gineitis abbassato nel ruolo di terzino. Molto dipenderà pure da Cacciamani",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-17T07:19:00+00:00"
-    },
-    {
-      "id": "2fcf12f2aa",
-      "titolo": "C'è Perri, poteva esserci Caprile: retroscena Torino",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/17-153348908/c_perri_poteva_esserci_caprile_retroscena_torino/",
-      "estratto": "Sfida nella sfida tra il portiere preso da Petrachi e quello cercato da Vagnati",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-17T05:15:00+00:00",
-      "squadra": "Torino"
-    },
-    {
       "id": "984fae91fe",
       "titolo": "Il problema più grande di Gabriel Jesus è Raphinha, afferma il tecnico del Barcellona Flick",
       "url": "https://www.espn.com/soccer/story/_/id/50797849/gabriel-jesus-barcelona-raphinha-hansi-flick",
@@ -638,39 +693,27 @@
       "squadra": "Rangers"
     },
     {
-      "id": "4ddbdee9a2",
-      "titolo": "Hull-Tottenham: tutte le reazioni mentre le Tigri approfittano dei clamorosi errori degli Spurs per salire al SESTO posto in classifica - mentre la squadra di Roberto De Zerbi subisce la terza partita senza vittorie",
-      "url": "https://www.dailymail.com/sport/football/article-16366895/Hull-vs-Tottenham-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Benvenuti alla diretta di Daily Mail Sport per gli ultimi aggiornamenti sulla sfida di Premier League tra Hull City e Tottenham.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-14T22:57:46+00:00",
-      "squadra": "Hull"
-    },
-    {
-      "id": "c499263900",
-      "titolo": "Napoli ad altissima tensione: fischi e cori contro. All’ultimo rigore Allegri è già via",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/17-153355814/napoli_ad_altissima_tensione_fischi_e_cori_contro_allultimo_rigore_allegri_gi_via/",
-      "estratto": "La delusione del tecnico degli azzurri: \"Ci sono annate così purtroppo. Tocca a noi rovesciarle\"",
+      "id": "513f2aa65f",
+      "titolo": "Accordo vicino con il Corinthians, André a un passo dal Napoli: le cifre dell'affare",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/napoli/2026/12/17-153367285/accordo_vicino_con_il_corinthians_andr_a_un_passo_dal_napoli_le_cifre_dell_affare/",
+      "estratto": "Accelerata nelle ultime ore per il giovane centrocampista brasiliano: mancano gli ultimi dettagli, poi la chiusura",
       "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": false,
-      "punteggio": -30,
-      "pubblicato": "2026-12-17T08:43:39+00:00",
+      "punteggio": -50,
+      "pubblicato": "2026-12-17T19:52:14+00:00",
       "squadra": "Napoli"
     },
     {
-      "id": "5c8d8e0c3b",
-      "titolo": "Chelsea, Arsenal e Fulham su Kike Salas: il Siviglia chiede almeno 50 milioni",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/chelsea-arsenal-fulham-kike-salas-siviglia-chiede-50-2304769",
-      "estratto": "Chelsea, Arsenal e Fulham starebbero seguendo Kike Salas, difensore centrale del Siviglia che si è messo in luce in Liga.",
-      "fonte": "TMW",
+      "id": "6562d7bee6",
+      "titolo": "Alonso fiducioso sulle opzioni offensive del Chelsea in vista della sessione di mercato di gennaio",
+      "url": "https://www.espn.com/video/clip/_/id/50810334/alonso-confident-chelsea-attacking-options-ahead-january-transfer-window",
+      "estratto": "Xabi Alonso si dice soddisfatto delle opzioni offensive del Chelsea e ritiene che la rosa sia in grado di competere su tutti i fronti.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -80,
-      "pubblicato": "2026-12-17T18:27:40+00:00",
+      "pubblicato": "2026-12-17T17:04:40+00:00",
       "squadra": "Chelsea "
     },
     {
@@ -698,15 +741,27 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "d31a4df905",
-      "titolo": "Amorim: \"Vogliamo un Milan forte, ma non dobbiamo fare mercato solo perché siamo in alto\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/amorim-vogliamo-milan-forte-dobbiamo-mercato-alto-2304803",
-      "estratto": "Ruben Amorim, allenatore del Milan, ha parlato a margine della festa di Natale dei rossoneri: \"Abbiamo incontrato oggi i giovani dell'Academy ed è stato un momento fantastico, con anche tutti gli staff del club.",
+      "id": "36242090d2",
+      "titolo": "Atalanta, Ederson: \"Sul rigore il mister voleva che calciassi io. Ora testa al Napoli\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-ederson-sul-rigore-mister-voleva-calciassi-io-testa-napoli-2304861",
+      "estratto": "L'Atalanta chiude la fase a campionato di Europa Conference League con un netto 4-0 ai danni del Mjällby, conquistando la qualificazione diretta agli ottavi di finale al terzo posto.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": -110,
+      "pubblicato": "2026-12-17T22:21:15+00:00",
+      "squadra": "Atalanta"
+    },
+    {
+      "id": "6076c92b84",
+      "titolo": "Milan, Endrick sgancia la bomba e fa l'assist di mercato: \"Voglio andarmene dal Real\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/milan-endrick-sgancia-bomba-assist-mercato-voglio-andarmene-real-2304864",
+      "estratto": "\"Voglio andarmene\": parole chiare arrivano da Avila, dopo la partita vinta dal Real Madrid in Coppa del Re contro il Real Avila.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": -130,
-      "pubblicato": "2026-12-17T19:06:00+00:00",
+      "pubblicato": "2026-12-17T22:30:10+00:00",
       "squadra": "Milan"
     },
     {
@@ -734,18 +789,6 @@
       "squadra": "Inter Milan"
     },
     {
-      "id": "d46d55e9c8",
-      "titolo": "Mandas al veleno: \"Tutti credevano in me, tranne Sarri. Sono tornato alla Lazio grazie a Gattuso\"",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/17-153362281/mandas_al_veleno_tutti_credevano_in_me_tranne_sarri_sono_tornato_alla_lazio_grazie_a_gattuso/",
-      "estratto": "Il portiere biancoceleste si racconta e svela alcuni retroscena sulla scorsa stagione e il trasferimento al Bournemouth: \"Dovevo andarmene, non vedevo futuro\"",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -130,
-      "pubblicato": "2026-12-17T12:02:50+00:00",
-      "squadra": "Lazio"
-    },
-    {
       "id": "692a776afb",
       "titolo": "Gattuso attento: \"Frosinone? Ci tocca andare dal dentista\". Poi parla della cena dopo il derby",
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/17-153363351/gattuso_attento_frosinone_ci_tocca_andare_dal_dentista_poi_parla_della_cena_dopo_il_derby/",
@@ -758,18 +801,6 @@
       "squadra": "Frosinone"
     },
     {
-      "id": "4c632d340f",
-      "titolo": "Atalanta, tre punti per gli ottavi di Conference. Le 18 partite che si giocano stasera",
-      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-punti-ottavi-conference-18-partite-giocano-stasera-2304796",
-      "estratto": "Grande serata di Conference League quella di oggi, perché alle ore 21:00 scendono in campo tutte e 36 le squadre partecipanti alla Fase campionato in contemporanea.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -170,
-      "pubblicato": "2026-12-17T19:15:38+00:00",
-      "squadra": "Atalanta"
-    },
-    {
       "id": "2c42428739",
       "titolo": "L'ex stella del Liverpool Jarell Quansah nel mirino del Manchester United in vista della cruciale sessione di mercato di gennaio, mentre l'ex dirigente dell'Inter emerge come candidato per il ruolo di direttore sportivo",
       "url": "https://www.dailymail.com/sport/football/article-16377871/Man-United-sporting-director-Piero-Ausilio-candidate.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -778,8 +809,20 @@
       "serie": "Estero",
       "citazione": false,
       "punteggio": -170,
-      "pubblicato": "2026-12-17T18:31:13+00:00",
+      "pubblicato": "2026-12-17T21:37:55+00:00",
       "squadra": "Liverpool "
+    },
+    {
+      "id": "333f67255e",
+      "titolo": "Cos'è lo Snus bianco, l'oggetto sul tavolo alla cena della Lazio. A cosa serve e perché è così usato",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/17-153366419/cos_lo_snus_bianco_l_oggetto_sul_tavolo_alla_cena_della_lazio_a_cosa_serve_e_perch_cos_usato/",
+      "estratto": "Dalla festa di Zaccagni dopo il derby agli spogliatoi d'Europa: l'abitudine dei calciatori per scaricare la tensione",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -170,
+      "pubblicato": "2026-12-17T18:12:33+00:00",
+      "squadra": "Lazio"
     },
     {
       "id": "2ab73be078",
@@ -794,40 +837,16 @@
       "squadra": "AS Roma"
     },
     {
-      "id": "9fb2d40fa2",
-      "titolo": "Cremonese, Festa già ai saluti: è vicino alla Dolomiti Bellunesi in Serie C",
-      "url": "https://www.tuttomercatoweb.com/serie-b/cremonese-festa-saluti-dolomiti-bellunesi-serie-2304788",
-      "estratto": "Dopo due anni e mezzo in Serie B con le maglie di Mantova e Cremonese, con cui non è mai sceso in campo, per l’esperto portiere Marco Festa è pronto il ritorno in Serie C con un club che sarebbe vicinissimo al suo acquisto.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-17T18:34:33+00:00",
-      "squadra": "Cremonese"
-    },
-    {
-      "id": "0ae43bb933",
-      "titolo": "La polizia si precipita al centro d'allenamento del Bayern Monaco dopo che un uomo mascherato si è arrampicato su una torre faro",
-      "url": "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man",
-      "estratto": "La polizia e i vigili del fuoco sono intervenuti giovedì al centro d'allenamento del Bayern Monaco dopo che un uomo mascherato si è arrampicato su una torre faro e avrebbe chiesto di parlare con Joshua Kimmich.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-17T17:57:06+00:00",
-      "squadra": "Bayern"
-    },
-    {
-      "id": "f369365362",
-      "titolo": "Le 10 partite più memorabili del Newcastle a St James' Park mentre il club annuncia il cambio di stadio: dalle goleade nei derby alle storiche notti europee, la classifica di CRAIG HOPE",
-      "url": "https://www.dailymail.com/sport/football/article-16370763/newcastle-st-james-park-memorable-games.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "CRAIG HOPE: Dopo 134 anni, il Newcastle United si prepara a lasciare St James' Park per un nuovo super stadio da 1,3 miliardi di sterline nel vicino Leazes Park. Ecco le sue 10 partite più memorabili.",
+      "id": "20f8cd6d32",
+      "titolo": "Momenti di terrore: un uomo si arrampica su una torre faro e minaccia di darsi fuoco al centro d'allenamento del Bayern Monaco, con la polizia in stato di massima allerta e l'area in stato di emergenza",
+      "url": "https://www.dailymail.com/sport/football/article-16378105/Police-high-alert-Bayern-Munich-training-ground-man-climbs-floodlight-threatens-set-fire-terrifying-ordeal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Crescevano la tensione e la preoccupazione giovedì al centro d'allenamento del Bayern Monaco quando un uomo mascherato si è arrampicato su una torre faro minacciando di darsi fuoco se non avesse potuto parlare con il nazionale tedesco Joshua Kimmich.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -200,
-      "pubblicato": "2026-12-17T12:16:16+00:00",
-      "squadra": "Newcastle"
+      "pubblicato": "2026-12-17T20:08:24+00:00",
+      "squadra": "Bayern"
     },
     {
       "id": "aca0ca9084",
@@ -854,27 +873,39 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "6e7b583942",
-      "titolo": "Napoli, è già una stagione da buttare. Juve, il futuro passa da Roma",
-      "url": "https://www.tuttomercatoweb.com/serie-a/napoli-stagione-buttare-juve-passa-roma-2304712",
-      "estratto": "Nel corso del TMW News di oggi spazio a tutte le considerazioni su un Napoli che è stato eliminato anche dalla Coppa Italia e che ora vede davanti a sè una stagione sempre più fallimentare.",
-      "fonte": "TMW",
+      "id": "c40c49a093",
+      "titolo": "St James' Park è la cattedrale del Newcastle. Merita di meglio che essere demolito per un cinico disegno di sportswashing guidato da uno stato autoritario, scrive OLIVER HOLT",
+      "url": "https://www.dailymail.com/sport/football/article-16374203/st-james-park-newcastle-demolition-saudi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "OLIVER HOLT: Nulla mi convincerà del fatto che il Newcastle debba sacrificare una parte così integrante della propria storia sulla base della dubbia promessa di poter competere più agevolmente per i trofei.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -200,
+      "pubblicato": "2026-12-16T17:02:14+00:00",
+      "squadra": "Newcastle"
+    },
+    {
+      "id": "9c92637613",
+      "titolo": "Napoli, scatta il ritiro dopo il flop in Coppa Italia: Allegri si gioca il futuro",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/napoli/2026/12/17-153366858/napoli_scatta_il_ritiro_dopo_il_flop_in_coppa_italia_allegri_si_gioca_il_futuro/",
+      "estratto": "Azzurri contestati dopo l'eliminazione: De Laurentiis valuta una svolta, decisiva la trasferta contro l’Atalanta in campionato",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -250,
-      "pubblicato": "2026-12-17T19:00:00+00:00",
+      "pubblicato": "2026-12-17T18:33:45+00:00",
       "squadra": "Napoli"
     },
     {
-      "id": "f5e24ba8ff",
-      "titolo": "João Pedro verso il rientro nel Chelsea contro l'Aston Villa dopo 2 mesi di stop",
-      "url": "https://www.espn.com/soccer/story/_/id/50810749/chelsea-joao-pedro-injury-return-aston-villa",
-      "estratto": "João Pedro è in lizza per tornare a disposizione del Chelsea nella sfida di lunedì contro l'Aston Villa, come confermato giovedì dal tecnico Xabi Alonso.",
-      "fonte": "ESPN",
+      "id": "ac9eb5744e",
+      "titolo": "Chelsea Confidential: l'opzione d'emergenza di Xabi Alonso per la crisi infortuni in attacco, i piani di mercato di gennaio dei Blues e la squadra che abbandona il rituale dell'intervallo",
+      "url": "https://www.dailymail.com/sport/football/article-16373903/Chelsea-striker-injury-transfers-ritual.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Grazie a una clausola, il Chelsea può riportare alla base un volto noto quest'inverno se desidera coprirsi dopo l'infortunio di Emmanuel Emegha: e no, non si tratta di Nicolas Jackson.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -280,
-      "pubblicato": "2026-12-17T18:25:33+00:00",
+      "pubblicato": "2026-12-17T16:12:21+00:00",
       "squadra": "Chelsea "
     },
     {
@@ -902,15 +933,27 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "e40f70195f",
-      "titolo": "Endrick, Mourinho dice ancora no: il Real rifiuta l'offerta del Milan",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/17-153366091/endrick_mourinho_dice_ancora_no_il_real_rifiuta_l_offerta_del_milan/",
-      "estratto": "I Blancos fanno di nuovo muro contro il pressing rossonero che vuole a tutti i costi il talento brasiliano",
+      "id": "1a0e196770",
+      "titolo": "Atalanta, Samardzic: \"Volevamo stare tra le prime otto, ora diamo tutto per battere il Napoli\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-samardzic-volevamo-stare-prime-otto-diamo-battere-napoli-2304867",
+      "estratto": "Al termine della netta vittoria per 4-0 contro il Mjällby nella sesta giornata della fase a campionato di Europa Conference League, che vale il terzo posto e la qualificazione diretta agli ottavi di finale, Lazar Samardzic ha parlato ai microfoni di ",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": -330,
+      "pubblicato": "2026-12-17T22:39:17+00:00",
+      "squadra": "Atalanta"
+    },
+    {
+      "id": "f7f0491e7f",
+      "titolo": "Endrick, la verità di Cardinale: \"Milan, ecco che faremo sul mercato di gennaio\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/17-153367282/endrick_la_verit_di_cardinale_milan_ecco_che_faremo_sul_mercato_di_gennaio/",
+      "estratto": "Il patron rossonero frena sulle voci riguardanti il brasiliano, smentisce il presunto budget e apre a eventuali innesti. Parla anche Amorim",
       "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": -330,
-      "pubblicato": "2026-12-17T17:37:09+00:00",
+      "pubblicato": "2026-12-17T19:42:04+00:00",
       "squadra": "Milan"
     },
     {
@@ -938,18 +981,6 @@
       "squadra": "Inter Milan"
     },
     {
-      "id": "333f67255e",
-      "titolo": "Cos'è lo Snus bianco, l'oggetto sul tavolo alla cena della Lazio. A cosa serve e perché è così usato",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/17-153366419/cos_lo_snus_bianco_l_oggetto_sul_tavolo_alla_cena_della_lazio_a_cosa_serve_e_perch_cos_usato/",
-      "estratto": "Dalla festa di Zaccagni dopo il derby agli spogliatoi d'Europa: l'abitudine dei calciatori per scaricare la tensione",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -370,
-      "pubblicato": "2026-12-17T18:12:33+00:00",
-      "squadra": "Lazio"
-    },
-    {
       "id": "8683d83640",
       "titolo": "La Roma e Dybala con la Juve per svoltare: così Gasperini gestirà la Joya contro la sua ex",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/roma/2026/12/17-153357118/la_roma_e_dybala_con_la_juve_per_svoltare_cos_gasperini_gestir_la_joya_contro_la_sua_ex/",
@@ -960,6 +991,18 @@
       "punteggio": -370,
       "pubblicato": "2026-12-17T10:04:00+00:00",
       "squadra": "AS Roma"
+    },
+    {
+      "id": "83c15ece12",
+      "titolo": "Sorteggio delle semifinali di Carabao Cup: Liverpool, Manchester City, Everton e Crystal Palace scoprono le avversarie per le prime quattro posizioni",
+      "url": "https://www.dailymail.com/sport/football/article-16376953/Carabao-Cup-semi-final-draw-Liverpool-Man-City-Everton-Crystal-Palace.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Segui la copertura in diretta di Daily Mail Sport del sorteggio delle semifinali di Carabao Cup, con Liverpool, Manchester City, Everton e Crystal Palace nell'urna.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -400,
+      "pubblicato": "2026-12-17T22:58:45+00:00",
+      "squadra": "Liverpool "
     },
     {
       "id": "f811fb69f4",
@@ -974,27 +1017,15 @@
       "squadra": "Bayern"
     },
     {
-      "id": "ef9fdec4d1",
-      "titolo": "Q&A di Liverpool Confidential: chi sta puntando Andoni Iraola a gennaio? Alex Scott è in pole? Will Wright è pronto a fare il salto di qualità e quali sono le ultime sul ritorno in campo di Hugo Ekitike?",
-      "url": "https://www.dailymail.com/sport/football/article-16376757/liverpool-january-transfer-targets-alex-scott-hugo-ekitike.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "A poche settimane dall'apertura della sessione di mercato, Daily Mail Sport ha lanciato una call per raccogliere le vostre domande in vista di uno speciale Q&A di Liverpool Confidential.",
-      "fonte": "Daily Mail",
+      "id": "0f6cec6ba2",
+      "titolo": "Il Newcastle progetta la costruzione di un nuovo stadio e la demolizione di St James' Park",
+      "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium",
+      "estratto": "Il Newcastle ha annunciato l'intenzione di realizzare un nuovo stadio per sostituire St James' Park.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -400,
-      "pubblicato": "2026-12-17T17:00:46+00:00",
-      "squadra": "Liverpool "
-    },
-    {
-      "id": "c40c49a093",
-      "titolo": "St James' Park è la cattedrale del Newcastle. Merita di meglio che essere demolito per un cinico disegno di sportswashing guidato da uno stato autoritario, scrive OLIVER HOLT",
-      "url": "https://www.dailymail.com/sport/football/article-16374203/st-james-park-newcastle-demolition-saudi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "OLIVER HOLT: Nulla mi convincerà del fatto che il Newcastle debba sacrificare una parte così integrante della propria storia sulla base della dubbia promessa di poter competere più agevolmente per i trofei.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -400,
-      "pubblicato": "2026-12-16T17:02:14+00:00",
+      "pubblicato": "2026-12-16T13:09:53+00:00",
       "squadra": "Newcastle"
     },
     {
@@ -1010,28 +1041,16 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "9c92637613",
-      "titolo": "Napoli, scatta il ritiro dopo il flop in Coppa Italia: Allegri si gioca il futuro",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/napoli/2026/12/17-153366858/napoli_scatta_il_ritiro_dopo_il_flop_in_coppa_italia_allegri_si_gioca_il_futuro/",
-      "estratto": "Azzurri contestati dopo l'eliminazione: De Laurentiis valuta una svolta, decisiva la trasferta contro l’Atalanta in campionato",
-      "fonte": "Tuttosport",
+      "id": "a5e7f352ea",
+      "titolo": "Il Napoli in ritiro: la decisione di De Laurentiis prima dell'Atalanta",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/17-153366204/il_napoli_in_ritiro_la_decisione_di_de_laurentiis_prima_dell_atalanta/",
+      "estratto": "Dopo l'eliminazione contro la Fiorentina negli ottavi di Coppa Italia, il presidente ha scelto di isolare la squadra in vista della trasferta di Bergamo: i dettagli",
+      "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -450,
-      "pubblicato": "2026-12-17T18:33:45+00:00",
+      "pubblicato": "2026-12-17T17:47:45+00:00",
       "squadra": "Napoli"
-    },
-    {
-      "id": "6562d7bee6",
-      "titolo": "Alonso fiducioso sulle opzioni offensive del Chelsea in vista della sessione di mercato di gennaio",
-      "url": "https://www.espn.com/video/clip/_/id/50810334/alonso-confident-chelsea-attacking-options-ahead-january-transfer-window",
-      "estratto": "Xabi Alonso si dice soddisfatto delle opzioni offensive del Chelsea e ritiene che la rosa sia in grado di competere su tutti i fronti.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -480,
-      "pubblicato": "2026-12-17T17:04:40+00:00",
-      "squadra": "Chelsea "
     },
     {
       "id": "1c391d2099",
@@ -1058,6 +1077,30 @@
       "squadra": "Man Utd"
     },
     {
+      "id": "8f5bd5f406",
+      "titolo": "Atalanta, Sarri: \"Siamo sulla strada giusta. Su Scamacca i numeri tornano. Qui mi trovo bene\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-sarri-siamo-strada-giusta-scamacca-numeri-tornano-scelta-giusta-2304866",
+      "estratto": "L'Atalanta chiude la fase a campionato di Conference League con un netto 4-0 al Mjällby, assicurandosi il terzo posto in classifica e la qualificazione diretta agli ottavi di finale senza passare dai playoff.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": -530,
+      "pubblicato": "2026-12-17T22:32:52+00:00",
+      "squadra": "Atalanta"
+    },
+    {
+      "id": "e40f70195f",
+      "titolo": "Endrick, Mourinho dice ancora no: il Real rifiuta l'offerta del Milan",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/17-153366091/endrick_mourinho_dice_ancora_no_il_real_rifiuta_l_offerta_del_milan/",
+      "estratto": "I Blancos fanno di nuovo muro contro il pressing rossonero che vuole a tutti i costi il talento brasiliano",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": -530,
+      "pubblicato": "2026-12-17T17:37:09+00:00",
+      "squadra": "Milan"
+    },
+    {
       "id": "04245d1700",
       "titolo": "Woltemade, la Juve e oltre: \"Lo dimenticano tutti. Futuro? Non sono un grande fan…\"",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/17-153360852/woltemade_la_juve_e_oltre_lo_dimenticano_tutti_futuro_non_sono_un_grande_fan/",
@@ -1082,39 +1125,15 @@
       "squadra": "Inter Milan"
     },
     {
-      "id": "ba085da88e",
-      "titolo": "Endrick prigioniero, Mourinho: \"Resta a Madrid\". Milan, offerto pure Balogun e su Jashari...",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/17-153356933/endrick_prigioniero_mourinho_resta_a_madrid_milan_offerto_pure_balogun_e_su_jashari_/",
-      "estratto": "L'allenatore del Real: \"L’agente dovrebbe dargli tranquillità, magari giocherebbe di più...\". Oggi vertice tra Cardinale, Amorim e Krösche: nel casting entra la stella del Monaco. Lo svizzero chiede spazio, ma non partirà",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -530,
-      "pubblicato": "2026-12-17T09:12:21+00:00",
-      "squadra": "Milan"
-    },
-    {
-      "id": "837d434ab3",
-      "titolo": "La Lazio e i tifosi, altro primato: pronta l’invasione per la Supercoppa",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/17-153358110/la_lazio_e_i_tifosi_altro_primato_pronta_linvasione_per_la_supercoppa/",
-      "estratto": "Trasferta record del popolo biancoceleste: verso quota 20.000 per la finale di martedì a San Siro. Curva esaurita, altri 10.000 biglietti disponibili",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -570,
-      "pubblicato": "2026-12-17T08:31:05+00:00",
-      "squadra": "Lazio"
-    },
-    {
-      "id": "2438f0b31c",
-      "titolo": "La parabola di James McConnell, \"outsider\" del Liverpool: perché Andoni Iraola gli ha impedito di lasciare Anfield, cosa è andato storto all'Ajax e quali sono i prossimi passi",
-      "url": "https://www.dailymail.com/sport/football/article-16376489/Liverpool-James-McConnell-Andoni-Iraola.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Nelle ultime due settimane del mercato estivo, James McConnell del Liverpool si stava preparando mentalmente a una lotta per non retrocedere in prestito al Preston North End, club di Championship.",
+      "id": "ef9fdec4d1",
+      "titolo": "Q&A di Liverpool Confidential: chi sta puntando Andoni Iraola a gennaio? Alex Scott è in pole? Will Wright è pronto a fare il salto di qualità e quali sono le ultime sul ritorno in campo di Hugo Ekitike?",
+      "url": "https://www.dailymail.com/sport/football/article-16376757/liverpool-january-transfer-targets-alex-scott-hugo-ekitike.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "A poche settimane dall'apertura della sessione di mercato, Daily Mail Sport ha lanciato una call per raccogliere le vostre domande in vista di uno speciale Q&A di Liverpool Confidential.",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": true,
+      "citazione": false,
       "punteggio": -600,
-      "pubblicato": "2026-12-17T12:11:02+00:00",
+      "pubblicato": "2026-12-17T17:00:46+00:00",
       "squadra": "Liverpool "
     },
     {
@@ -1130,15 +1149,15 @@
       "squadra": "Bayern"
     },
     {
-      "id": "0f6cec6ba2",
-      "titolo": "Il Newcastle progetta la costruzione di un nuovo stadio e la demolizione di St James' Park",
-      "url": "https://www.espn.com/soccer/story/_/id/50798059/newcastle-st-james-park-new-stadium",
-      "estratto": "Il Newcastle ha annunciato l'intenzione di realizzare un nuovo stadio per sostituire St James' Park.",
-      "fonte": "ESPN",
+      "id": "a3c5856de4",
+      "titolo": "CRAIG HOPE: L'addio del Newcastle a St James' Park è la scelta GIUSTA: al di là della tristezza e dei rischi, ecco perché l'ambizione deve superare le emozioni",
+      "url": "https://www.dailymail.com/sport/football/article-16373465/newcastle-united-st-james-park-stadium-craig-hope.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Il Newcastle United si prepara a lasciare St James' Park, la sua casa spirituale da 134 anni. E al centro di questa decisione epocale c'è un paradosso.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -600,
-      "pubblicato": "2026-12-16T13:09:53+00:00",
+      "pubblicato": "2026-12-16T13:00:09+00:00",
       "squadra": "Newcastle"
     },
     {
@@ -1154,28 +1173,16 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "a5e7f352ea",
-      "titolo": "Il Napoli in ritiro: la decisione di De Laurentiis prima dell'Atalanta",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/17-153366204/il_napoli_in_ritiro_la_decisione_di_de_laurentiis_prima_dell_atalanta/",
-      "estratto": "Dopo l'eliminazione contro la Fiorentina negli ottavi di Coppa Italia, il presidente ha scelto di isolare la squadra in vista della trasferta di Bergamo: i dettagli",
+      "id": "6c4c8afbf0",
+      "titolo": "Stangata per McTominay e Viery: tre turni per la rissa in Napoli-Fiorentina",
+      "url": "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/17-153365876/stangata_per_mctominay_e_viery_tre_giornate_per_la_rissa_in_napoli-fiorentina/",
+      "estratto": "Il verdetto del giudice sportivo in seguito all'espulsione dei due giocatori negli ultimi minuti della sfida di Coppa Italia",
       "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -650,
-      "pubblicato": "2026-12-17T17:47:45+00:00",
+      "pubblicato": "2026-12-17T17:02:12+00:00",
       "squadra": "Napoli"
-    },
-    {
-      "id": "ac9eb5744e",
-      "titolo": "Chelsea Confidential: l'opzione d'emergenza di Xabi Alonso per la crisi infortuni in attacco, i piani di mercato di gennaio dei Blues e la squadra che abbandona il rituale dell'intervallo",
-      "url": "https://www.dailymail.com/sport/football/article-16373903/Chelsea-striker-injury-transfers-ritual.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Grazie a una clausola, il Chelsea può riportare alla base un volto noto quest'inverno se desidera coprirsi dopo l'infortunio di Emmanuel Emegha: e no, non si tratta di Nicolas Jackson.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -680,
-      "pubblicato": "2026-12-17T16:12:21+00:00",
-      "squadra": "Chelsea "
     },
     {
       "id": "4d33565e60",
@@ -1190,6 +1197,18 @@
       "squadra": "Man City"
     },
     {
+      "id": "c8596aefd8",
+      "titolo": "Sarri: “Atalanta, piedi per terra. Scamacca in difficoltà? 6 gol e ha giocato poco…”",
+      "url": "https://www.tuttosport.com/news/calcio/conference-league/2026/12/17-153369456/sarri_atalanta_piedi_per_terra_scamacca_in_difficolt_6_gol_e_ha_giocato_poco/",
+      "estratto": "Il tecnico della Dea dopo il poker contro il Mjallby che vale l'accesso agli ottavi di Conference League: ecco cosa ha detto",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": -730,
+      "pubblicato": "2026-12-17T22:32:32+00:00",
+      "squadra": "Atalanta"
+    },
+    {
       "id": "e4e8eb4477",
       "titolo": "Horror Di Gregorio, ne prende quattro e finisce sotto accusa: \"I tifosi Juve avevano ragione\"",
       "url": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2026/12/17-153358108/horror_di_gregorio_ne_prende_quattro_e_finisce_sotto_accusa_i_tifosi_juve_avevano_ragione/",
@@ -1202,39 +1221,39 @@
       "squadra": "Juventus"
     },
     {
-      "id": "289aea5e12",
-      "titolo": "Più di mezza Serie A cerca una punta a gennaio: dal Milan all'Udinese, effetto domino",
-      "url": "https://www.tuttomercatoweb.com/serie-a/mezza-serie-cerca-punta-gennaio-milan-udinese-effetto-domino-2304792",
-      "estratto": "Il cosiddetto mercato di riparazione di solito non regala grandi rivoluzioni in seno alle rose delle squadre italiane.",
-      "fonte": "TMW",
+      "id": "ba085da88e",
+      "titolo": "Endrick prigioniero, Mourinho: \"Resta a Madrid\". Milan, offerto pure Balogun e su Jashari...",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/milan/2026/12/17-153356933/endrick_prigioniero_mourinho_resta_a_madrid_milan_offerto_pure_balogun_e_su_jashari_/",
+      "estratto": "L'allenatore del Real: \"L’agente dovrebbe dargli tranquillità, magari giocherebbe di più...\". Oggi vertice tra Cardinale, Amorim e Krösche: nel casting entra la stella del Monaco. Lo svizzero chiede spazio, ma non partirà",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -770,
-      "pubblicato": "2026-12-17T18:30:00+00:00",
+      "citazione": true,
+      "punteggio": -730,
+      "pubblicato": "2026-12-17T09:12:21+00:00",
       "squadra": "Milan"
     },
     {
-      "id": "30febaba81",
-      "titolo": "James McConnell matura in una notte memorabile per i giovani del Liverpool, mentre Victor Munoz dimostra ad Andoni Iraola di poter insidiare l'in crisi Alexander Isak nella vittoria del Bournemouth, scrive LEWIS STEELE",
-      "url": "https://www.dailymail.com/sport/football/article-16373291/James-McConnell-Liverpool-Kop-Kids-4-2-Bournemouth-LEWIS-STEELE-Carabao-Cup.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "LEWIS STEELE AD ANFIELD: Qualunque cosa James McConnell realizzi nella sua carriera, ricorderà sempre questi quattro minuti magici ad Anfield.",
+      "id": "2438f0b31c",
+      "titolo": "La parabola di James McConnell, \"outsider\" del Liverpool: perché Andoni Iraola gli ha impedito di lasciare Anfield, cosa è andato storto all'Ajax e quali sono i prossimi passi",
+      "url": "https://www.dailymail.com/sport/football/article-16376489/Liverpool-James-McConnell-Andoni-Iraola.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Nelle ultime due settimane del mercato estivo, James McConnell del Liverpool si stava preparando mentalmente a una lotta per non retrocedere in prestito al Preston North End, club di Championship.",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": false,
+      "citazione": true,
       "punteggio": -800,
-      "pubblicato": "2026-12-17T09:51:16+00:00",
+      "pubblicato": "2026-12-17T12:11:02+00:00",
       "squadra": "Liverpool "
     },
     {
-      "id": "a3c5856de4",
-      "titolo": "CRAIG HOPE: L'addio del Newcastle a St James' Park è la scelta GIUSTA: al di là della tristezza e dei rischi, ecco perché l'ambizione deve superare le emozioni",
-      "url": "https://www.dailymail.com/sport/football/article-16373465/newcastle-united-st-james-park-stadium-craig-hope.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il Newcastle United si prepara a lasciare St James' Park, la sua casa spirituale da 134 anni. E al centro di questa decisione epocale c'è un paradosso.",
+      "id": "328e668031",
+      "titolo": "Il Newcastle costruirà un super stadio da 1,3 miliardi di sterline: il club annuncia l'addio a St James' Park per un impianto da 66.000 posti entro il 2033, salutando lo storico impianto dopo 134 anni",
+      "url": "https://www.dailymail.com/sport/football/article-16371335/Newcastle-build-1-3BN-stadium-Club-announce-plan-leave-St-James-Park-134-years.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Subordinato all'approvazione del progetto e ai finanziamenti, l'obiettivo è avere lo stadio pronto intorno al 2033. Dopo 134 anni come casa del Newcastle, St James' Park sarà demolito.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -800,
-      "pubblicato": "2026-12-16T13:00:09+00:00",
+      "pubblicato": "2026-12-16T12:48:57+00:00",
       "squadra": "Newcastle"
     },
     {
@@ -1250,28 +1269,28 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "6c4c8afbf0",
-      "titolo": "Stangata per McTominay e Viery: tre turni per la rissa in Napoli-Fiorentina",
-      "url": "https://www.corrieredellosport.it/news/calcio/coppa-italia/2026/12/17-153365876/stangata_per_mctominay_e_viery_tre_giornate_per_la_rissa_in_napoli-fiorentina/",
-      "estratto": "Il verdetto del giudice sportivo in seguito all'espulsione dei due giocatori negli ultimi minuti della sfida di Coppa Italia",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -850,
-      "pubblicato": "2026-12-17T17:02:12+00:00",
-      "squadra": "Napoli"
-    },
-    {
-      "id": "22fd45cb92",
-      "titolo": "Patrice Evra sostiene che il QPR 'abbia venduto al 100 per cento la partita' contro il Manchester City per impedire al Manchester United di vincere il titolo nel 2012: 'È stata la più grande rapina'",
-      "url": "https://www.dailymail.com/sport/football/article-16369255/QPR-100-cent-deliberately-threw-game-against-Man-City-costing-United-title-claims-Patrice-Evra-biggest-robbery.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Patrice Evra ha accusato il Queens Park Rangers di aver deliberatamente regalato la partita contro il Manchester City alla fine della stagione 2011-12, permettendo a questi ultimi di vincere il titolo a spese del Manchester United.",
+      "id": "435c701632",
+      "titolo": "Una furiosa scaramuccia costa cara a Scott McTominay, sanguinante e espulso: attimi di tensione tra i giocatori di Napoli e Fiorentina accorsi a dividere i contendenti",
+      "url": "https://www.dailymail.com/sport/football/article-16375579/Scott-McTominary-red-card-Napoli-Fiorentina.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Scott McTominay ha perso la testa in una rissa sanguinosa e insolita che ha coinvolto l'intera squadra, costandolo la prima espulsione in carriera.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -880,
-      "pubblicato": "2026-12-14T22:33:25+00:00",
-      "squadra": "Man City"
+      "punteggio": -850,
+      "pubblicato": "2026-12-17T09:46:31+00:00",
+      "squadra": "Napoli"
+    },
+    {
+      "id": "88221301a2",
+      "titolo": "Atalanta, Scamacca: “Sempre bello segnare, importante vincere, ora pensiamo al campionato”",
+      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-scamacca-sempre-bello-segnare-importante-vincere-pensiamo-campionato-2304857",
+      "estratto": "L'Atalanta chiude la fase a campionato di Conference League superando con un netto 4-0 il Mjällby e conquistando la qualificazione diretta agli ottavi di finale.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": -930,
+      "pubblicato": "2026-12-17T22:14:20+00:00",
+      "squadra": "Atalanta"
     },
     {
       "id": "77b8d8c19e",
@@ -1286,40 +1305,28 @@
       "squadra": "Juventus"
     },
     {
-      "id": "cdb73289d1",
-      "titolo": "\"Nonna chiedeva come Sir Alex mi trattasse, anche molto tempo dopo il suo ritiro\": l'ex stella del Manchester United Ashley Young sostiene la nostra campagna Dementia Carers Together dopo la sua esperienza diretta con gli effetti devastanti",
-      "url": "https://www.dailymail.com/sport/football/article-16374907/Grandma-ask-Sir-Alex-treating-long-hed-retired-Ex-Man-United-star-Ashley-Young-backs-Dementia-Carers-campaign-hand-experience-devastating-effects.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "L'Alzheimer e la demenza sono le principali cause di morte nel Regno Unito, provocando quasi 77.000 decessi all'anno. Non esiste ancora una cura.",
-      "fonte": "Daily Mail",
+      "id": "48a8627fa3",
+      "titolo": "Manchester United, trattativa per Simakan: prestito con riscatto a 45 milioni",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/manchester-united-trattativa-simakan-prestito-riscatto-45-2304827",
+      "estratto": "Il Manchester United avrebbe avviato i contatti per Mohamed Simakan, difensore dell'Al Nassr, con l'obiettivo di rinforzare il reparto arretrato già a gennaio.",
+      "fonte": "TMW",
       "serie": "Estero",
-      "citazione": true,
+      "citazione": false,
       "punteggio": -1000,
-      "pubblicato": "2026-12-17T17:14:13+00:00",
+      "pubblicato": "2026-12-17T22:57:31+00:00",
       "squadra": "Man Utd"
     },
     {
-      "id": "c2f6373fc2",
-      "titolo": "Liverpool-Bournemouth: Giorgi Mamardashvili subito chiamato in causa, ottimo avvio delle Cherries - e gli ultimi aggiornamenti su Crystal Palace-Sunderland",
-      "url": "https://www.dailymail.com/sport/football/article-16373289/Liverpool-vs-Bournemouth-Carabao-Cup-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Benvenuti alla diretta di Daily Mail Sport con tutti gli aggiornamenti sulla semifinale di Carabao Cup tra Liverpool e Bournemouth, oltre alle novità sulla sfida tra Crystal Palace e Sunderland.",
+      "id": "30febaba81",
+      "titolo": "James McConnell matura in una notte memorabile per i giovani del Liverpool, mentre Victor Munoz dimostra ad Andoni Iraola di poter insidiare l'in crisi Alexander Isak nella vittoria del Bournemouth, scrive LEWIS STEELE",
+      "url": "https://www.dailymail.com/sport/football/article-16373291/James-McConnell-Liverpool-Kop-Kids-4-2-Bournemouth-LEWIS-STEELE-Carabao-Cup.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "LEWIS STEELE AD ANFIELD: Qualunque cosa James McConnell realizzi nella sua carriera, ricorderà sempre questi quattro minuti magici ad Anfield.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -1000,
-      "pubblicato": "2026-12-16T22:50:47+00:00",
+      "pubblicato": "2026-12-17T09:51:16+00:00",
       "squadra": "Liverpool "
-    },
-    {
-      "id": "328e668031",
-      "titolo": "Il Newcastle costruirà un super stadio da 1,3 miliardi di sterline: il club annuncia l'addio a St James' Park per un impianto da 66.000 posti entro il 2033, salutando lo storico impianto dopo 134 anni",
-      "url": "https://www.dailymail.com/sport/football/article-16371335/Newcastle-build-1-3BN-stadium-Club-announce-plan-leave-St-James-Park-134-years.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Subordinato all'approvazione del progetto e ai finanziamenti, l'obiettivo è avere lo stadio pronto intorno al 2033. Dopo 134 anni come casa del Newcastle, St James' Park sarà demolito.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1000,
-      "pubblicato": "2026-12-16T12:48:57+00:00",
-      "squadra": "Newcastle"
     },
     {
       "id": "b8902b56bc",
@@ -1334,51 +1341,51 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "435c701632",
-      "titolo": "Una furiosa scaramuccia costa cara a Scott McTominay, sanguinante e espulso: attimi di tensione tra i giocatori di Napoli e Fiorentina accorsi a dividere i contendenti",
-      "url": "https://www.dailymail.com/sport/football/article-16375579/Scott-McTominary-red-card-Napoli-Fiorentina.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Scott McTominay ha perso la testa in una rissa sanguinosa e insolita che ha coinvolto l'intera squadra, costandolo la prima espulsione in carriera.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1050,
-      "pubblicato": "2026-12-17T09:46:31+00:00",
-      "squadra": "Napoli"
-    },
-    {
-      "id": "b33119657d",
-      "titolo": "Conte, \"è diventata casa mia\": cosa c'è dietro le dichiarazioni sulla Juve",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/17-153356273/conte_diventata_casa_mia_cosa_c_dietro_le_dichiarazioni_sulla_juve/",
-      "estratto": "Le parole d’amore del tecnico, premiato ieri dall’Ussi Piemonte: \"Quando sono arrivato a Torino avevo 21 anni e coronavo il sogno di...\"",
+      "id": "33438817c0",
+      "titolo": "\"Scamacca ce lo teniamo all'Atalanta\", Giuntoli spegne le sirene mercato",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/atalanta/2026/12/17-153368009/scamacca_ce_lo_teniamo_all_atalanta_giuntoli_spegne_le_sirene_mercato/",
+      "estratto": "Il ds della Dea spegne le voci di mercato sull'attaccante romano accostato alla Juve: le dichiarazioni",
       "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": -1130,
-      "pubblicato": "2026-12-17T07:09:00+00:00",
+      "pubblicato": "2026-12-17T20:21:53+00:00",
+      "squadra": "Atalanta"
+    },
+    {
+      "id": "d7f8d9fadc",
+      "titolo": "Spalletti e Allegri si giocano tutto: i 90 minuti prima della sosta valgono il loro futuro. Conte continua a bussare alla porta della Juventus, ma per il momento tutto tace. Sarri si è preso l'Atalanta, attenzione alla Dea",
+      "url": "https://www.tuttomercatoweb.com/editoriale/spalletti-allegri-giocano-tutto-90-minuti-sosta-valgono-futuro-conte-continua-bussare-porta-juventus-2304877",
+      "estratto": "Novanta minuti per evitare che la sosta di Natale possa coincidere con la fine delle loro avventure sulle panchine di Juventus e Napoli.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -1170,
+      "pubblicato": "2026-12-17T23:03:21+00:00",
       "squadra": "Juventus"
     },
     {
-      "id": "c78d03bde5",
-      "titolo": "L'ex capitano dell'Inghilterra Paul Ince, 59 anni, accusato di aver aggredito un agente di polizia in un presunto incidente alle 2:40 del mattino: l'ex stella del Manchester United comparirà in tribunale a febbraio",
-      "url": "https://www.dailymail.com/sport/football/article-16377667/Paul-Ince-attack-police-officer-drink-driving.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "L'ex capitano della nazionale inglese di calcio Paul Ince è stato accusato di aggressione a pubblico ufficiale e infrazioni al codice della strada. È stato rilasciato su cauzione e comparirà davanti ai magistrati della corte di Wirral.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1200,
-      "pubblicato": "2026-12-17T16:59:51+00:00",
-      "squadra": "Man Utd"
-    },
-    {
-      "id": "3e2fb9be8a",
-      "titolo": "Voci e notizie di mercato: il Liverpool sfida il Man United per Alejandro Balde del Barcellona",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "estratto": "A gennaio il Liverpool potrebbe contendere al Manchester United l'acquisto del terzino sinistro del Barcellona Alejandro Balde. Tutte le novità su Transfer Talk.",
+      "id": "a06bad7edd",
+      "titolo": "Calciomercato, news e indiscrezioni: il Manchester United punta il difensore del Dortmund Nico Schlotterbeck",
+      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+      "estratto": "Il difensore centrale del Borussia Dortmund Nico Schlotterbeck è nel mirino del Manchester United. Transfer Talk riporta le ultime novità.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -1200,
-      "pubblicato": "2026-12-16T22:39:14+00:00",
+      "pubblicato": "2026-12-17T21:23:42+00:00",
+      "squadra": "Man Utd"
+    },
+    {
+      "id": "c2f6373fc2",
+      "titolo": "Liverpool-Bournemouth: Giorgi Mamardashvili subito chiamato in causa, ottimo avvio delle Cherries - e gli ultimi aggiornamenti su Crystal Palace-Sunderland",
+      "url": "https://www.dailymail.com/sport/football/article-16373289/Liverpool-vs-Bournemouth-Carabao-Cup-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Benvenuti alla diretta di Daily Mail Sport con tutti gli aggiornamenti sulla semifinale di Carabao Cup tra Liverpool e Bournemouth, oltre alle novità sulla sfida tra Crystal Palace e Sunderland.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -1200,
+      "pubblicato": "2026-12-16T22:50:47+00:00",
       "squadra": "Liverpool "
     },
     {
@@ -1394,27 +1401,75 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "2bbfe5e59f",
-      "titolo": "Come eroi: l'accoglienza della Juventus per i 3 campioni del mondo Rigo, Del Fabro e Corigliano",
-      "url": "https://www.tuttomercatoweb.com/serie-a/eroi-accoglienza-juventus-3-campioni-rigo-fabro-corigliano-2304768",
-      "estratto": "Grande accoglienza da parte del Settore Giovanile della Juventus per Thomas Corigliano, Davide Rigo e Jacopo Del Fabro: i tre giovani sono rientrati alla base dopo essersi laureati campioni del mondo con l'Italia Under 17, nel torneo giocato in Qatar",
+      "id": "b162977422",
+      "titolo": "Conference League, le possibili avversarie dell'Atalanta agli ottavi di finale",
+      "url": "https://www.tuttomercatoweb.com/serie-a/conference-league-possibili-avversarie-atalanta-ottavi-finale-2304871",
+      "estratto": "La vittoria convincente contro il Mjallby nell’ultimo turno della League Phase ha permesso all’Atalanta di chiudere la prima fase della Conference League al terzo posto e di conquistare così l’accesso diretto agli ottavi di finale.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -1370,
-      "pubblicato": "2026-12-17T18:23:00+00:00",
+      "pubblicato": "2026-12-17T22:47:23+00:00",
+      "squadra": "Atalanta"
+    },
+    {
+      "id": "27ca88e096",
+      "titolo": "Più campo e meno algoritmi, lo scouting Juve in mano a Cangini: chi sono i collaboratori",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/17-153356930/pi_campo_e_meno_algoritmi_lo_scouting_juve_in_mano_a_cangini_chi_sono_i_collaboratori/",
+      "estratto": "Ufficiale la nomina del capo degli osservatori: si riparte da una semplice convinzione",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -1370,
+      "pubblicato": "2026-12-17T09:55:46+00:00",
       "squadra": "Juventus"
     },
     {
-      "id": "170a9f6756",
-      "titolo": "Il Manchester United \"prepara l'assalto di gennaio per Mohamed Simakan\", compagno di squadra di Cristiano Ronaldo all'Al-Nassr, mentre i dirigenti in difficoltà cercano disperatamente di rinforzare la fragile difesa di Mauricio Pochettino",
-      "url": "https://www.dailymail.com/sport/football/article-16377267/Man-United-plot-January-Al-Nassr-defender-Mohamed-Simakan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Secondo quanto riferito, il Manchester United avrebbe individuato il difensore centrale dell'Al-Nassr Mohamed Simakan come obiettivo di mercato per gennaio.",
+      "id": "cdb73289d1",
+      "titolo": "\"Nonna chiedeva come Sir Alex mi trattasse, anche molto tempo dopo il suo ritiro\": l'ex stella del Manchester United Ashley Young sostiene la nostra campagna Dementia Carers Together dopo la sua esperienza diretta con gli effetti devastanti",
+      "url": "https://www.dailymail.com/sport/football/article-16374907/Grandma-ask-Sir-Alex-treating-long-hed-retired-Ex-Man-United-star-Ashley-Young-backs-Dementia-Carers-campaign-hand-experience-devastating-effects.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "L'Alzheimer e la demenza sono le principali cause di morte nel Regno Unito, provocando quasi 77.000 decessi all'anno. Non esiste ancora una cura.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": true,
       "punteggio": -1400,
-      "pubblicato": "2026-12-17T15:04:48+00:00",
+      "pubblicato": "2026-12-17T17:14:13+00:00",
+      "squadra": "Man Utd"
+    },
+    {
+      "id": "3e2fb9be8a",
+      "titolo": "Voci e notizie di mercato: il Liverpool sfida il Man United per Alejandro Balde del Barcellona",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "estratto": "A gennaio il Liverpool potrebbe contendere al Manchester United l'acquisto del terzino sinistro del Barcellona Alejandro Balde. Tutte le novità su Transfer Talk.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -1400,
+      "pubblicato": "2026-12-16T22:39:14+00:00",
+      "squadra": "Liverpool "
+    },
+    {
+      "id": "4a9673e644",
+      "titolo": "Atalanta agli ottavi di Conference League: Monaco primo, Ajax agli spareggi. Tutti i verdetti",
+      "url": "https://www.corrieredellosport.it/news/calcio/conference-league/2026/12/17-153365656/atalanta_agli_ottavi_di_conference_league_monaco_primo_ajax_agli_spareggi_tutti_i_verdetti/",
+      "estratto": "La squadra di Sarri travolge 4-0 il Mjällby e chiude al terzo posto. Il Monaco domina la classifica davanti al Friburgo, mentre il Getafe conquista in extremis un posto ai playoff",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -1570,
+      "pubblicato": "2026-12-17T22:05:34+00:00",
+      "squadra": "Atalanta"
+    },
+    {
+      "id": "c78d03bde5",
+      "titolo": "L'ex capitano dell'Inghilterra Paul Ince, 59 anni, accusato di aver aggredito un agente di polizia in un presunto incidente alle 2:40 del mattino: l'ex stella del Manchester United comparirà in tribunale a febbraio",
+      "url": "https://www.dailymail.com/sport/football/article-16377667/Paul-Ince-attack-police-officer-drink-driving.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "L'ex capitano della nazionale inglese di calcio Paul Ince è stato accusato di aggressione a pubblico ufficiale e infrazioni al codice della strada. È stato rilasciato su cauzione e comparirà davanti ai magistrati della corte di Wirral.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -1600,
+      "pubblicato": "2026-12-17T16:59:51+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1425,32 +1480,32 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -1400,
+      "punteggio": -1600,
       "pubblicato": "2026-12-16T15:44:52+00:00",
       "squadra": "Liverpool "
     },
     {
-      "id": "27ca88e096",
-      "titolo": "Più campo e meno algoritmi, lo scouting Juve in mano a Cangini: chi sono i collaboratori",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/17-153356930/pi_campo_e_meno_algoritmi_lo_scouting_juve_in_mano_a_cangini_chi_sono_i_collaboratori/",
-      "estratto": "Ufficiale la nomina del capo degli osservatori: si riparte da una semplice convinzione",
+      "id": "4a774e29e3",
+      "titolo": "Poker Atalanta, doppio Scamacca: Sarri conquista gli ottavi di Conference League",
+      "url": "https://www.tuttosport.com/news/calcio/conference-league/2026/12/17-153367900/poker_atalanta_doppio_scamacca_sarri_conquista_gli_ottavi_di_conference_league/",
+      "estratto": "La Dea travolge il Mjällby e ottiene la qualificazione diretta. Ok tutte le big, stecca solo l'Ajax che giocherà il playoff",
       "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
-      "punteggio": -1570,
-      "pubblicato": "2026-12-17T09:55:46+00:00",
-      "squadra": "Juventus"
+      "punteggio": -1770,
+      "pubblicato": "2026-12-17T22:03:08+00:00",
+      "squadra": "Atalanta"
     },
     {
-      "id": "9cdf9f66fe",
-      "titolo": "Matheus Cunha: il Manchester United è \"pienamente capace\" di battere l'Arsenal all'Emirates",
-      "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
-      "estratto": "L'attaccante del Manchester United Matheus Cunha ha insistito sul fatto che la squadra di Mauricio Pochettino possa battere i campioni in carica e capolista della Premier League dell'Arsenal all'Emirates domenica.",
-      "fonte": "ESPN",
+      "id": "170a9f6756",
+      "titolo": "Il Manchester United \"prepara l'assalto di gennaio per Mohamed Simakan\", compagno di squadra di Cristiano Ronaldo all'Al-Nassr, mentre i dirigenti in difficoltà cercano disperatamente di rinforzare la fragile difesa di Mauricio Pochettino",
+      "url": "https://www.dailymail.com/sport/football/article-16377267/Man-United-plot-January-Al-Nassr-defender-Mohamed-Simakan.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Secondo quanto riferito, il Manchester United avrebbe individuato il difensore centrale dell'Al-Nassr Mohamed Simakan come obiettivo di mercato per gennaio.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": true,
-      "punteggio": -1600,
-      "pubblicato": "2026-12-17T12:09:13+00:00",
+      "punteggio": -1800,
+      "pubblicato": "2026-12-17T15:04:48+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1461,32 +1516,20 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -1600,
+      "punteggio": -1800,
       "pubblicato": "2026-12-15T14:11:57+00:00",
       "squadra": "Liverpool "
     },
     {
-      "id": "013ddf3129",
-      "titolo": "Yildiz riaccende la Juve, altro step con la Roma. Tifosi pazzi di Kenan",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/juve/2026/12/17-153357707/yildiz_riaccende_la_juve_altro_step_con_la_roma_tifosi_pazzi_di_kenan/",
-      "estratto": "Il fuoriclasse è tornato per pochi minuti ma è pronto a riprendersi i bianconeri: sabato altro steep con la Roma",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -1770,
-      "pubblicato": "2026-12-17T08:01:25+00:00",
-      "squadra": "Juventus"
-    },
-    {
-      "id": "a06bad7edd",
-      "titolo": "Calciomercato, news e indiscrezioni: il Manchester United punta il difensore del Dortmund Nico Schlotterbeck",
-      "url": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
-      "estratto": "Il difensore centrale del Borussia Dortmund Nico Schlotterbeck è nel mirino del Manchester United. Transfer Talk riporta le ultime novità.",
+      "id": "9cdf9f66fe",
+      "titolo": "Matheus Cunha: il Manchester United è \"pienamente capace\" di battere l'Arsenal all'Emirates",
+      "url": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
+      "estratto": "L'attaccante del Manchester United Matheus Cunha ha insistito sul fatto che la squadra di Mauricio Pochettino possa battere i campioni in carica e capolista della Premier League dell'Arsenal all'Emirates domenica.",
       "fonte": "ESPN",
       "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1800,
-      "pubblicato": "2026-12-17T11:06:18+00:00",
+      "citazione": true,
+      "punteggio": -2000,
+      "pubblicato": "2026-12-17T12:09:13+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1497,21 +1540,9 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": true,
-      "punteggio": -1800,
+      "punteggio": -2000,
       "pubblicato": "2026-12-15T11:02:28+00:00",
       "squadra": "Liverpool "
-    },
-    {
-      "id": "f46a605e4e",
-      "titolo": "Spalletti si gioca la Juve, Roma può cambiare tutto! Le fazioni su Conte e gli altri nomi in corsa",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/17-153356644/spalletti_si_gioca_la_juve_roma_pu_cambiare_tutto_le_fazioni_su_conte_e_gli_altri_nomi_in_corsa/",
-      "estratto": "La posizione di Carnevali e Massara sul futuro di Luciano è chiara: cosa sta succedendo",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -1970,
-      "pubblicato": "2026-12-17T08:00:00+00:00",
-      "squadra": "Juventus"
     },
     {
       "id": "959a7b406b",
@@ -1521,21 +1552,9 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -2000,
+      "punteggio": -2200,
       "pubblicato": "2026-12-17T10:25:34+00:00",
       "squadra": "Man Utd"
-    },
-    {
-      "id": "476511613f",
-      "titolo": "La Juve si scuote ma non si ripete: no al ritiro ma visita ai dipendenti. E dopo la Roma...",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/17-153350597/la_juve_si_scuote_ma_non_si_ripete_no_al_ritiro_ma_visita_ai_dipendenti_e_dopo_la_roma_/",
-      "estratto": "Alla Continassa si cerca un modo per voltare pagina, ma nessuno scossone al calendario: i dettagli",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -2170,
-      "pubblicato": "2026-12-17T06:24:00+00:00",
-      "squadra": "Juventus"
     },
     {
       "id": "6b38ed7ce1",
@@ -1545,7 +1564,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -2200,
+      "punteggio": -2400,
       "pubblicato": "2026-12-17T09:29:03+00:00",
       "squadra": "Man Utd"
     },
@@ -1557,7 +1576,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -2400,
+      "punteggio": -2600,
       "pubblicato": "2026-12-16T21:15:51+00:00",
       "squadra": "Man Utd"
     },
@@ -1569,7 +1588,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -2600,
+      "punteggio": -2800,
       "pubblicato": "2026-12-15T18:06:56+00:00",
       "squadra": "Man Utd"
     },
@@ -1581,7 +1600,7 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": true,
-      "punteggio": -2800,
+      "punteggio": -3000,
       "pubblicato": "2026-12-15T11:28:31+00:00",
       "squadra": "Man Utd"
     },
@@ -1593,7 +1612,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -3000,
+      "punteggio": -3200,
       "pubblicato": "2026-12-15T02:00:46+00:00",
       "squadra": "Man Utd"
     },
@@ -1605,7 +1624,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -3200,
+      "punteggio": -3400,
       "pubblicato": "2026-12-14T23:08:17+00:00",
       "squadra": "Man Utd"
     }
