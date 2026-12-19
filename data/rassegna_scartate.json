@@ -1,7 +1,124 @@
 {
-  "aggiornato": "2026-12-19T14:28:49.859994+00:00",
-  "totale": 43,
+  "aggiornato": "2026-12-19T18:42:38.051023+00:00",
+  "totale": 50,
   "articoli": [
+    {
+      "id": "efe10c97df",
+      "titolo": "Il curioso caso di Cameron Carter-Vickers... Il centrale del Celtic è in declino, ma resta di gran lunga il miglior difensore del club",
+      "url": "https://www.dailymail.com/sport/football/article-16382015/The-curious-case-Cameron-Carter-Vickers-Celtic-defender-fading-force-remains-clubs-best-defender-distance.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Considerata la mole di problemi che Martin O'Neill ha dovuto fronteggiare finora in questa stagione, ben pochi potrebbero biasimarlo per essersi aggrappato a qualunque briciola di positività gli capitasse a tiro.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T18:33:48+00:00"
+    },
+    {
+      "id": "4d8be6690a",
+      "titolo": "HIBS 2 ST JOHNSTONE 2: Nessuna tregua per Reedijk, gli uomini di Leith crollano nel finale",
+      "url": "https://www.dailymail.com/sport/football/article-16382479/HIBS-2-ST-JOHNSTONE-2-No-room-relax-Reedijk-Leith-men-suffer-late-collapse.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Guardandosi attorno sugli spalti all'avvicinarsi del fischio d'inizio, Easter Road trasmetteva le sensazioni di un'amichevole precampionato",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T18:21:39+00:00"
+    },
+    {
+      "id": "0704fb6f05",
+      "titolo": "Dominic Calvert-Lewin è nel momento migliore della carriera e nulla fa pensare a un calo del Leeds dopo il netto successo sul Fulham, scrive TOM COLLOMOSSE",
+      "url": "https://www.dailymail.com/sport/football/article-16379427/Leeds-3-0-Fulham-Premier-League-2026-27-Result.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "TOM COLLOMOSSE A ELLAND ROAD: La vittoria contro il Fulham in dieci uomini, maturata grazie alle reti nella ripresa di Dominic Calvert-Lewin e Dan James, ha proiettato il Leeds al quarto posto in classifica.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T18:17:13+00:00"
+    },
+    {
+      "id": "e85b98ce01",
+      "titolo": "L'Al Ahli va in finale di Spercoppa araba: CR7 possibile avversario, eliminato Retegui",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/ahli-finale-spercoppa-araba-cr7-possibile-avversario-eliminato-retegui-2305428",
+      "estratto": "E' l'Al Ahli la prima squadra che conquista l'accesso alla finale su Supercoppa araba.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T18:10:09+00:00"
+    },
+    {
+      "id": "bb63190f10",
+      "titolo": "MOTHERWELL 2 DUNDEE 0: Notte fonda per Owen Goodman e i Dark Blues",
+      "url": "https://www.dailymail.com/sport/football/article-16382413/MOTHERWELL-2-DUNDEE-0-Doom-glom-Owen-Goodman-Dark-Blues.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "La sfortunata figura di Owen Goodman è finita per incarnare alla perfezione l'andamento recente del Dundee come squadra.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T17:53:04+00:00"
+    },
+    {
+      "id": "4c0513518a",
+      "titolo": "L'ANIMA DI WOUTER: Come il tecnico belga Vrancken è diventato il re degli Hearts dopo un percorso fuori dal comune verso il vertice della panchina",
+      "url": "https://www.dailymail.com/sport/football/article-16382013/THE-INNER-WOUTER-Belgian-boss-Vrancken-king-Hearts-unconventional-route-management-game.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Jesse Vrancken non vuole tornare in Belgio con la mamma e le sorelle per le vacanze di Natale. Il tredicenne preferisce rimanere a Edimburgo con i suoi amici.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T17:48:22+00:00"
+    },
+    {
+      "id": "24c709d58a",
+      "titolo": "Il nazionale statunitense Antonee Robinson espulso nella sconfitta del Fulham contro il Leeds",
+      "url": "https://www.espn.com/soccer/story/_/id/50827554/antonee-robinson-usmnt-fulham-leeds",
+      "estratto": "Antonee Robinson è stato espulso per doppia ammonizione già nel primo tempo della sconfitta del Fulham in Premier League contro il Leeds United.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T17:35:01+00:00"
+    },
+    {
+      "id": "143afff751",
+      "titolo": "Calvert-Lewin trascina il Leeds contro un Fulham in dieci",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879201",
+      "estratto": "La doppietta nel finale di Dominic Calvert-Lewin ha ipotecato il rotondo successo per 3-0 del Leeds contro il Fulham in dieci uomini.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T17:20:21+00:00"
+    },
+    {
+      "id": "052aa7472a",
+      "titolo": "La presenza della leggenda dei Rangers John Greig a contatto con la rosa attuale ricorda a tutti gli elevati standard richiesti a Ibrox, afferma Derek McInnes",
+      "url": "https://www.dailymail.com/sport/football/article-16381909/Rangers-legend-John-Greigs-presence-current-crop-players-reminder-high-standards-expected-Ibrox-says-Derek-McInnes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "In un'epoca in cui sembra che così tanti innesti stranieri siano solo di passaggio nel calcio scozzese, la necessità di apprezzare gli uomini che hanno fatto la storia dei loro club non è mai parsa così importante.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T17:12:53+00:00"
+    },
+    {
+      "id": "afc04d3c23",
+      "titolo": "Un gol nel finale di Sakamoto prolunga il digiuno di vittorie del Bournemouth",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878740",
+      "estratto": "Il subentrato Tatsuhiro Sakamoto ha firmato di testa il pareggio all'89', permettendo al Coventry di strappare un 1-1 sul campo del Bournemouth e di portarsi a più quattro sulla zona retrocessione della Premier League.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T17:10:45+00:00"
+    },
+    {
+      "id": "43f20f8b15",
+      "titolo": "Trey Nyoni è il giocatore attorno a cui Andoni Iraola deve costruire il suo centrocampo. Poco importa che abbia solo 19 anni: questi numeri dimostrano la sua eccellenza e come riesca a tirare fuori il meglio dai suoi compagni, scrive LEWIS STEELE",
+      "url": "https://www.dailymail.com/sport/football/article-16377577/trey-nyoni-liverpool-midfield.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "L'ex stella dell'academy del Leicester gioca come se si fosse formato nella Masia del Barcellona secondo il mantra: prendi palla, passa la palla; prendi palla, passa la palla.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T16:37:32+00:00"
+    },
+    {
+      "id": "0abe3040b3",
+      "titolo": "Trent'anni fa l'Hull City era sull'orlo dell'estinzione, tra ufficiali giudiziari ai cancelli, monete nelle lenzuola, pesce marcio e una Sporca Dozzina. Questa è la storia degli uomini che lo hanno salvato",
+      "url": "https://www.dailymail.com/sport/football/article-16379345/Hull-City-extinction-Dirty-Dozen-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "MATT BARLOW: Avendo raccontato il momento più basso dell'Hull, c'è stato qualcosa di terapeutico nel vedere la squadra di Sergej Jakirovic liquidare il Tottenham ed entrare nella top six della Premier League.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T15:40:24+00:00"
+    },
+    {
+      "id": "0926849be9",
+      "titolo": "Il tentativo di Yoane Wissa di provocare i tifosi del Brentford gli si ritorce clamorosamente contro",
+      "url": "https://www.espn.com/soccer/story/_/id/50827240/yoane-wissa-brentford-newcastle",
+      "estratto": "Il tentativo di Yoane Wissa di infastidire i tifosi della sua ex squadra si è ritorto malamente contro di lui.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-19T15:32:31+00:00"
+    },
     {
       "id": "dfe8dfd1c3",
       "titolo": "Ecco l'allenatrice 22enne che sta 'infrangendo i tabù' in Turchia: la pioniera risponde ai critici che 'il calcio non ha genere' dopo aver vinto la sua prima partita per 4-1... nonostante abbia scoperto questo sport solo da adolescente",
@@ -37,33 +154,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-19T11:46:30+00:00"
-    },
-    {
-      "id": "0abe3040b3",
-      "titolo": "Trent'anni fa l'Hull City era sull'orlo dell'estinzione, tra ufficiali giudiziari ai cancelli, monete nelle lenzuola, pesce marcio e una Sporca Dozzina. Questa è la storia degli uomini che lo hanno salvato",
-      "url": "https://www.dailymail.com/sport/football/article-16379345/Hull-City-extinction-Dirty-Dozen-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "MATT BARLOW: Avendo raccontato il momento più basso dell'Hull, c'è stato qualcosa di terapeutico nel vedere la squadra di Sergej Jakirovic liquidare il Tottenham ed entrare nella top six della Premier League.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-19T10:25:02+00:00"
-    },
-    {
-      "id": "749924f49c",
-      "titolo": "Il Bayern supera i \"momenti difficili\" e chiude un anno \"straordinario\" con l'ennesimo record",
-      "url": "https://www.espn.com/soccer/story/_/id/50822547/bayern-munich-wereder-bremen-2026-bundesliga-kompany",
-      "estratto": "L'allenatore del Bayern Monaco Vincent Kompany ha dichiarato che la sua squadra meritava di chiudere un anno \"straordinario\" con una vittoria, pur riconoscendo le difficoltà affrontate nelle ultime settimane.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-19T02:14:26+00:00"
-    },
-    {
-      "id": "43f20f8b15",
-      "titolo": "Trey Nyoni è il giocatore attorno a cui Andoni Iraola deve costruire il suo centrocampo. Poco importa che abbia solo 19 anni: questi numeri dimostrano la sua eccellenza e come riesca a tirare fuori il meglio dai suoi compagni, scrive LEWIS STEELE",
-      "url": "https://www.dailymail.com/sport/football/article-16377577/trey-nyoni-liverpool-midfield.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "L'ex stella dell'academy del Leicester gioca come se si fosse formato nella Masia del Barcellona secondo il mantra: prendi palla, passa la palla; prendi palla, passa la palla.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-19T02:00:53+00:00"
     },
     {
       "id": "33434c0729",
@@ -361,33 +451,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-16T20:45:14+00:00"
-    },
-    {
-      "id": "6a247b04bf",
-      "titolo": "Infermeria svuotata e gol a raffica: gli Hearts hanno tutti i motivi per credere nell'impresa contro il Pafos e centrare i playoff di Conference League",
-      "url": "https://www.dailymail.com/sport/football/article-16374837/Injury-list-clearing-goals-flying-Hearts-plenty-reasons-believe-stun-Pafos-reach-Conference-League-play-offs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "In una fase della stagione in cui molti allenatori considerano le coppe europee tanto una maledizione quanto una benedizione,",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-16T18:30:12+00:00"
-    },
-    {
-      "id": "3612f933b3",
-      "titolo": "L'unico a non divertirsi con la maschera di Oli McBurnie è stato l'arbitro, ma lo scherzo rivela una deriva preoccupante: la polizia del divertimento sta togliendo la gioia dal calcio, scrive JACK GAUGHAN",
-      "url": "https://www.dailymail.com/sport/football/article-16371933/Oli-McBurnie-mask-stunt-referee-joke-worrying-trend-fun-police-JACK-GAUGHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "JACK GAUGHAN: Sconcerto e sdegno per l'orribile Oli McBurnie, reo di aver nascosto il volto dietro la maschera di Jamie O'Hara. Sconcerto, sdegno e vendetta da parte di un solo uomo: Tony Harrington.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-16T18:28:12+00:00"
-    },
-    {
-      "id": "db7bff7b24",
-      "titolo": "\"È stato il punto più basso della mia carriera\": l'uomo di Limerick ed ex eroe di coppa con il St Pat's Ronan Coughlan racconta alti e bassi, mentre il Fleetwood punta a un'ALTRA impresa in Coppa di Lega contro l'Everton",
-      "url": "https://www.dailymail.com/sport/football/article-16374533/Faith-family-Coughlan-Fleetwood-League-Cup-giant-killing-Everton-Arsenal-upset.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il Fleetwood Town ospiterà l'Everton a Highbury per i quarti di finale di Coppa di Lega, premio per la clamorosa impresa dello scorso turno contro l'Arsenal.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-16T18:00:49+00:00"
     }
   ]
 }
