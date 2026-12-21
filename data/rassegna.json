@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-20T23:04:00.769948+00:00",
-  "totale": 152,
+  "aggiornato": "2026-12-21T02:02:04.006301+00:00",
+  "totale": 149,
   "articoli": [
     {
       "id": "8685d4be1a",
@@ -23,7 +23,7 @@
       "serie": "Estero",
       "citazione": true,
       "punteggio": 460,
-      "pubblicato": "2026-12-20T21:41:36+00:00",
+      "pubblicato": "2026-12-20T23:33:02+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -39,6 +39,18 @@
       "squadra": "Fiorentina"
     },
     {
+      "id": "21cb93f6e6",
+      "titolo": "Arsenal capolista a Natale, lo United chiude ultimo in Premier. Ora spettri da retrocessione",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/arsenal-capolista-natale-united-sprofonda-premier-spettri-retrocessione-2305903",
+      "estratto": "L'Arsenal ha superato il Manchester United all'Emirates Stadium nella 16ª giornata di Premier League, confermando il proprio cinismo sotto porta nonostante la mole di occasioni create dai Red Devils (2.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 420,
+      "pubblicato": "2026-12-20T23:36:45+00:00",
+      "squadra": "Arsenal"
+    },
+    {
       "id": "b28a0651b3",
       "titolo": "\"Woltemade? Una cosa mi sorprende\", \"Era un fallimento e lo ha fatto a pezzi\": l'analisi Juve a Dazn",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/20-153427052/woltemade_una_cosa_mi_sorprende_era_un_fallimento_e_lo_ha_fatto_a_pezzi_l_analisi_juve_a_dazn/",
@@ -49,6 +61,18 @@
       "punteggio": 370,
       "pubblicato": "2026-12-20T08:26:51+00:00",
       "squadra": "Juventus"
+    },
+    {
+      "id": "0e7e0e25e1",
+      "titolo": "Liverani torna a Lecce: l'ultima volta due promozioni, una retrocessione e una foto che fece infuriare i tifosi",
+      "url": "https://www.tuttomercatoweb.com/serie-a/liverani-ritorno-lecce-ultima-serie-b-foto-infuriare-tifosi-2305780",
+      "estratto": "L'ultima partita di Fabio Liverani sulla panchina del Lecce l'ha vinta il Parma.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 300,
+      "pubblicato": "2026-12-20T23:15:00+00:00",
+      "squadra": "Lecce"
     },
     {
       "id": "1fce576a73",
@@ -86,76 +110,64 @@
       "squadra": "Milan"
     },
     {
-      "id": "032b411efc",
-      "titolo": "Parma Femminile, Sottili: \"Il Milan passa il turno, ma non ci sentiamo sconfitte\"",
-      "url": "https://www.tuttomercatoweb.com/calcio-femminile/parma-femminile-sottili-il-milan-passa-turno-sentiamo-sconfitte-2305861",
-      "estratto": "L'avventura del Parma Women in Coppa Italia si interrompe contro il Milan, ma Stefano Sottili promuove la prova delle sue giocatrici.",
+      "id": "f5b044434a",
+      "titolo": "Atalanta-Napoli spettacolare, poi lo show di ADL: conferma Allegri e attacca Lang e Marin",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/atalanta-napoli-spettacolare-show-adl-attacco-lang-marin-allegri-confermato-2305916",
+      "estratto": "Quattro gol, due vantaggi sprecati, altrettanti interventi decisivi del VAR e soprattutto un post-partita destinato a far discutere.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 190,
-      "pubblicato": "2026-12-20T22:49:01+00:00",
-      "squadra": "Parma"
-    },
-    {
-      "id": "f88f850cf5",
-      "titolo": "Atalanta, Zappacosta: \"Possiamo fare di più, ma ho fiducia nel gruppo. Obiettivi? Siamo ambiziosi\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-napoli-dichiarazioni-post-partita-serie-a-conferenza-stampa-2305296",
-      "estratto": "23:00 - Davide Zappacosta, giocatore dell’Atalanta, ha commentato così in conferenza stampa il match contro il Napoli nel post gara.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 190,
-      "pubblicato": "2026-12-20T22:35:00+00:00",
+      "pubblicato": "2026-12-20T23:54:48+00:00",
       "squadra": "Atalanta"
     },
     {
-      "id": "eb960dddda",
-      "titolo": "Torino, Abate carica i suoi nello spogliatoio: \"È questo veleno che ci fa fare punti\". Poi il regalo",
-      "url": "https://www.tuttomercatoweb.com/serie-a/torino-abate-carica-spogliatoio-e-veleno-punti-regalo-2305848",
-      "estratto": "Alla vigilia, a chi gli chiedeva cosa volesse per Natale, aveva risposto senza troppi giri di parole: \"I tre punti\".",
+      "id": "e1cce172b9",
+      "titolo": "Espanyol, l'ex Roma Zaragoza su Fernandez: \"Godiamocelo, non resterà qui a lungo\"",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/espanyol-roma-zaragoza-fernandez-godiamocelo-restera-lungo-2305656",
+      "estratto": "La Liga ha protagonisti annunciati, ma anche giocatori che si stanno mettendo in mostra in modo sorprendente.",
       "fonte": "TMW",
-      "serie": "Serie A",
+      "serie": "Estero",
       "citazione": true,
-      "punteggio": 160,
-      "pubblicato": "2026-12-20T22:59:16+00:00",
-      "squadra": "Torino"
+      "punteggio": 190,
+      "pubblicato": "2026-12-20T23:29:21+00:00",
+      "squadra": "Espanyol"
     },
     {
-      "id": "52b0d99da5",
-      "titolo": "Genoa, De Rossi boccia il metro di Orsato: \"Il calcio sta avendo più danni che vantaggi\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/genoa-de-rossi-boccia-metro-orsato-il-calcio-danni-vantaggi-2305851",
-      "estratto": "Daniele De Rossi non è convinto dal metro arbitrale indicato dal designatore Daniele Orsato.",
+      "id": "52a4b353d3",
+      "titolo": "Spunta Varela: il Monza vince anche a Venezia, 2-1. Juric: \"Nuovo attaccante? Per ora tengo i miei\"",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/spunta-varela-monza-vince-venezia-2-1-juric-nuovo-attaccane-tengo-miei-2305733",
+      "estratto": "Altro colpo del Monza, squadra capace di vincere le partite nelle maniere più differenti fra loro.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 160,
-      "pubblicato": "2026-12-20T22:53:22+00:00",
-      "squadra": "Genoa"
-    },
-    {
-      "id": "a540eab920",
-      "titolo": "Monza, Juric: \"Spero Akinsanmiro stia bene, sarebbe come perdere due calciatori\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/monza-juric-spero-akinsanmiro-bene-perdere-calciatori-2305755",
-      "estratto": "Intervenuto in conferenza stampa al termine della sfida vinta dal Monza sul campo del Venezia, il tecnico dei brianzoli Ivan Juric ha elogiato a più riprese i suoi: \"Vedo tante cose positive, ma anche tante cose sulle quali lavorare come giusto che s",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 160,
-      "pubblicato": "2026-12-20T22:45:29+00:00",
+      "pubblicato": "2026-12-20T23:48:00+00:00",
       "squadra": "Monza"
     },
     {
-      "id": "9030760265",
-      "titolo": "L'Arsenal risponde al City e torna a +6: Manchester United battuto 3-2, Pochettino ultimo da solo!",
-      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2026/12/20-153447395/l_arsenal_risponde_al_city_e_torna_a_6_manchester_united_battuto_3-2_pochettino_ultimo_da_solo_/",
-      "estratto": "I Gunners restano in vetta alla classifica di Premier, Red Devils in fondo a -2 dalla zona salvezza. Vincono Brighton e Nottingham Forest",
-      "fonte": "Tuttosport",
-      "serie": "Estero",
+      "id": "9bb75842b7",
+      "titolo": "Virtus Entella, Parodi: \"Stiamo facendo di tutto per tirarci fuori da questa situazione\"",
+      "url": "https://www.tuttomercatoweb.com/serie-b/virtus-entella-parodi-stiamo-tirarci-situazione-2305873",
+      "estratto": "Severa sconfitta per la Virtus Entella battuta con un roboante 5-0 al \"Barbera\" di Palermo.",
+      "fonte": "TMW",
+      "serie": "Serie A",
       "citazione": true,
       "punteggio": 160,
-      "pubblicato": "2026-12-20T18:45:08+00:00",
-      "squadra": "Arsenal"
+      "pubblicato": "2026-12-20T23:26:00+00:00",
+      "squadra": "Virtus Entella"
+    },
+    {
+      "id": "715df809a9",
+      "titolo": "De Rossi dopo il ko del Genoa con l'Udinese: \"Potevamo e dovevamo fare di meglio\"",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/12/20-153447760/de_rossi_dopo_il_ko_del_genoa_con_l_udinese_potevamo_e_dovevamo_fare_di_meglio/",
+      "estratto": "Il commento dell'allenatore in seguito alla sconfitta del \"Ferraris\": \"C'è da lavorare, ma anche da riposarsi\"",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 160,
+      "pubblicato": "2026-12-20T19:52:29+00:00",
+      "squadra": "Genoa"
     },
     {
       "id": "dda2600464",
@@ -230,6 +242,18 @@
       "squadra": "Blackburn"
     },
     {
+      "id": "7a7bf052c9",
+      "titolo": "Il Torino certifica la crisi del Cagliari. I granata tornano a sorridere dopo due mesi",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/torino-certifica-crisi-cagliari-granata-tornano-sorridere-2305744",
+      "estratto": "Il Torino interrompe una sequenza senza vittorie lunga due mesi.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 120,
+      "pubblicato": "2026-12-20T23:45:00+00:00",
+      "squadra": "Torino"
+    },
+    {
       "id": "14101235f9",
       "titolo": "L'Atletico Madrid ritrova il sorriso in Liga: battuto il Celta Vigo a domicilio",
       "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/liga/2026/12/20-153448346/l_atletico_madrid_ritrova_il_sorriso_in_liga_battuto_il_celta_vigo_a_domicilio/",
@@ -266,30 +290,6 @@
       "squadra": "Spurs"
     },
     {
-      "id": "8df6426b73",
-      "titolo": "L'enigma Emi Martinez: un fastidio, un provocatore, un compagno di squadra scomodo... e il motivo per cui i suoi allenatori al Chelsea e all'Aston Villa hanno preferito chiudere un occhio",
-      "url": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Quando Emi Martinez sarà in porta sotto il settore ospiti di Stamford Bridge, è probabile che i tifosi dell'Aston Villa lo ricopriranno di insulti per quello che ha detto sulla loro città. Ma d'altra parte sanno bene quanto chiunque altro quale sia i",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 120,
-      "pubblicato": "2026-12-20T12:04:11+00:00",
-      "squadra": "Chelsea "
-    },
-    {
-      "id": "40e20c7d91",
-      "titolo": "Harvey Barnes è ormai ufficialmente il talismano del Newcastle: l'esterno in stato di grazia firma una doppietta nel 4-1 al Brentford in dieci, dopo la clamorosa espulsione di Caoimhin Kelleher",
-      "url": "https://www.dailymail.com/sport/football/article-16379425/Its-official-Harvey-Barnes-Newcastles-talisman-Red-hot-winger-strikes-twice-drubbing-10-man-Brentford-Caoimhin-Kellehers-red-card-calamity.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "BOBBY MANZI AL GTECH COMMUNITY STADIUM: Harvey Barnes ha trascinato il Newcastle in un'impressionante rimonta contro il Brentford in dieci uomini, segnando due gol e servendo un assist.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 120,
-      "pubblicato": "2026-12-19T22:56:35+00:00",
-      "squadra": "Newcastle"
-    },
-    {
       "id": "5581f451f5",
       "titolo": "Jack Grealish NON avrà il via libera per giocare con l'Everton nella semifinale di Carabao Cup: il club proprietario del cartellino, il Man City, ha inserito una clausola nel prestito per impedirgli di affrontarli",
       "url": "https://www.dailymail.com/sport/football/article-16380623/Jack-Grealish-NOT-given-green-light-play-Everton-Carabao-Cup-semi-final-parent-club-Man-City-inserted-clause-loan-deal-stop-facing-them.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -312,6 +312,29 @@
       "punteggio": 120,
       "pubblicato": "2026-12-18T19:37:48+00:00",
       "squadra": "Hull"
+    },
+    {
+      "id": "0026ebad63",
+      "titolo": "Orsato: “Thuram-Viery, era rigore per l’Inter. Ferrieri Caputi? Non mi aspetto il coraggio di smentire il VAR”",
+      "url": "https://www.tuttomercatoweb.com/serie-a/orsato-thuram-viery-rigore-l-inter-ferrieri-caputi-aspetto-coraggio-smentire-var-2305921",
+      "estratto": "Nel corso dell’intervista rilasciata a Sky Sport, il designatore arbitrale Daniele Orsato ha analizzato alcuni \"rigorini\", dati o non dati.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 90,
+      "pubblicato": "2026-12-20T23:40:35+00:00"
+    },
+    {
+      "id": "f9eab63efd",
+      "titolo": "Adani: \"Supercoppa? La favorita è sempre la più forte, dico 55 Inter e 45 Lazio\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/adani-supercoppa-favorita-forte-dico-55-inter-45-lazio-2305899",
+      "estratto": "Una Lazio prima in classifica affronta in Suipercoppa la sua prima inseguitrice, l’Inter, distante cinque punti in campionato.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "citazione": true,
+      "punteggio": 70,
+      "pubblicato": "2026-12-20T23:23:01+00:00",
+      "squadra": "Inter Milan"
     },
     {
       "id": "a024555d81",
@@ -359,70 +382,15 @@
       "pubblicato": "2026-12-20T17:34:43+00:00"
     },
     {
-      "id": "42f5260dcd",
-      "titolo": "Benzema torna al Lione per l'ex presidente: \"È possibile. C'è stato un contatto in estate...\"",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/benzema-torna-lione-presidente-quest-estate-contatto-2305897",
-      "estratto": "Jean-Michel Aulas ci crede, come molti tifosi del Lione: Karim Benzema può tornare all'OL per chiudere la carriera.",
-      "fonte": "TMW",
+      "id": "5f3f79275f",
+      "titolo": "Orsato: \"Caqueret-Gila casuale. Belahyane-Malen? Serviva un fischio\"",
+      "url": "https://www.corrieredellosport.it/news/calcio/moviola/2026/12/20-153454372/orsato_caqueret-gila_casuale_belahyane-malen_serviva_un_fischio/",
+      "estratto": "Il responsabile della CAN interviene al Club su Sky per analizzare alcuni episodi arbitrali: \"Il bilancio fin qui? Io sono contento\"",
+      "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 40,
-      "pubblicato": "2026-12-20T22:56:31+00:00"
-    },
-    {
-      "id": "77ca6b274b",
-      "titolo": "Orsato torna sul gol di Soulé: \"Quello di Provstgaard non è possesso. Maresca doveva vedere il mani di Dybala\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/orsato-torna-gol-soule-quello-provstgaard-possesso-maresca-doveva-vedere-mani-dybala-2305912",
-      "estratto": "Nel corso dell’intervista rilasciata a Sky Sport, il designatore arbitrale Daniele Orsato è tornato su alcuni episodi discussi nelle ultime giornate di campionato.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-20T22:50:54+00:00"
-    },
-    {
-      "id": "083ec19331",
-      "titolo": "Messi onesto sull'addio: \"Mi mancherà sempre l'Argentina, ma sono in pace con me stesso\"",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/messi-onesto-addio-mi-manchera-argentina-pace-stesso-2305909",
-      "estratto": "\"Stare lontano dalla Nazionale argentina.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-20T22:49:00+00:00"
-    },
-    {
-      "id": "7dffb50e1a",
-      "titolo": "Orsato: \"Ieri Gasperini e Spalletti mi hanno detto di continuare così. Gila? È stato sfortunato\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/orsato-ieri-gasperini-spalletti-continuare-cosi-gila-sfortunato-2305905",
-      "estratto": "Nel corso dell’intervista rilasciata a Sky Sport, il designatore arbitrale Daniele Orsato ha parlato dell’aumento del tempo effettivo: \"Le regole ci sono, ma vanno applicate.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-20T22:43:07+00:00"
-    },
-    {
-      "id": "da98f2b5f2",
-      "titolo": "Behrami contro Allegri: \"Non capisco certi atteggiamenti, la teatralità non aiuta i calciatori\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/behrami-allegri-non-capisco-atteggiamenti-teatralita-aiuta-calciatori-2305907",
-      "estratto": "Nuovo attacco di Valon Behrami nei confronti di Massimiliano Allegri.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-20T22:43:00+00:00"
-    },
-    {
-      "id": "80c5b9198e",
-      "titolo": "Tevez dice addio alla Bombonera e indossa due paia di scarpini. Tutti a sfregio River",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/tevez-addio-bombonera-indossero-paia-scarpini-sfregio-river-2305870",
-      "estratto": "Carlos Tevez ha preparato in modo speciale la sua partita d'addio alla \"Bombonera\", tra ricordi ed emozioni, pronto a rimettere gli scarpini per condividere una giornata indimenticabile con stelle del calcio ed ex compagni.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-20T22:41:43+00:00"
+      "pubblicato": "2026-12-20T23:10:21+00:00"
     },
     {
       "id": "04b5e2fb27",
@@ -480,16 +448,16 @@
       "pubblicato": "2026-12-20T14:16:10+00:00"
     },
     {
-      "id": "7dd64ff9a1",
-      "titolo": "Serie A, la classifica del 2026: stravince l'Inter! Como 2°, Juve meglio del Napoli",
-      "url": "https://www.tuttomercatoweb.com/serie-a/serie-a-classifica-2026-stravince-inter-como-2-juve-napoli-2305886",
-      "estratto": "Quanti punti hanno conquistato le squadre di Serie A nell'anno solare appena andato in archivio? Dopo la sfida della New Balance Arena tra Atalanta e Napoli è possibile stilare la graduatoria definitiva.",
+      "id": "f36f4ae7a6",
+      "titolo": "L'ultima classifica del 2026: la Lazio ha il doppio dei punti del Napoli. E la Juve è a pari col Frosinone",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/ultima-classifica-2026-lazio-punti-napoli-juve-pari-frosinone-2305885",
+      "estratto": "La Lazio ha esattamente il doppio dei punti del Napoli.",
       "fonte": "TMW",
-      "serie": "Estero",
+      "serie": "Serie A",
       "citazione": false,
       "punteggio": 30,
-      "pubblicato": "2026-12-20T22:45:00+00:00",
-      "squadra": "Inter Milan"
+      "pubblicato": "2026-12-20T23:56:01+00:00",
+      "squadra": "Lazio"
     },
     {
       "id": "011b3cb53e",
@@ -516,26 +484,26 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "75dde1bfde",
-      "titolo": "Tra una settimana comincia il calciomercato di gennaio. Su TMW la guida per affrontarlo",
-      "url": "https://www.tuttomercatoweb.com/serie-a/settimana-comincia-calciomercato-gennaio-tmw-guida-affrontarlo-2305643",
-      "estratto": "Tra una settimana, lunedì 28 dicembre, comincia il calciomercato di gennaio e su TuttoMercatoWeb.",
+      "id": "101268c4f2",
+      "titolo": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 20 dicembre",
+      "url": "https://www.tuttomercatoweb.com/serie-a/calciomercato-stop-indiscrezioni-trattative-retroscena-20-settembre-2305923",
+      "estratto": "LECCE, LIVERANI AD UN PASSO DAL RITORNO.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2026-12-20T23:01:00+00:00"
+      "pubblicato": "2026-12-21T00:07:56+00:00"
     },
     {
-      "id": "d4bcca7e04",
-      "titolo": "21 dicembre 2010, muore Enzo Bearzot, eroe di Spagna 82. 42 anni esatti dopo Vittorio Pozzo",
-      "url": "https://www.tuttomercatoweb.com/accadde-oggi/21-dicembre-2010-muore-enzo-bearzot-eroe-spagna-82-42-esatti-vittorio-pozzo-2305325",
-      "estratto": "Il 21 dicembre 2010, a Milano, si spegne a 83 anni Enzo Bearzot, il commissario tecnico della Nazionale campione del mondo nel 1982.",
+      "id": "d2ef451db5",
+      "titolo": "Varela chiude il suo 2026 come lo ha iniziato. Ora è pronto a incendiarsi il mercato",
+      "url": "https://www.tuttomercatoweb.com/serie-a/varela-chiude-2026-iniziato-pronto-incendiarsi-mercato-2305728",
+      "estratto": "‘Boom, boom, boom’: tredici volte, senza fermarsi mai.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2026-12-20T23:00:35+00:00"
+      "pubblicato": "2026-12-20T23:20:00+00:00"
     },
     {
       "id": "31c65afda9",
@@ -594,18 +562,6 @@
       "pubblicato": "2026-12-20T14:35:07+00:00"
     },
     {
-      "id": "1f08538570",
-      "titolo": "Di Francesco-Lecce, ufficiale la risoluzione consensuale del contratto: chi può sostituirlo",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/lecce/2026/12/20-153438249/di_francesco-lecce_ufficiale_la_risoluzione_consensuale_del_contratto_chi_pu_sostituirlo/",
-      "estratto": "L'allenatore paga le ultime sconfitte in campionato e dopo il 5-1 contro l'Inter sceglie di lasciare il club",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-20T14:15:21+00:00",
-      "squadra": "Lecce"
-    },
-    {
       "id": "daf31f394f",
       "titolo": "Al River Plate il Trofeo de Campeones",
       "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/sudamerica/2026/12/20-153443408/al_river_plate_il_trofeo_de_campeones/",
@@ -626,6 +582,18 @@
       "citazione": false,
       "punteggio": 0,
       "pubblicato": "2026-12-20T12:59:26+00:00"
+    },
+    {
+      "id": "8df6426b73",
+      "titolo": "L'enigma Emi Martinez: un fastidio, un provocatore, un compagno di squadra scomodo... e il motivo per cui i suoi allenatori al Chelsea e all'Aston Villa hanno preferito chiudere un occhio",
+      "url": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Quando Emi Martinez sarà in porta sotto il settore ospiti di Stamford Bridge, è probabile che i tifosi dell'Aston Villa lo ricopriranno di insulti per quello che ha detto sulla loro città. Ma d'altra parte sanno bene quanto chiunque altro quale sia i",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-20T12:04:11+00:00",
+      "squadra": "Chelsea "
     },
     {
       "id": "44b5b6ea62",
@@ -660,6 +628,18 @@
       "punteggio": 0,
       "pubblicato": "2026-12-19T23:28:22+00:00",
       "squadra": "Barcelona"
+    },
+    {
+      "id": "40e20c7d91",
+      "titolo": "Harvey Barnes è ormai ufficialmente il talismano del Newcastle: l'esterno in stato di grazia firma una doppietta nel 4-1 al Brentford in dieci, dopo la clamorosa espulsione di Caoimhin Kelleher",
+      "url": "https://www.dailymail.com/sport/football/article-16379425/Its-official-Harvey-Barnes-Newcastles-talisman-Red-hot-winger-strikes-twice-drubbing-10-man-Brentford-Caoimhin-Kellehers-red-card-calamity.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "BOBBY MANZI AL GTECH COMMUNITY STADIUM: Harvey Barnes ha trascinato il Newcastle in un'impressionante rimonta contro il Brentford in dieci uomini, segnando due gol e servendo un assist.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-19T22:56:35+00:00",
+      "squadra": "Newcastle"
     },
     {
       "id": "6f143699ac",
@@ -728,16 +708,28 @@
       "pubblicato": "2026-12-18T08:18:21+00:00"
     },
     {
-      "id": "4d2030753b",
-      "titolo": "Napoli, Spinazzola: \"Bilancio? Buone prestazione, ma non premiate dai risultati\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/napoli-atalanta-dichiarazioni-intervista-post-partita-serie-a-conferenza-stampa-2305301",
-      "estratto": "22:45 – Leonardo Spinazzola, giocatore del Napoli, ha commentato così in conferenza stampa il match contro l'Atalanta nel post gara.",
+      "id": "6204812757",
+      "titolo": "Dario Canovi: “Napoli, un pareggio per non decidere. Fiorentina senza anima”",
+      "url": "https://www.tuttomercatoweb.com/a-tu-per-tu/dario-canovi-napoli-pareggio-decidere-fiorentina-anima-2305922",
+      "estratto": "“Atalanta-Napoli in parità? Probabilmente è più contento De Laurentiis perché così non deve prendere alcuna decisione”.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": -10,
-      "pubblicato": "2026-12-20T22:57:00+00:00",
+      "pubblicato": "2026-12-20T23:48:59+00:00",
       "squadra": "Napoli"
+    },
+    {
+      "id": "b1e1d6a9ed",
+      "titolo": "Gila operato, intervento ok: \"Saranno mesi duri\". Il Milan si stringe intorno a Mario, ma cerca un centrale",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/gila-operato-intervento-ok-saranno-duri-milan-stringe-mario-cerca-centrale-2305875",
+      "estratto": "È durata meno di quattro mesi la prima stagione di Mario Gila con la maglia del Milan.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": -10,
+      "pubblicato": "2026-12-20T23:38:34+00:00",
+      "squadra": "Milan"
     },
     {
       "id": "a6e847e17b",
@@ -764,28 +756,28 @@
       "squadra": "Fiorentina"
     },
     {
-      "id": "f55a97306a",
-      "titolo": "Il Monza fa tre di fila ma Touré non ha dubbi: \"Questa vittoria la più importante di tutte\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/monza-fila-toure-dubbi-questa-vittoria-importante-tutte-2305827",
-      "estratto": "Al termine del successo ottenuto in rimonta contro il Venezia, battuto al Penzo 1-2, il centrocampista del Monza Idrissa Touré, è intervenuto ai microfoni di Dazn: “Siamo molto felici per queste tre vittorie di fila arrivate contro squadre molto fort",
+      "id": "13d4f77b20",
+      "titolo": "Virtus Entella, Marcolini ammonisce: \"Così non va bene, dobbiamo cambiare mentalità\"",
+      "url": "https://www.tuttomercatoweb.com/serie-b/virtus-entella-marcolini-ammonisce-cosi-bene-dobbiamo-cambiare-mentalita-2305858",
+      "estratto": "Seconda sconfitta in altrettante partite per Michele Marcolini alla guida della Virtus Entella.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": -40,
-      "pubblicato": "2026-12-20T22:38:15+00:00",
-      "squadra": "Monza"
+      "pubblicato": "2026-12-20T23:19:00+00:00",
+      "squadra": "Virtus Entella"
     },
     {
-      "id": "715df809a9",
-      "titolo": "De Rossi dopo il ko del Genoa con l'Udinese: \"Potevamo e dovevamo fare di meglio\"",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/genoa/2026/12/20-153447760/de_rossi_dopo_il_ko_del_genoa_con_l_udinese_potevamo_e_dovevamo_fare_di_meglio/",
-      "estratto": "Il commento dell'allenatore in seguito alla sconfitta del \"Ferraris\": \"C'è da lavorare, ma anche da riposarsi\"",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
+      "id": "9030760265",
+      "titolo": "L'Arsenal risponde al City e torna a +6: Manchester United battuto 3-2, Pochettino ultimo da solo!",
+      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2026/12/20-153447395/l_arsenal_risponde_al_city_e_torna_a_6_manchester_united_battuto_3-2_pochettino_ultimo_da_solo_/",
+      "estratto": "I Gunners restano in vetta alla classifica di Premier, Red Devils in fondo a -2 dalla zona salvezza. Vincono Brighton e Nottingham Forest",
+      "fonte": "Tuttosport",
+      "serie": "Estero",
       "citazione": true,
       "punteggio": -40,
-      "pubblicato": "2026-12-20T19:52:29+00:00",
-      "squadra": "Genoa"
+      "pubblicato": "2026-12-20T18:45:08+00:00",
+      "squadra": "Arsenal"
     },
     {
       "id": "4f02e8ba28",
@@ -812,18 +804,6 @@
       "squadra": "Bologna"
     },
     {
-      "id": "19ef7733cf",
-      "titolo": "Sveglia alle 5:30 senza sveglia, scrittura del diario davanti al fuoco, superamento della \"paura\" e ripresa del controllo: Mikel Arteta svela i segreti dei suoi sette anni alla guida dell'Arsenal in un'intervista sincera",
-      "url": "https://www.dailymail.com/sport/football/article-16382169/Waking-5-30am-no-alarm-writing-journal-entries-outdoor-fire-annoying-family-falling-asleep-watching-films-Mikel-Arteta-opens-secrets-seven-years-charge-Arsenal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "ISAAN KHAN: Il prezzo da pagare per inseguire i titoli di Premier League è alto, come suggerisce l'intenso calendario di Mikel Arteta.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": true,
-      "punteggio": -50,
-      "pubblicato": "2026-12-19T23:48:53+00:00",
-      "squadra": "Arsenal"
-    },
-    {
       "id": "010aa71101",
       "titolo": "Il Toro torna a vincere, Mandragora di rigore: Cagliari ko. Varela gol, il Monza rimonta a Venezia",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/20-153437958/il_toro_torna_a_vincere_mandragora_di_rigore_cagliari_ko_varela_gol_il_monza_rimonta_a_venezia/",
@@ -836,15 +816,27 @@
       "squadra": "Cagliari"
     },
     {
-      "id": "e551c04022",
-      "titolo": "Palermo capolista. La vera forza di Inzaghi",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/20-153453253/palermo_capolista_per_forza/",
-      "estratto": "Magia di Ranocchia e doppietta di Pohjanpalo con i guizzi di Hernan e Johnsen nuovo capocannoniere dopo il 13º gol e il 7º assist. Il travolgente successo sull'Entella davanti a oltre 30 mila tifosi al Barbera. SuperPippo si riprende la testa della c",
-      "fonte": "Corriere dello Sport",
+      "id": "f6b0e55b58",
+      "titolo": "Zarraga e Gueye piegano il Genoa: l'Udinese vince e abbandona l'ultimo posto. 2-0 a Marassi",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/zarraga-gueye-piegano-genoa-udinese-vince-abbandona-posto-2-0-marassi-2305842",
+      "estratto": "L'Udinese termina il 2026 con il botto.",
+      "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -80,
-      "pubblicato": "2026-12-20T22:12:00+00:00",
+      "pubblicato": "2026-12-20T23:51:00+00:00",
+      "squadra": "Genoa"
+    },
+    {
+      "id": "93a687d274",
+      "titolo": "Serie B, il Palermo torna in vetta con una manita. Modena a -2, vola il Mantova",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/serie-b-palermo-torna-vetta-manita-modena-2-vola-mantova-2305781",
+      "estratto": "La diciottesima giornata di Serie B si chiude con il ritorno in vetta del Palermo, protagonista di un roboante 5-0 ai danni della Virtus Entella.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -80,
+      "pubblicato": "2026-12-20T23:34:01+00:00",
       "squadra": "Palermo"
     },
     {
@@ -884,6 +876,18 @@
       "squadra": "Torino"
     },
     {
+      "id": "a80f2ff3e2",
+      "titolo": "Akinsanmiro e Varela trascinano il Monza, a Nicola non basta Adams. Juric vince ancora",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153436968/akinsanmiro_e_varela_trascinano_il_monza_a_nicola_non_basta_adams_juric_vince_ancora/",
+      "estratto": "Terza vittoria consecutiva per la formazione brianzola, dopo quelle maturate contro Como e Juve: ko pesante per il Venezia",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -80,
+      "pubblicato": "2026-12-20T15:53:43+00:00",
+      "squadra": "Monza"
+    },
+    {
       "id": "44437a7901",
       "titolo": "Servire Erling Haaland è un \"dovere\" del Manchester City, dice Enzo Maresca",
       "url": "https://www.espn.com/soccer/story/_/id/50837543/erling-haaland-man-city-enzo-maresca",
@@ -908,15 +912,15 @@
       "squadra": "Spurs"
     },
     {
-      "id": "fb00374deb",
-      "titolo": "Il messaggio di Pellegrini dopo la sconfitta con la Juve: \"Noi e voi dalla stessa parte\"",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/20-153432603/il_messaggio_di_pellegrini_dopo_la_sconfitta_con_la_juve_noi_e_voi_dalla_stessa_parte/",
-      "estratto": "Nelle sue Instagram Stories, il centrocampista della Roma ha deciso di lanciare un segnale ad ambiente e spogliatoio: i giallorossi sono ancora in corsa in tutte le competizioni",
-      "fonte": "Corriere dello Sport",
+      "id": "5889263657",
+      "titolo": "L'ultima della Juve, la prima della 9: riecco Beccari dopo l'infortunio al crociato",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/20-153425841/l_ultima_della_juve_la_prima_della_9_riecco_beccari_dopo_l_infortunio_al_crociato/",
+      "estratto": "La bianconera convocata per gli ottavi in gara secca allo stadio Stirpe contro il Frosinone",
+      "fonte": "Tuttosport",
       "serie": "Estero",
-      "citazione": true,
-      "punteggio": -130,
-      "pubblicato": "2026-12-20T12:09:00+00:00",
+      "citazione": false,
+      "punteggio": -150,
+      "pubblicato": "2026-12-20T08:04:00+00:00",
       "squadra": "Juventus"
     },
     {
@@ -956,15 +960,15 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "3215f13398",
-      "titolo": "Di Francesco, ufficiale l'addio al Lecce: separazione consensuale, ora tocca a Liverani",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/20-153437062/di_francesco_ufficiale_l_addio_al_lecce_separazione_consensuale_ora_tocca_a_liverani/",
-      "estratto": "Si dividono le strade del club salentino e dell'ex allenatore di Roma e Sampdoria: sciolte le riserve per il futuro",
-      "fonte": "Corriere dello Sport",
+      "id": "1f08538570",
+      "titolo": "Di Francesco-Lecce, ufficiale la risoluzione consensuale del contratto: chi può sostituirlo",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/lecce/2026/12/20-153438249/di_francesco-lecce_ufficiale_la_risoluzione_consensuale_del_contratto_chi_pu_sostituirlo/",
+      "estratto": "L'allenatore paga le ultime sconfitte in campionato e dopo il 5-1 contro l'Inter sceglie di lasciare il club",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -200,
-      "pubblicato": "2026-12-20T13:41:00+00:00",
+      "pubblicato": "2026-12-20T14:15:21+00:00",
       "squadra": "Lecce"
     },
     {
@@ -992,15 +996,15 @@
       "squadra": "Bayern"
     },
     {
-      "id": "e42f47c0c3",
-      "titolo": "De Laurentiis-Ferrara, scintille in diretta tv: \"Sei di Napoli, ma sei andato alla Juventus\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/de-laurentiis-ferrara-scintille-diretta-tv-sei-napoli-andato-juventus-2305911",
-      "estratto": "Scintille in diretta televisiva tra Aurelio De Laurentiis e Ciro Ferrara.",
-      "fonte": "TMW",
+      "id": "70b57a68d7",
+      "titolo": "Sarri: \"Col Napoli passo indietro. Krstovic un diavolo. Alla mia età è...\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/atalanta/2026/12/20-153453903/sarri_col_napoli_passo_indietro_krstovic_un_diavolo_alla_mia_et_/",
+      "estratto": "Il tecnico dell'Atalanta ha parlato al termine del pareggio pirotecnico contro il Napoli di Allegri, soffermandosi sulla centralità del suo attaccante",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": -210,
-      "pubblicato": "2026-12-20T22:50:00+00:00",
+      "pubblicato": "2026-12-20T22:45:16+00:00",
       "squadra": "Napoli"
     },
     {
@@ -1016,51 +1020,39 @@
       "squadra": "Atalanta"
     },
     {
-      "id": "f8b7b0ecea",
-      "titolo": "I tifosi della Fiorentina infuriati per il ko con il Bologna: curva svuotata e contestazione",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/20-153437666/i_tifosi_della_fiorentina_infuriati_per_il_ko_con_il_bologna_curva_svuotata_e_contestazione/",
-      "estratto": "Esplode la rabbia del pubblico viola, esasperato dall'ennesima sconfitta: nel mirino per la prima volta anche il tecnico Vanoli, ma Paratici lo conferma",
-      "fonte": "Corriere dello Sport",
+      "id": "cdf47ae575",
+      "titolo": "Il Franchi contesta una Fiorentina allo sbando. Il Bologna passa 1-3, Paratici conferma Vanoli",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/franchi-contesta-fiorentina-sbando-bologna-passa-1-3-paratici-conferma-vanoli-2305769",
+      "estratto": "È stato un pomeriggio di forte tensione quello del Franchi, dove la Fiorentina è caduta nuovamente, ribaltata 1-3 dal Bologna dell’ex Palladino, bravissimo a incartarla nella ripresa a Vanoli e a rimontare un primo tempo che si era chiuso in vantaggi",
+      "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -250,
-      "pubblicato": "2026-12-20T14:03:49+00:00",
+      "pubblicato": "2026-12-20T23:41:21+00:00",
       "squadra": "Fiorentina"
     },
     {
-      "id": "2c42428739",
-      "titolo": "L'ex stella del Liverpool Jarell Quansah nel mirino del Manchester United in vista della cruciale sessione di mercato di gennaio, mentre l'ex dirigente dell'Inter emerge come candidato per il ruolo di direttore sportivo",
-      "url": "https://www.dailymail.com/sport/football/article-16377871/Man-United-sporting-director-Piero-Ausilio-candidate.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "SIMON JONES: Piero Ausilio è tra gli ultimi nomi presi in considerazione per il ruolo di direttore sportivo al Manchester United. Il cinquantaquattrenne italiano ha lasciato l'Inter a settembre.",
+      "id": "19ef7733cf",
+      "titolo": "Sveglia alle 5:30 senza sveglia, scrittura del diario davanti al fuoco, superamento della \"paura\" e ripresa del controllo: Mikel Arteta svela i segreti dei suoi sette anni alla guida dell'Arsenal in un'intervista sincera",
+      "url": "https://www.dailymail.com/sport/football/article-16382169/Waking-5-30am-no-alarm-writing-journal-entries-outdoor-fire-annoying-family-falling-asleep-watching-films-Mikel-Arteta-opens-secrets-seven-years-charge-Arsenal.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "ISAAN KHAN: Il prezzo da pagare per inseguire i titoli di Premier League è alto, come suggerisce l'intenso calendario di Mikel Arteta.",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": false,
+      "citazione": true,
       "punteggio": -250,
-      "pubblicato": "2026-12-17T23:19:07+00:00",
-      "squadra": "Liverpool"
-    },
-    {
-      "id": "cbde491b5c",
-      "titolo": "Arsenal-Manchester United: Marcus Rashford TITOLARE all'Emirates, spuntano le formazioni prima del match, con i Red Devils in crisi nera e ultimi in Premier League dopo il gol del Palace",
-      "url": "https://www.dailymail.com/sport/football/article-16379473/Arsenal-vs-Manchester-United-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Benvenuti alla diretta di Daily Mail Sport per gli ultimi aggiornamenti dall'Emirates, dove la capolista Arsenal ospita un in difficoltà Manchester United.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -260,
-      "pubblicato": "2026-12-20T20:02:47+00:00",
+      "pubblicato": "2026-12-19T23:48:53+00:00",
       "squadra": "Arsenal"
     },
     {
-      "id": "3f28a0701d",
-      "titolo": "Palermo, che manita all’Entella: doppietta Pohjanpalo, Inzaghi torna in vetta. Pari Catanzaro",
-      "url": "https://www.tuttosport.com/news/calcio/serie-b/2026/12/20-153447116/palermo_che_manita_allentella_doppietta_pohjanpalo_inzaghi_torna_in_vetta_pari_catanzaro/",
-      "estratto": "Rosanero dilaganti nella domenica di Serie B: 5-0 al Barbera e controsorpasso sul Modena a una settimana dallo scontro diretto",
-      "fonte": "Tuttosport",
+      "id": "e551c04022",
+      "titolo": "Palermo capolista. La vera forza di Inzaghi",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-b/2026/12/20-153453253/palermo_capolista_per_forza/",
+      "estratto": "Magia di Ranocchia e doppietta di Pohjanpalo con i guizzi di Hernan e Johnsen nuovo capocannoniere dopo il 13º gol e il 7º assist. Il travolgente successo sull'Entella davanti a oltre 30 mila tifosi al Barbera. SuperPippo si riprende la testa della c",
+      "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -280,
-      "pubblicato": "2026-12-20T18:31:35+00:00",
+      "pubblicato": "2026-12-20T22:12:00+00:00",
       "squadra": "Palermo"
     },
     {
@@ -1076,18 +1068,6 @@
       "squadra": "Atlético"
     },
     {
-      "id": "a80f2ff3e2",
-      "titolo": "Akinsanmiro e Varela trascinano il Monza, a Nicola non basta Adams. Juric vince ancora",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153436968/akinsanmiro_e_varela_trascinano_il_monza_a_nicola_non_basta_adams_juric_vince_ancora/",
-      "estratto": "Terza vittoria consecutiva per la formazione brianzola, dopo quelle maturate contro Como e Juve: ko pesante per il Venezia",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -280,
-      "pubblicato": "2026-12-20T15:53:43+00:00",
-      "squadra": "Monza"
-    },
-    {
       "id": "b8f5688689",
       "titolo": "Enzo Maresca risponde con sarcasmo a un giornalista che mette in dubbio la titolarità di Gianluigi Donnarumma nel Manchester City dopo l'ennesima papera del portiere",
       "url": "https://www.dailymail.com/sport/football/article-16383425/enzo-maresca-man-city-gianluigi-donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1100,27 +1080,27 @@
       "squadra": "Man City"
     },
     {
-      "id": "f95a62938f",
-      "titolo": "Due uomini, tra cui un procuratore sportivo, accusati di ricatto dopo che la stella degli Spurs Destiny Udogie è stata \"minacciata con una finta pistola\"",
-      "url": "https://www.dailymail.com/sport/football/article-16378577/Two-men-including-football-agent-charged-blackmail-Spurs-star-Destiny-Udogie-threatened-imitation-gun.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "La polizia ha aperto un'indagine dopo essere intervenuta per un incidente a Cockfosters, a nord di Londra, il 5 settembre 2025. È accaduto durante una pausa per le nazionali, alla quale il ventiquattrenne Udogie non era stato convocato.",
+      "id": "1739f6a463",
+      "titolo": "Jeremy Jacquet è un difensore di lusso in divenire: la stella del Liverpool ha superato le aspettative, ripagato dieci volte tanto la fiducia di Andoni Iraola e fatto sì che i Reds NON rimpiangano Virgil van Dijk, scrive LEWIS STEELE",
+      "url": "https://www.dailymail.com/sport/football/article-16379451/Liverpool-Virgil-van-Dijk-Jeremy-Jacquet.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "LEWIS STEELE: Dopo essere stato acquistato dal Rennes lo scorso gennaio, con un accordo trovato in inverno in vista del trasferimento estivo, il francese sta andando ben oltre le aspettative.",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": true,
+      "citazione": false,
       "punteggio": -280,
-      "pubblicato": "2026-12-17T23:26:46+00:00",
-      "squadra": "Spurs"
+      "pubblicato": "2026-12-20T12:15:49+00:00",
+      "squadra": "Liverpool"
     },
     {
-      "id": "5889263657",
-      "titolo": "L'ultima della Juve, la prima della 9: riecco Beccari dopo l'infortunio al crociato",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/20-153425841/l_ultima_della_juve_la_prima_della_9_riecco_beccari_dopo_l_infortunio_al_crociato/",
-      "estratto": "La bianconera convocata per gli ottavi in gara secca allo stadio Stirpe contro il Frosinone",
+      "id": "d9c96d1d67",
+      "titolo": "Coppa Italia, la Juve Women batte in rimonta il Frosinone: svelato l'avversario dei quarti",
+      "url": "https://www.tuttosport.com/news/calcio/calciofemminile/2026/12/20-153441519/coppa_italia_la_juve_women_batte_in_rimonta_il_frosinone_svelato_l_avversario_dei_quarti/",
+      "estratto": "\"Sapevamo che non sarebbe stato facile\", il riassunto della partita e le parole dell'allenatore bianconero",
       "fonte": "Tuttosport",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -350,
-      "pubblicato": "2026-12-20T08:04:00+00:00",
+      "punteggio": -370,
+      "pubblicato": "2026-12-20T15:21:00+00:00",
       "squadra": "Juventus"
     },
     {
@@ -1148,6 +1128,18 @@
       "squadra": "Real Madrid"
     },
     {
+      "id": "3215f13398",
+      "titolo": "Di Francesco, ufficiale l'addio al Lecce: separazione consensuale, ora tocca a Liverani",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lecce/2026/12/20-153437062/di_francesco_ufficiale_l_addio_al_lecce_separazione_consensuale_ora_tocca_a_liverani/",
+      "estratto": "Si dividono le strade del club salentino e dell'ex allenatore di Roma e Sampdoria: sciolte le riserve per il futuro",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -400,
+      "pubblicato": "2026-12-20T13:41:00+00:00",
+      "squadra": "Lecce"
+    },
+    {
       "id": "6627f2e84c",
       "titolo": "Luis Garcia non vede un Barcellona in calo nella corsa al titolo di LaLiga",
       "url": "https://www.espn.com/video/clip/_/id/50831198/luis-garcia-see-barcelona-faltering-laliga-title-race",
@@ -1172,39 +1164,63 @@
       "squadra": "Bayern"
     },
     {
-      "id": "70b57a68d7",
-      "titolo": "Sarri: \"Col Napoli passo indietro. Krstovic un diavolo. Alla mia età è...\"",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/atalanta/2026/12/20-153453903/sarri_col_napoli_passo_indietro_krstovic_un_diavolo_alla_mia_et_/",
-      "estratto": "Il tecnico dell'Atalanta ha parlato al termine del pareggio pirotecnico contro il Napoli di Allegri, soffermandosi sulla centralità del suo attaccante",
+      "id": "e149ff03ea",
+      "titolo": "Napoli, Manna scarica De Bruyne, Rrahmani e Lucca! \"Dobbiamo far ripartire questa squadra, con Allegri...\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/napoli/2026/12/20-153448893/napoli_manna_scarica_de_bruyne_rrahmani_e_lucca_dobbiamo_far_ripartire_questa_squadra_con_allegri_/",
+      "estratto": "Il ds degli azzurri ha parlato nel pre-partita del match con l'Atalanta: le dichiarazioni",
       "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": -410,
-      "pubblicato": "2026-12-20T22:45:16+00:00",
+      "pubblicato": "2026-12-20T19:42:10+00:00",
       "squadra": "Napoli"
     },
     {
-      "id": "d656347476",
-      "titolo": "L'Arsenal lascia il Manchester United all'ultimo posto in classifica a Natale",
-      "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
-      "estratto": "Il Manchester United cede per 3-2 in casa dell'Arsenal, lasciando la squadra di Mauricio Pochettino inchiodata all'ultimo posto della classifica di Premier League.",
+      "id": "58147d44d8",
+      "titolo": "Fiorentina tutta sbagliata. Colpe di Vanoli, ma il grande responsabile si chiama Paratici",
+      "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-sbagliata-colpe-vanoli-responsabile-chiama-paratici-2305688",
+      "estratto": "Altra corsa, altro giro a vuoto per la Fiorentina.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -450,
+      "pubblicato": "2026-12-20T23:30:00+00:00",
+      "squadra": "Fiorentina"
+    },
+    {
+      "id": "cbde491b5c",
+      "titolo": "Arsenal-Manchester United: Marcus Rashford TITOLARE all'Emirates, spuntano le formazioni prima del match, con i Red Devils in crisi nera e ultimi in Premier League dopo il gol del Palace",
+      "url": "https://www.dailymail.com/sport/football/article-16379473/Arsenal-vs-Manchester-United-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Benvenuti alla diretta di Daily Mail Sport per gli ultimi aggiornamenti dall'Emirates, dove la capolista Arsenal ospita un in difficoltà Manchester United.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -460,
+      "pubblicato": "2026-12-20T20:02:47+00:00",
+      "squadra": "Arsenal"
+    },
+    {
+      "id": "3f28a0701d",
+      "titolo": "Palermo, che manita all’Entella: doppietta Pohjanpalo, Inzaghi torna in vetta. Pari Catanzaro",
+      "url": "https://www.tuttosport.com/news/calcio/serie-b/2026/12/20-153447116/palermo_che_manita_allentella_doppietta_pohjanpalo_inzaghi_torna_in_vetta_pari_catanzaro/",
+      "estratto": "Rosanero dilaganti nella domenica di Serie B: 5-0 al Barbera e controsorpasso sul Modena a una settimana dallo scontro diretto",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -480,
+      "pubblicato": "2026-12-20T18:31:35+00:00",
+      "squadra": "Palermo"
+    },
+    {
+      "id": "93bba61a57",
+      "titolo": "La splendida doppietta di Cody Gakpo spinge il Liverpool oltre gli Spurs",
+      "url": "https://www.espn.com/video/clip/_/id/50830866/cody-gakpo-silky-double-lifts-liverpool-spurs",
+      "estratto": "Cody Gakpo segna sia il gol di apertura che quello della vittoria per il Liverpool, mentre i Reds battono il Tottenham 2-1 e restano in corsa per il titolo.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -480,
-      "pubblicato": "2026-12-20T22:08:46+00:00",
-      "squadra": "Arsenal"
-    },
-    {
-      "id": "1739f6a463",
-      "titolo": "Jeremy Jacquet è un difensore di lusso in divenire: la stella del Liverpool ha superato le aspettative, ripagato dieci volte tanto la fiducia di Andoni Iraola e fatto sì che i Reds NON rimpiangano Virgil van Dijk, scrive LEWIS STEELE",
-      "url": "https://www.dailymail.com/sport/football/article-16379451/Liverpool-Virgil-van-Dijk-Jeremy-Jacquet.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "LEWIS STEELE: Dopo essere stato acquistato dal Rennes lo scorso gennaio, con un accordo trovato in inverno in vista del trasferimento estivo, il francese sta andando ben oltre le aspettative.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -480,
-      "pubblicato": "2026-12-20T12:15:49+00:00",
+      "pubblicato": "2026-12-19T22:10:22+00:00",
       "squadra": "Liverpool"
     },
     {
@@ -1220,15 +1236,15 @@
       "squadra": "Man City"
     },
     {
-      "id": "d9c96d1d67",
-      "titolo": "Coppa Italia, la Juve Women batte in rimonta il Frosinone: svelato l'avversario dei quarti",
-      "url": "https://www.tuttosport.com/news/calcio/calciofemminile/2026/12/20-153441519/coppa_italia_la_juve_women_batte_in_rimonta_il_frosinone_svelato_l_avversario_dei_quarti/",
-      "estratto": "\"Sapevamo che non sarebbe stato facile\", il riassunto della partita e le parole dell'allenatore bianconero",
+      "id": "4dd6136cf4",
+      "titolo": "Juve Primavera, beffa dopo la rimonta sulla Fiorentina: non bastano Bracco e Reynaud",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/20-153424374/juve_primavera_beffa_dopo_la_rimonta_sulla_fiorentina_non_bastano_bracco_e_reynaud/",
+      "estratto": "I bianconeri assaporano la vittoria ma vengono puniti nel finale: sesta partita senza i tre punti e classifica complicata",
       "fonte": "Tuttosport",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -570,
-      "pubblicato": "2026-12-20T15:21:00+00:00",
+      "pubblicato": "2026-12-20T12:00:00+00:00",
       "squadra": "Juventus"
     },
     {
@@ -1280,39 +1296,51 @@
       "squadra": "Bayern"
     },
     {
-      "id": "c5e2a01d30",
-      "titolo": "Napoli, Spinazzola: \"Se De Laurentiis avesse attaccato me sarebbe stata dura. Felici per Allegri\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/napoli-spinazzola-se-de-laurentiis-attaccato-dura-felici-allegri-2305908",
-      "estratto": "Leonardo Spinazzola, esterno del Napoli, analizza così ai microfoni di Rai Sport il pareggio per 2-2 contro l'Atalanta: “Non è la prima volta che dimostriamo di stare con l’allenatore, abbiamo disputato un’ottima partita e dispiace perché io penso ch",
-      "fonte": "TMW",
+      "id": "d4015c6dea",
+      "titolo": "Napoli avanti due volte con Hojlund e McTominay, l'Atalanta risponde con Kessie e Krstovic: è pari tra Allegri e Sarri",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153447101/atalanta-napoli_diretta_serie_a_segui_la_sfida_tra_sarri_e_allegri_il_risultato_live/",
+      "estratto": "Il 2026 della Serie A si chiude con il pareggio della New Balance Arena. La squadra campana resta al decimo posto in classifica",
+      "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": -610,
-      "pubblicato": "2026-12-20T22:44:30+00:00",
+      "pubblicato": "2026-12-20T18:28:46+00:00",
       "squadra": "Napoli"
     },
     {
-      "id": "02ac1e59c8",
-      "titolo": "L'Arsenal resiste e lascia il Manchester United ultimo a Natale",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879204",
-      "estratto": "Il Manchester United trascorrerà il Natale inchiodato in fondo alla classifica della Premier League dopo la sconfitta per 3-2 contro l'Arsenal all'Emirates Stadium.",
+      "id": "f8b7b0ecea",
+      "titolo": "I tifosi della Fiorentina infuriati per il ko con il Bologna: curva svuotata e contestazione",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/20-153437666/i_tifosi_della_fiorentina_infuriati_per_il_ko_con_il_bologna_curva_svuotata_e_contestazione/",
+      "estratto": "Esplode la rabbia del pubblico viola, esasperato dall'ennesima sconfitta: nel mirino per la prima volta anche il tecnico Vanoli, ma Paratici lo conferma",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -650,
+      "pubblicato": "2026-12-20T14:03:49+00:00",
+      "squadra": "Fiorentina"
+    },
+    {
+      "id": "d656347476",
+      "titolo": "L'Arsenal lascia il Manchester United all'ultimo posto in classifica a Natale",
+      "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
+      "estratto": "Il Manchester United cede per 3-2 in casa dell'Arsenal, lasciando la squadra di Mauricio Pochettino inchiodata all'ultimo posto della classifica di Premier League.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -680,
-      "pubblicato": "2026-12-20T20:51:24+00:00",
+      "pubblicato": "2026-12-20T22:08:46+00:00",
       "squadra": "Arsenal"
     },
     {
-      "id": "93bba61a57",
-      "titolo": "La splendida doppietta di Cody Gakpo spinge il Liverpool oltre gli Spurs",
-      "url": "https://www.espn.com/video/clip/_/id/50830866/cody-gakpo-silky-double-lifts-liverpool-spurs",
-      "estratto": "Cody Gakpo segna sia il gol di apertura che quello della vittoria per il Liverpool, mentre i Reds battono il Tottenham 2-1 e restano in corsa per il titolo.",
+      "id": "7afc00bbd1",
+      "titolo": "Cody Gakpo dimostra di essere fondamentale per il Liverpool nella vittoria contro gli Spurs",
+      "url": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
+      "estratto": "Molte squadre volevano Cody Gakpo la scorsa estate, ma lui è rimasto a Liverpool e sabato ha dimostrato esattamente perché è così fondamentale per Andoni Iraola, mentre sconfiggevano un Tottenham in ripresa.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -680,
-      "pubblicato": "2026-12-19T22:10:22+00:00",
+      "pubblicato": "2026-12-19T22:07:20+00:00",
       "squadra": "Liverpool"
     },
     {
@@ -1328,15 +1356,15 @@
       "squadra": "Man City"
     },
     {
-      "id": "4dd6136cf4",
-      "titolo": "Juve Primavera, beffa dopo la rimonta sulla Fiorentina: non bastano Bracco e Reynaud",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/20-153424374/juve_primavera_beffa_dopo_la_rimonta_sulla_fiorentina_non_bastano_bracco_e_reynaud/",
-      "estratto": "I bianconeri assaporano la vittoria ma vengono puniti nel finale: sesta partita senza i tre punti e classifica complicata",
+      "id": "a7ad65a41a",
+      "titolo": "Calciomercato Juve: per la fascia un nome dalla Serie A! Incontro con l'agente, chiave plusvalenza",
+      "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/20-153424970/calciomercato_juve_per_la_fascia_un_nome_dalla_serie_a_incontro_con_l_agente_chiave_plusvalenza/",
+      "estratto": "Ai bianconeri piace l’esterno già sondato la scorsa estate: cosa è cambiato in questi mesi e il ruolo del procuratore",
       "fonte": "Tuttosport",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -770,
-      "pubblicato": "2026-12-20T12:00:00+00:00",
+      "pubblicato": "2026-12-20T09:38:04+00:00",
       "squadra": "Juventus"
     },
     {
@@ -1352,39 +1380,39 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "9c0ddccf42",
-      "titolo": "Napoli, Spinazzola: \"Quando si vince o si perde, si fa insieme. Allegri? Dalla sua parte\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/napoli-spinazzola-quando-vince-perde-insieme-2305902",
-      "estratto": "Ecco le dichiarazioni di Leonardo Spinazzola ai microfoni di DAZN dopo il pari rimediato con l'Atalanta: \"Capisco lo stato d'animo del Presidente.",
-      "fonte": "TMW",
+      "id": "23c96d5f88",
+      "titolo": "Il Napoli spaventa l'Atalanta: Hojlund e McTominay illudono Allegri, Kessie e Krstovic salvano Sarri",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/20-153452786/il_napoli_spaventa_l_atalanta_hojlund_e_mctominay_illudono_allegri_kessie_e_krstovic_salvano_sarri/",
+      "estratto": "Pareggio pirotecnico a Bergamo, caratterizzata da due gol prima annullati e poi convalidati dal Var e da un rigore procurato da Pasalic",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -810,
-      "pubblicato": "2026-12-20T22:35:00+00:00",
+      "citazione": false,
+      "punteggio": -850,
+      "pubblicato": "2026-12-20T21:53:36+00:00",
       "squadra": "Napoli"
     },
     {
-      "id": "1e74fda8ac",
-      "titolo": "L'Arsenal ha fatto sembrare un povero Manchester United semi-competente con due regali, ma i re caduti non sono stati abbastanza bravi da approfittarne, scrive OLIVER HOLT",
-      "url": "https://www.dailymail.com/sport/football/article-16379475/Arsenal-Man-United-report-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "OLIVER HOLT ALL'EMIRATES: Una versione ridotta e incompleta di Canto di Natale è andata in scena all'Emirates domenica pomeriggio.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -880,
-      "pubblicato": "2026-12-20T20:35:04+00:00",
-      "squadra": "Arsenal"
-    },
-    {
-      "id": "7afc00bbd1",
-      "titolo": "Cody Gakpo dimostra di essere fondamentale per il Liverpool nella vittoria contro gli Spurs",
-      "url": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
-      "estratto": "Molte squadre volevano Cody Gakpo la scorsa estate, ma lui è rimasto a Liverpool e sabato ha dimostrato esattamente perché è così fondamentale per Andoni Iraola, mentre sconfiggevano un Tottenham in ripresa.",
+      "id": "02ac1e59c8",
+      "titolo": "L'Arsenal resiste e lascia il Manchester United ultimo a Natale",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879204",
+      "estratto": "Il Manchester United trascorrerà il Natale inchiodato in fondo alla classifica della Premier League dopo la sconfitta per 3-2 contro l'Arsenal all'Emirates Stadium.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -880,
-      "pubblicato": "2026-12-19T22:07:20+00:00",
+      "pubblicato": "2026-12-20T20:51:24+00:00",
+      "squadra": "Arsenal"
+    },
+    {
+      "id": "68f5e5e5cc",
+      "titolo": "Il baby talento del Tottenham Luca Williams-Barnett, 18 anni, salterà la sfida con il Liverpool per 'affaticamento'... mentre il capitano dei Reds Virgil van Dijk è in corsa contro il tempo per rientrare",
+      "url": "https://www.dailymail.com/sport/football/article-16380733/Tottenham-wonderkid-Luca-Williams-Barnett-18-miss-Liverpool-clash-fatigue-Reds-skipper-Virgil-van-Dijk-facing-race-against-time-return.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Williams-Barnett è partito titolare in quattro delle ultime cinque gare degli Spurs sulla fascia sinistra, trovando gol e assist alla sua prima presenza dal 1' contro l'Ipswich, il mese scorso.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -880,
+      "pubblicato": "2026-12-18T22:41:43+00:00",
       "squadra": "Liverpool"
     },
     {
@@ -1400,18 +1428,6 @@
       "squadra": "Man City"
     },
     {
-      "id": "a7ad65a41a",
-      "titolo": "Calciomercato Juve: per la fascia un nome dalla Serie A! Incontro con l'agente, chiave plusvalenza",
-      "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/20-153424970/calciomercato_juve_per_la_fascia_un_nome_dalla_serie_a_incontro_con_l_agente_chiave_plusvalenza/",
-      "estratto": "Ai bianconeri piace l’esterno già sondato la scorsa estate: cosa è cambiato in questi mesi e il ruolo del procuratore",
-      "fonte": "Tuttosport",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -970,
-      "pubblicato": "2026-12-20T09:38:04+00:00",
-      "squadra": "Juventus"
-    },
-    {
       "id": "71f4e1b1f4",
       "titolo": "Voci e notizie di mercato: il Real Madrid punta Szoboszlai del Liverpool",
       "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
@@ -1422,18 +1438,6 @@
       "punteggio": -1000,
       "pubblicato": "2026-12-20T14:28:20+00:00",
       "squadra": "Real Madrid"
-    },
-    {
-      "id": "e149ff03ea",
-      "titolo": "Napoli, Manna scarica De Bruyne, Rrahmani e Lucca! \"Dobbiamo far ripartire questa squadra, con Allegri...\"",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/napoli/2026/12/20-153448893/napoli_manna_scarica_de_bruyne_rrahmani_e_lucca_dobbiamo_far_ripartire_questa_squadra_con_allegri_/",
-      "estratto": "Il ds degli azzurri ha parlato nel pre-partita del match con l'Atalanta: le dichiarazioni",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -1010,
-      "pubblicato": "2026-12-20T19:42:10+00:00",
-      "squadra": "Napoli"
     },
     {
       "id": "53581c55ac",
@@ -1448,27 +1452,27 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "bd401bc419",
-      "titolo": "Diretta Premier League: l'Arsenal riuscirà a spedire il Manchester United all'ultimo posto in classifica?",
-      "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
-      "estratto": "È una domenica importante in Premier League, con i campioni in carica dell'Arsenal che accolgono all'Emirates un Manchester United in difficoltà. Seguite gli aggiornamenti live con ESPN.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1080,
-      "pubblicato": "2026-12-20T18:26:12+00:00",
-      "squadra": "Arsenal"
-    },
-    {
-      "id": "68f5e5e5cc",
-      "titolo": "Il baby talento del Tottenham Luca Williams-Barnett, 18 anni, salterà la sfida con il Liverpool per 'affaticamento'... mentre il capitano dei Reds Virgil van Dijk è in corsa contro il tempo per rientrare",
-      "url": "https://www.dailymail.com/sport/football/article-16380733/Tottenham-wonderkid-Luca-Williams-Barnett-18-miss-Liverpool-clash-fatigue-Reds-skipper-Virgil-van-Dijk-facing-race-against-time-return.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Williams-Barnett è partito titolare in quattro delle ultime cinque gare degli Spurs sulla fascia sinistra, trovando gol e assist alla sua prima presenza dal 1' contro l'Ipswich, il mese scorso.",
+      "id": "1e74fda8ac",
+      "titolo": "L'Arsenal ha fatto sembrare un povero Manchester United semi-competente con due regali, ma i re caduti non sono stati abbastanza bravi da approfittarne, scrive OLIVER HOLT",
+      "url": "https://www.dailymail.com/sport/football/article-16379475/Arsenal-Man-United-report-Premier-League.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "OLIVER HOLT ALL'EMIRATES: Una versione ridotta e incompleta di Canto di Natale è andata in scena all'Emirates domenica pomeriggio.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -1080,
-      "pubblicato": "2026-12-18T22:41:43+00:00",
+      "pubblicato": "2026-12-20T20:35:04+00:00",
+      "squadra": "Arsenal"
+    },
+    {
+      "id": "83c15ece12",
+      "titolo": "Sorteggio delle semifinali di Carabao Cup: Liverpool, Manchester City, Everton e Crystal Palace scoprono le avversarie per le prime quattro posizioni",
+      "url": "https://www.dailymail.com/sport/football/article-16376953/Carabao-Cup-semi-final-draw-Liverpool-Man-City-Everton-Crystal-Palace.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Segui la copertura in diretta di Daily Mail Sport del sorteggio delle semifinali di Carabao Cup, con Liverpool, Manchester City, Everton e Crystal Palace nell'urna.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -1080,
+      "pubblicato": "2026-12-18T08:32:34+00:00",
       "squadra": "Liverpool"
     },
     {
@@ -1484,18 +1488,6 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "d4015c6dea",
-      "titolo": "Napoli avanti due volte con Hojlund e McTominay, l'Atalanta risponde con Kessie e Krstovic: è pari tra Allegri e Sarri",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/20-153447101/atalanta-napoli_diretta_serie_a_segui_la_sfida_tra_sarri_e_allegri_il_risultato_live/",
-      "estratto": "Il 2026 della Serie A si chiude con il pareggio della New Balance Arena. La squadra campana resta al decimo posto in classifica",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -1210,
-      "pubblicato": "2026-12-20T18:28:46+00:00",
-      "squadra": "Napoli"
-    },
-    {
       "id": "04ba3f12a7",
       "titolo": "Mauricio Pochettino assicura di non voler punire il Man United, nonostante le doppie sedute imposte prima della sfida cruciale con l'Arsenal",
       "url": "https://www.dailymail.com/sport/football/article-16381831/man-united-mauricio-pochettino-double-training-sessions.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1508,28 +1500,16 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "0e771c0d1a",
-      "titolo": "Arsenal-Manchester United, ultime e formazioni: Marcus Rashford titolare",
-      "url": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
-      "estratto": "Marcus Rashford partirà dal primo minuto con il Manchester United nella sfida di Premier League in programma domenica pomeriggio in casa dell'Arsenal.",
+      "id": "bd401bc419",
+      "titolo": "Diretta Premier League: l'Arsenal riuscirà a spedire il Manchester United all'ultimo posto in classifica?",
+      "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
+      "estratto": "È una domenica importante in Premier League, con i campioni in carica dell'Arsenal che accolgono all'Emirates un Manchester United in difficoltà. Seguite gli aggiornamenti live con ESPN.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -1280,
-      "pubblicato": "2026-12-20T15:31:31+00:00",
+      "pubblicato": "2026-12-20T18:26:12+00:00",
       "squadra": "Arsenal"
-    },
-    {
-      "id": "83c15ece12",
-      "titolo": "Sorteggio delle semifinali di Carabao Cup: Liverpool, Manchester City, Everton e Crystal Palace scoprono le avversarie per le prime quattro posizioni",
-      "url": "https://www.dailymail.com/sport/football/article-16376953/Carabao-Cup-semi-final-draw-Liverpool-Man-City-Everton-Crystal-Palace.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Segui la copertura in diretta di Daily Mail Sport del sorteggio delle semifinali di Carabao Cup, con Liverpool, Manchester City, Everton e Crystal Palace nell'urna.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1280,
-      "pubblicato": "2026-12-18T08:32:34+00:00",
-      "squadra": "Liverpool"
     },
     {
       "id": "dbb9f9f435",
@@ -1544,18 +1524,6 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "2481dc9ba8",
-      "titolo": "Allegri resta, De Laurentiis ha deciso. Ma è Napoli caos. Via De Bruyne, Lucca e Rrahmani, arriva Andrè. Juve: ecco tutte le mosse di Spalletti per la Champions. Milan, Simakan dopo Gila. Fiorentina a rischio B: un altro flop di Paratici",
-      "url": "https://www.tuttomercatoweb.com/editoriale/allegri-resta-de-laurentiis-deciso-napoli-caos-via-de-bruyne-lucca-rrahmani-arriva-andre-juve-mosse-2305914",
-      "estratto": "“Allegri resta al Napoli”, il presidente De Laurentiis lo ha annunciato dopo il pareggio con l’Atalanta chiamando in diretta Dazn.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -1430,
-      "pubblicato": "2026-12-20T23:02:09+00:00",
-      "squadra": "Napoli"
-    },
-    {
       "id": "5d94032393",
       "titolo": "Mauricio Pochettino pretende campioni già pronti nella finestra di mercato di gennaio da 50 milioni di sterline e avverte che non esiterà a farlo presente pubblicamente se non sarà soddisfatto: il Man United a caccia di tre rinforzi",
       "url": "https://www.dailymail.com/sport/football/article-16379789/Mauricio-Pochettino-vows-say-Man-Uniteds-January-transfer-strategy.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1568,15 +1536,15 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "b0e635f46f",
-      "titolo": "L'Arsenal non aveva mai pianificato di affidarsi a Christos Tzolis, ma la mancata acquisizione di Vinicius Jr ha costretto la mano. Ha esaltato e fatto infuriare i tifosi in egual misura, ma sta diventando l'agente del caos di Mikel Arteta",
-      "url": "https://www.dailymail.com/sport/football/article-16377531/arsenal-christos-tzolis-agent-chaos.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "ISAAN KHAN: Due assist e zero gol in 11 presenze in Premier League non parlano esattamente di un successo strepitoso. Eppure il ventiquattrenne agente del caos dell'Arsenal ha portato una certa verticalità.",
-      "fonte": "Daily Mail",
+      "id": "0e771c0d1a",
+      "titolo": "Arsenal-Manchester United, ultime e formazioni: Marcus Rashford titolare",
+      "url": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
+      "estratto": "Marcus Rashford partirà dal primo minuto con il Manchester United nella sfida di Premier League in programma domenica pomeriggio in casa dell'Arsenal.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -1480,
-      "pubblicato": "2026-12-20T02:00:46+00:00",
+      "pubblicato": "2026-12-20T15:31:31+00:00",
       "squadra": "Arsenal"
     },
     {
@@ -1592,18 +1560,6 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "23c96d5f88",
-      "titolo": "Il Napoli spaventa l'Atalanta: Hojlund e McTominay illudono Allegri, Kessie e Krstovic salvano Sarri",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/20-153452786/il_napoli_spaventa_l_atalanta_hojlund_e_mctominay_illudono_allegri_kessie_e_krstovic_salvano_sarri/",
-      "estratto": "Pareggio pirotecnico a Bergamo, caratterizzata da due gol prima annullati e poi convalidati dal Var e da un rigore procurato da Pasalic",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -1650,
-      "pubblicato": "2026-12-20T21:53:36+00:00",
-      "squadra": "Napoli"
-    },
-    {
       "id": "e7cf3802b8",
       "titolo": "Mauricio Pochettino: La zona retrocessione è un 'disastro' ma il Manchester United si salverà",
       "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
@@ -1616,15 +1572,15 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "57cbf0b183",
-      "titolo": "Mikel Arteta sui 7 anni all'Arsenal e sulla \"guida\" di Pochettino del Man United",
-      "url": "https://www.espn.com/soccer/story/_/id/50825838/mikel-arteta-arsenal-man-united-pochettino",
-      "estratto": "Mikel Arteta, il tecnico con più anni di servizio in Premier League, ha iniziato la sua avventura all'Arsenal in una situazione simile a quella che Mauricio Pochettino sta affrontando ora al Man United.",
-      "fonte": "ESPN",
+      "id": "b0e635f46f",
+      "titolo": "L'Arsenal non aveva mai pianificato di affidarsi a Christos Tzolis, ma la mancata acquisizione di Vinicius Jr ha costretto la mano. Ha esaltato e fatto infuriare i tifosi in egual misura, ma sta diventando l'agente del caos di Mikel Arteta",
+      "url": "https://www.dailymail.com/sport/football/article-16377531/arsenal-christos-tzolis-agent-chaos.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "ISAAN KHAN: Due assist e zero gol in 11 presenze in Premier League non parlano esattamente di un successo strepitoso. Eppure il ventiquattrenne agente del caos dell'Arsenal ha portato una certa verticalità.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": true,
+      "citazione": false,
       "punteggio": -1680,
-      "pubblicato": "2026-12-19T22:45:39+00:00",
+      "pubblicato": "2026-12-20T02:00:46+00:00",
       "squadra": "Arsenal"
     },
     {
@@ -1640,15 +1596,15 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "5c5c03088f",
-      "titolo": "Odio, tregue fallite, soprannomi volgari e la verità sulla loro nuova \"amicizia\": i retroscena inediti di Arsene Wenger contro Alex Ferguson, e come hanno reso Arsenal-Man United la rivalità più \"tossica\" della Premier League",
-      "url": "https://www.dailymail.com/sport/football/article-16377673/Arsenal-Manchester-United-Wenger-Ferguson-Keane-Vieira-hate.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Al centro di questa viscerale rivalità c'erano Ferguson e Wenger. Per un certo periodo la rivalità si è trasformata in odio. Ferguson ammette che era \"tossica\". Wenger afferma che divenne \"astiosa e aggressiva\".",
-      "fonte": "Daily Mail",
+      "id": "57cbf0b183",
+      "titolo": "Mikel Arteta sui 7 anni all'Arsenal e sulla \"guida\" di Pochettino del Man United",
+      "url": "https://www.espn.com/soccer/story/_/id/50825838/mikel-arteta-arsenal-man-united-pochettino",
+      "estratto": "Mikel Arteta, il tecnico con più anni di servizio in Premier League, ha iniziato la sua avventura all'Arsenal in una situazione simile a quella che Mauricio Pochettino sta affrontando ora al Man United.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": true,
       "punteggio": -1880,
-      "pubblicato": "2026-12-19T12:44:03+00:00",
+      "pubblicato": "2026-12-19T22:45:39+00:00",
       "squadra": "Arsenal"
     },
     {
@@ -1664,15 +1620,15 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "9dde6e7a75",
-      "titolo": "Nusa andrà all'Arsenal o al PSG?",
-      "url": "https://www.espn.com/video/clip/_/id/50821440/will-nusa-end-arsenal-psg",
-      "estratto": "La redazione di FC TV commenta le voci che accostano Antonio Nusa ad Arsenal e Paris Saint-Germain per il mercato di gennaio.",
-      "fonte": "ESPN",
+      "id": "5c5c03088f",
+      "titolo": "Odio, tregue fallite, soprannomi volgari e la verità sulla loro nuova \"amicizia\": i retroscena inediti di Arsene Wenger contro Alex Ferguson, e come hanno reso Arsenal-Man United la rivalità più \"tossica\" della Premier League",
+      "url": "https://www.dailymail.com/sport/football/article-16377673/Arsenal-Manchester-United-Wenger-Ferguson-Keane-Vieira-hate.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Al centro di questa viscerale rivalità c'erano Ferguson e Wenger. Per un certo periodo la rivalità si è trasformata in odio. Ferguson ammette che era \"tossica\". Wenger afferma che divenne \"astiosa e aggressiva\".",
+      "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": false,
+      "citazione": true,
       "punteggio": -2080,
-      "pubblicato": "2026-12-18T23:03:32+00:00",
+      "pubblicato": "2026-12-19T12:44:03+00:00",
       "squadra": "Arsenal"
     },
     {
@@ -1688,15 +1644,15 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "e046fb75ef",
-      "titolo": "La leggenda dell'Arsenal Thierry Henry mostra il fisico scolpito e svela come la sua dura routine di allenamento lo mantenga in forma smagliante a 49 anni, dodici anni dopo il ritiro dal calcio",
-      "url": "https://www.dailymail.com/sport/football/article-16379219/thierry-henry-arsenal-workout-physique.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Thierry Henry ha rivelato come l'allenamento bisettimanale, la capacità di superare la soglia del dolore e lo sviluppo di una mentalità ferrea lo abbiano lasciato in una forma straordinaria mentre si avvicina al traguardo dei 50 anni.",
-      "fonte": "Daily Mail",
+      "id": "9dde6e7a75",
+      "titolo": "Nusa andrà all'Arsenal o al PSG?",
+      "url": "https://www.espn.com/video/clip/_/id/50821440/will-nusa-end-arsenal-psg",
+      "estratto": "La redazione di FC TV commenta le voci che accostano Antonio Nusa ad Arsenal e Paris Saint-Germain per il mercato di gennaio.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -2280,
-      "pubblicato": "2026-12-18T09:44:24+00:00",
+      "pubblicato": "2026-12-18T23:03:32+00:00",
       "squadra": "Arsenal"
     },
     {
@@ -1710,6 +1666,18 @@
       "punteggio": -2480,
       "pubblicato": "2026-12-20T19:17:26+00:00",
       "squadra": "Man Utd"
+    },
+    {
+      "id": "e046fb75ef",
+      "titolo": "La leggenda dell'Arsenal Thierry Henry mostra il fisico scolpito e svela come la sua dura routine di allenamento lo mantenga in forma smagliante a 49 anni, dodici anni dopo il ritiro dal calcio",
+      "url": "https://www.dailymail.com/sport/football/article-16379219/thierry-henry-arsenal-workout-physique.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Thierry Henry ha rivelato come l'allenamento bisettimanale, la capacità di superare la soglia del dolore e lo sviluppo di una mentalità ferrea lo abbiano lasciato in una forma straordinaria mentre si avvicina al traguardo dei 50 anni.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -2480,
+      "pubblicato": "2026-12-18T09:44:24+00:00",
+      "squadra": "Arsenal"
     },
     {
       "id": "5037c6da2d",
