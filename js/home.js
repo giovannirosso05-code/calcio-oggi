@@ -1,5 +1,5 @@
 import { fetchJSON, esc, montaPagina, partiteLive, giornoRoma, oggiRoma, dataLunga, dataBreve, aggiornatoIl, messaggioErrore,
-  elencoPerLega, tabellaClassifica, logoSq, spostaGiorno } from "./common.js?v=21";
+  elencoPerLega, tabellaClassifica, logoSq, spostaGiorno } from "./common.js?v=22";
 
 montaPagina("index.html");
 
@@ -40,8 +40,11 @@ function disegna(partite, leghe) {
   // Risultati degli ultimi 2 giorni (esclusi quelli di oggi già sopra)
   const da = spostaGiorno(oggi, -2);
   const idOggi = new Set(deOggi.map((p) => p.id));
-  const recenti = partite.filter((p) => p.stato === "post" && giornoRoma(p.data) >= da && !idOggi.has(p.id)).sort((a, b) => (a.data < b.data ? 1 : -1));
-  const mostra = tutteRecenti ? recenti : recenti.slice(0, MAX_RECENTI);
+  const recenti = partite.filter((p) => p.stato === "post" && giornoRoma(p.data) >= da && giornoRoma(p.data) <= oggi && !/cancel|postpon/i.test(p.dettaglio || "") && !idOggi.has(p.id)).sort((a, b) => (a.data < b.data ? 1 : -1));
+  // i 12 in vista sono i più importanti per un pubblico italiano (ordine delle competizioni nei dati), poi i più recenti
+  const peso = new Map(leghe.map((l, i) => [l.id, i]));
+  const perImportanza = [...recenti].sort((a, b) => ((peso.get(a.lega) ?? 999) - (peso.get(b.lega) ?? 999)) || (a.data < b.data ? 1 : -1));
+  const mostra = tutteRecenti ? recenti : perImportanza.slice(0, MAX_RECENTI);
   const box = document.getElementById("recenti");
   box.innerHTML = recenti.length
     ? elencoPerLega(mostra, leghe) + (recenti.length > MAX_RECENTI ? `<p><button type="button" class="pill" id="piu">${tutteRecenti ? "Mostra meno" : `Mostra tutti (${recenti.length})`}</button></p>` : "")

@@ -1,4 +1,4 @@
-import { fetchJSON, esc, montaPagina, oraRoma } from "./common.js?v=21";
+import { fetchJSON, esc, montaPagina, oraRoma } from "./common.js?v=22";
 import { param, errore, stemma, linkSquadra, linkGiocatore , caricaFoto, paginaFoto } from "./schede.js?v=21";
 
 montaPagina("partite.html");

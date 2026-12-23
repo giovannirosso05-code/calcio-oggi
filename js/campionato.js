@@ -1,4 +1,4 @@
-import { fetchJSON, esc, montaPagina, logoLega, elencoPerLega, giornoRoma, oggiRoma, tabellaClassifica } from "./common.js?v=21";
+import { fetchJSON, esc, montaPagina, logoLega, elencoPerLega, giornoRoma, oggiRoma, tabellaClassifica } from "./common.js?v=22";
 import { errore, stemma, param, indiceSquadre, fileLega } from "./schede.js?v=21";
 
 montaPagina("squadre.html");

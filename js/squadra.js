@@ -1,4 +1,4 @@
-import { fetchJSON, esc, montaPagina, cardPartita } from "./common.js?v=21";
+import { fetchJSON, esc, montaPagina, cardPartita } from "./common.js?v=22";
 import { param, errore, stemma, foto, RUOLI, ORDINE_RUOLI, RUOLO_CODICE, nazione, trovaSquadra , caricaFoto, paginaFoto } from "./schede.js?v=21";
 
 montaPagina("squadre.html");

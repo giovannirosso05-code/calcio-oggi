@@ -1,4 +1,4 @@
-import { fetchJSON, esc, montaPagina, logoLega } from "./common.js?v=21";
+import { fetchJSON, esc, montaPagina, logoLega } from "./common.js?v=22";
 import { errore, stemma, foto, param, indiceSquadre, fileLega , caricaFoto, paginaFoto } from "./schede.js?v=21";
 
 montaPagina("squadre.html");

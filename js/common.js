@@ -52,12 +52,25 @@ export function messaggioErrore(el) {
 }
 
 // ---------- Scheda partita ----------
+// nomi all'italiana (ESPN usa l'inglese): solo quelli sicuri
+const NOMI_IT = { "Inter Milan": "Inter", "AS Roma": "Roma", "Saudi Arabia": "Arabia Saudita", "Sudtirol": "Südtirol", "Mumbai City ": "Mumbai City" };
+const nomeIt = (s) => { const n = s.breve || s.nome; return NOMI_IT[n] || n; };
 const logoSq = (s) => (s.logo ? `<img src="${esc(s.logo)}" alt="" loading="lazy" width="22" height="22">` : `<span class="logo-sq-vuoto"></span>`);
 
 function colonnaStato(p) {
   if (p.stato === "in") return `<div class="p-stato"><b>${esc(p.minuto || "LIVE")}</b>in corso</div>`;
+  const sospesa = sospensione(p);
+  if (sospesa) return `<div class="p-stato"><b>${sospesa}</b>${esc(giornoLabel(p.data))}</div>`;
   if (p.stato === "post") return `<div class="p-stato"><b>FINE</b>${esc(giornoLabel(p.data))}</div>`;
   return `<div class="p-stato"><b>${esc(oraRoma(p.data))}</b>${esc(giornoLabel(p.data))}</div>`;
+}
+// partita che non si è giocata (ESPN la dà "post" ma con dettaglio Canceled/Postponed/Abandoned…)
+function sospensione(p) {
+  const d = String(p.dettaglio || "").toLowerCase();
+  if (/cancel/.test(d)) return "ANNULLATA";
+  if (/postpon|delay/.test(d)) return "RINVIATA";
+  if (/abandon|suspend/.test(d)) return "SOSPESA";
+  return "";
 }
 function giornoLabel(iso) {
   const diff = Math.round((dataSolo(giornoRoma(iso)) - dataSolo(oggiRoma())) / 864e5);
@@ -78,15 +91,15 @@ function marcatori(p) {
 }
 
 // nome della squadra: porta alla sua scheda (sopra il link della partita)
-const nomeSq = (s) => (s.id ? `<a class="nome-sq" href="squadra.html?id=${encodeURIComponent(s.id)}">${esc(s.breve || s.nome)}</a>` : `<span>${esc(s.breve || s.nome)}</span>`);
+const nomeSq = (s) => (s.id ? `<a class="nome-sq" href="squadra.html?id=${encodeURIComponent(s.id)}">${esc(nomeIt(s))}</a>` : `<span>${esc(nomeIt(s))}</span>`);
 
 // stemma + nome insieme: cliccando su uno dei due si apre la rosa della squadra
-const sqLink = (s) => (s.id ? `<a class="nome-sq sq-link" href="squadra.html?id=${encodeURIComponent(s.id)}">${logoSq(s)}<span>${esc(s.breve || s.nome)}</span></a>` : `${logoSq(s)}<span>${esc(s.breve || s.nome)}</span>`);
+const sqLink = (s) => (s.id ? `<a class="nome-sq sq-link" href="squadra.html?id=${encodeURIComponent(s.id)}">${logoSq(s)}<span>${esc(nomeIt(s))}</span></a>` : `${logoSq(s)}<span>${esc(nomeIt(s))}</span>`);
 
 export function cardPartita(p, senzaOra = false) {
   const nascondi = senzaOra && p.stato === "pre";   // l'orario è già nell'etichetta della fascia
   const { casa, ospite } = p;
-  const gol = p.stato === "pre" ? ["", ""] : [casa.gol ?? 0, ospite.gol ?? 0];
+  const gol = p.stato === "pre" || sospensione(p) ? ["", ""] : [casa.gol ?? 0, ospite.gol ?? 0];
   const vince = (s) => (p.stato === "post" && s.vince ? " vince" : "");
   return `<div class="partita${p.stato === "in" ? " live" : ""}${nascondi ? " senza-stato" : ""}">
     ${nascondi ? "" : colonnaStato(p)}
@@ -95,6 +108,7 @@ export function cardPartita(p, senzaOra = false) {
       <div class="p-sq${vince(ospite)}">${sqLink(ospite)}</div>
     </div>
     <div class="p-gol"><b>${gol[0]}</b><b>${gol[1]}</b></div>
+    ${casa.rigori != null && ospite.rigori != null && p.stato !== "pre" ? `<div class="p-rigori">ai rigori ${casa.rigori}-${ospite.rigori}</div>` : ""}
     ${p.stato !== "pre" ? marcatori(p) : ""}
     ${p.id && p.lega ? `<a class="partita-link" href="partita.html?id=${encodeURIComponent(p.id)}&lega=${encodeURIComponent(p.lega)}" aria-label="${esc(casa.nome)} – ${esc(ospite.nome)}: formazioni e cronaca"></a>` : ""}
   </div>`;
@@ -128,9 +142,9 @@ function daEvento(e, lega) {
   const casa = comps.find((c) => c.homeAway === "home"), ospite = comps.find((c) => c.homeAway === "away");
   if (!casa || !ospite) return null;
   const sq = (c) => ({ id: c.team?.id, nome: c.team?.displayName || "", breve: c.team?.shortDisplayName || c.team?.displayName || "", sigla: c.team?.abbreviation || "", logo: c.team?.logo || "",
-    gol: /^\d+$/.test(String(c.score ?? "")) ? Number(c.score) : null, vince: !!c.winner });
+    gol: /^\d+$/.test(String(c.score ?? "")) ? Number(c.score) : null, rigori: Number.isInteger(c.shootoutScore) ? c.shootoutScore : null, vince: !!c.winner });
   const stato = e.status?.type?.state || "pre";
-  const gol = (comp.details || []).filter((d) => d.scoringPlay).map((d) => ({ minuto: d.clock?.displayValue || "", marcatore: d.athletesInvolved?.[0]?.displayName || "",
+  const gol = (comp.details || []).filter((d) => d.scoringPlay && !d.shootout).map((d) => ({ minuto: d.clock?.displayValue || "", marcatore: d.athletesInvolved?.[0]?.displayName || "",
     squadra: d.team?.id, rigore: !!d.penaltyKick, autogol: !!d.ownGoal }));
   return { id: e.id, lega, data: e.date, stato, dettaglio: e.status?.type?.shortDetail || "", minuto: stato === "in" ? e.status?.displayClock || "" : "",
     casa: sq(casa), ospite: sq(ospite), stadio: comp.venue?.fullName || "", gol, link: "" };

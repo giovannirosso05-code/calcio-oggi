@@ -168,6 +168,7 @@ def squadra(c):
         "sigla": t.get("abbreviation") or "",
         "logo": logo_squadra(t.get("id"), t.get("logo") or ""),
         "gol": int(c["score"]) if str(c.get("score", "")).isdigit() else None,
+        "rigori": c.get("shootoutScore") if isinstance(c.get("shootoutScore"), int) else None,  # lotteria finale dei rigori
         "vince": bool(c.get("winner")),
     }
 
@@ -183,7 +184,7 @@ def analizza_evento(e, lega):
     stato = tipo.get("state", "pre")
     gol = []
     for d in comp.get("details") or []:
-        if d.get("scoringPlay"):
+        if d.get("scoringPlay") and not d.get("shootout"):  # i rigori della lotteria finale non sono gol della partita
             atleti = d.get("athletesInvolved") or [{}]
             gol.append({
                 "minuto": (d.get("clock") or {}).get("displayValue", ""),

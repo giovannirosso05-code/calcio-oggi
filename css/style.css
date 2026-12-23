@@ -412,3 +412,5 @@ table.classifica { width: 100%; border-collapse: collapse; font-variant-numeric:
 .tag-evid { display: inline-block; font: 700 12px Oswald, sans-serif; letter-spacing: .08em; text-transform: uppercase; background: var(--accento); color: var(--scuro); padding: 2px 10px; border-radius: 999px; margin-bottom: 8px; }
 .altre-notizie { justify-self: center; margin: 12px 0 4px; padding: 10px 22px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.p-rigori { grid-column: 1 / -1; font-size: 12px; font-weight: 600; color: var(--tenue); text-align: right; margin-top: -4px; }
