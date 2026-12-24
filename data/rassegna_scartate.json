@@ -1,15 +1,42 @@
 {
-  "aggiornato": "2026-12-24T06:47:38.434783+00:00",
-  "totale": 44,
+  "aggiornato": "2026-12-24T14:39:04.245970+00:00",
+  "totale": 45,
   "articoli": [
     {
-      "id": "4fa65af8a0",
-      "titolo": "Besiktas in pressing su Zhegrova, la Juventus valuta la cessione",
-      "url": "https://www.tuttomercatoweb.com/calciomercato/besiktas-pressing-zhegrova-juventus-valuta-cessione-2306826",
-      "estratto": "Arrivato alla Juventus dal Lille nel settembre 2025 per una cifra di 14,3 milioni di euro più bonus fino a toccare quota 20 milioni, l'esterno offensivo kosovaro, Edon Zhegrova, non è mai riuscito a ritagliarsi uno spazio da protagonista.",
+      "id": "a86e948755",
+      "titolo": "Everton, Moyes spera in arrivi dal mercato. Il club prova ad accontentarlo con Suarez",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/everton-moyes-spera-arriva-mercato-club-prova-accontentarlo-suarez-2306924",
+      "estratto": "Il tecnico dell’Everton David Moyes ha ammesso di non essere sorpreso del calo di rendimento della sua squadra dopo essersi trovato a gestire una rosa risicata che conta solamente 17 giocatori di movimento e ha sottolineato la speranza che il mercato",
       "fonte": "TMW",
       "serie": "Estero",
-      "pubblicato": "2026-12-24T06:08:31+00:00"
+      "pubblicato": "2026-12-24T13:57:26+00:00"
+    },
+    {
+      "id": "e919de3a02",
+      "titolo": "Ogden: nessun giocatore credibile si unirà al Manchester City",
+      "url": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
+      "estratto": "Mark Ogden ritiene che il Manchester City farà fatica ad attrarre giocatori di alto livello a gennaio a causa delle accuse della Premier League pendenti sul club.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-24T11:52:59+00:00"
+    },
+    {
+      "id": "5a2ad15e98",
+      "titolo": "Avviso di Natale agli utenti di Fire Stick piratate: alto rischio di perdere centinaia di sterline in attacchi informatici - e la polizia sta intensificando i controlli",
+      "url": "https://www.dailymail.com/sport/football/article-16392745/fire-stick-illegal-streaming-cybercrime-premier-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Le emittenti della Premier League e gli esperti di cybersecurity hanno lanciato un avviso agli utenti di Fire Stick piratate mentre gli appassionati di calcio si preparano a scartare dispositivi di streaming illegali il giorno di Natale.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-24T10:47:05+00:00"
+    },
+    {
+      "id": "b368ce3fb5",
+      "titolo": "Hansi Flick ha creato la perfetta mentalità vincente al Barcellona?",
+      "url": "https://www.espn.com/video/clip/_/id/50872274/has-hansi-flick-created-perfect-winning-culture-barcelona",
+      "estratto": "Steve Nicol e Shaka Hislop di ESPN si uniscono a Dan Thomas per discutere dell'esperienza di Hansi Flick come allenatore del Barcellona.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-24T10:45:08+00:00"
     },
     {
       "id": "2661464a8e",
@@ -18,7 +45,43 @@
       "estratto": "Chi sta monitorando il vostro club? Qual è il budget? E chi varcherà la porta d'uscita? Simon Jones svela tutto quello che c'è da sapere in vista di un mese di fuoco sul mercato.",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "pubblicato": "2026-12-24T02:00:46+00:00"
+      "pubblicato": "2026-12-24T10:44:47+00:00"
+    },
+    {
+      "id": "c10d9b8872",
+      "titolo": "La bolla del calciomercato della Premier League sta per scoppiare e le conseguenze potrebbero essere pesanti",
+      "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
+      "estratto": "Il mercato calcistico è stato alimentato per anni dallo scambio di giocatori e dall'inflazione dei prezzi dei cartellini, utilizzati dai club per compensare le proprie spese. Ma ora quella bolla sembra destinata a scoppiare, e non sarà bello quando a",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-24T10:05:05+00:00"
+    },
+    {
+      "id": "0276999423",
+      "titolo": "Il Norwich ingaggia un sostituto temporaneo per il manager Philippe Clement, malato di cancro al pancreas - con Jon Dahl Tomasson pronto a subentrare nel club affranto dal dolore",
+      "url": "https://www.dailymail.com/sport/football/article-16392711/norwich-philippe-clement-jon-dahl-tomasson.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Il Norwich City è a un passo dall'ingaggiare Jon Dahl Tomasson come allenatore temporaneo ad interim, dopo che a Philippe Clement è stato diagnosticato un cancro al pancreas.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-24T09:36:13+00:00"
+    },
+    {
+      "id": "ff730a5c01",
+      "titolo": "Jean-Philippe Mateta del Crystal Palace fuori per \"alcune settimane\" a causa di un infortunio - Frank",
+      "url": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank",
+      "estratto": "Il tecnico del Crystal Palace Thomas Frank ha confermato che Jean-Philippe Mateta sarà costretto ai box per \"alcune settimane\" a causa di un infortunio al bicipite femorale rimediato nel pareggio contro il Sunderland.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-24T08:47:01+00:00"
+    },
+    {
+      "id": "b5a2ccf96e",
+      "titolo": "Sam Allardyce replica a Jamie Carragher: \"Salverei il Manchester United\"",
+      "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
+      "estratto": "Sam Allardyce ha risposto all'affermazione di Jamie Carragher secondo cui il Manchester United non lo assumerebbe mai.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-24T07:36:16+00:00"
     },
     {
       "id": "563b66667d",
@@ -138,24 +201,6 @@
       "pubblicato": "2026-12-23T09:39:40+00:00"
     },
     {
-      "id": "1f2966d115",
-      "titolo": "La Premier League inglese è ancora il campionato migliore del mondo?",
-      "url": "https://www.espn.com/soccer/story/_/id/50800399/premier-league-quality-arsenal-man-city-liverpool",
-      "estratto": "sulla carta, la Premier League è più in salute e competitiva che mai, con una profondità senza eguali in tutta la classifica. Eppure è divertente da guardare? E ci stiamo godendo lo spettacolo? Ne discutono Gab Marcotti e Mark Ogden.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-23T09:04:11+00:00"
-    },
-    {
-      "id": "377815daf9",
-      "titolo": "Gli arbitri della Premier League sono prevenuti contro determinate squadre? I dati lo spiegano",
-      "url": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
-      "estratto": "Gli arbitri della Premier League sono chiaramente prevenuti contro determinate squadre e cercano di aiutarne altre. Eh, giusto?",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-23T02:52:41+00:00"
-    },
-    {
       "id": "654afb0bad",
       "titolo": "Anthony Barry ora il principale candidato per la panchina dell'Ipswich - e pronto a lasciare il ruolo di vice di Thomas Tuchel con l'Inghilterra in vista di Euro 2028",
       "url": "https://www.dailymail.com/sport/football/article-16388899/Anthony-Barry-leading-contender-Ipswich-job-leave-role-England-Thomas-Tuchels-No2-ahead-Euro-2028.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -255,15 +300,6 @@
       "pubblicato": "2026-12-22T12:36:03+00:00"
     },
     {
-      "id": "3f28adae5a",
-      "titolo": "Il campionato di calcio più piccolo del mondo: le due squadre delle isole Scilly giocano ogni settimana",
-      "url": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
-      "estratto": "Le isole Scilly, a 30 miglia dalla costa sud-occidentale dell'Inghilterra, ospitano con orgoglio un campionato composto da due squadre che si affrontano 24 volte a stagione.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-22T10:41:26+00:00"
-    },
-    {
       "id": "5a9847c785",
       "titolo": "Perché il Crystal Palace non riesce a mantenere un vantaggio: WILL PICKWORTH rivela i ripetuti errori nei minuti di recupero che sono già costati SETTE punti a Thomas Frank",
       "url": "https://www.dailymail.com/sport/football/article-16385309/crystal-palace-thomas-frank-lead-collapse.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -271,15 +307,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-22T08:38:07+00:00"
-    },
-    {
-      "id": "0cc03c5f71",
-      "titolo": "Le esigenze di mercato di gennaio per tutte le 20 squadre di Premier League",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "estratto": "La stagione di Premier League si avvia verso il giro di boa, ma su cosa dovrebbe concentrarsi la vostra squadra in vista della sessione di trasferimenti di gennaio?",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-22T08:04:04+00:00"
     },
     {
       "id": "05f02e2ee2",
@@ -379,24 +406,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-21T17:00:24+00:00"
-    },
-    {
-      "id": "2285a02075",
-      "titolo": "L'ex responsabile della tutela dei minori della Lancashire FA si dichiara non colpevole di accuse relative alla creazione di 47 immagini indecenti di minori - mentre in tribunale emerge che il suo telefono è stato hackerato",
-      "url": "https://www.dailymail.com/sport/football/article-16384893/Lancashire-FAs-former-head-safeguarding-tells-court-phone-hacked-pleads-not-guilty-charges-making-47-indecent-images-children.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Neil Yates, 63 anni, è comparso lunedì davanti alla Preston Crown Court per affrontare tre capi d'accusa relativi a presunti reati commessi tra il 20 gennaio e il 9 dicembre dello scorso anno.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-21T14:12:50+00:00"
-    },
-    {
-      "id": "9269f3f00e",
-      "titolo": "\"È bello fare felici i bambini\": Enzo Maresca si unisce a Jeremy Doku, Phil Foden e Elliot Anderson mentre le stelle dei Citizens portano allegria natalizia a Manchester tra quiz, canti di Natale e una visita in ospedale pediatrico",
-      "url": "https://www.dailymail.com/sport/football/article-16384889/Its-great-make-kids-happy-Enzo-Maresca-joins-Jeremy-Doku-Phil-Foden-Elliot-Anderson-City-stars-spread-Christmas-cheer-Manchester-quizzes-carol-singing-visit-childrens-hospital.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Elliot Anderson, Jeremy Doku, Antoine Semenyo e Phil Foden erano insieme a Enzo Maresca la settimana scorsa al Royal Manchester Children's Hospital per incontrare i pazienti e distribuire regali.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-21T07:40:57+00:00"
     }
   ]
 }
