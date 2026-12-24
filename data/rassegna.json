@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-24T00:41:46.325413+00:00",
-  "totale": 141,
+  "aggiornato": "2026-12-24T06:47:38.460746+00:00",
+  "totale": 142,
   "articoli": [
     {
       "id": "b265bfecdd",
@@ -27,6 +27,18 @@
       "squadra": "Man City"
     },
     {
+      "id": "86a41ded5a",
+      "titolo": "Vieri: \"Inter meno 'cattiva' dell'anno scorso. Per lo scudetto anche Roma e Milan\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/vieri-inter-cattiva-scorso-scudetto-roma-milan-2306828",
+      "estratto": "L'ex attaccante di Inter e Lazio Christian Vieri ha parlato all'edizione odierna della Gazzetta dello Sport dei biancocelesti e di Gennaro Gattuso: \"Chi vede que­sto gruppo, chi lo sente par­lare di unione di un gruppo dove tutti danno, e gli danno, ",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 190,
+      "pubblicato": "2026-12-24T06:34:00+00:00",
+      "squadra": "Inter Milan"
+    },
+    {
       "id": "30e6ecc338",
       "titolo": "Fabiani: \"Dedico la Supercoppa a Gattuso. Mercato? La Lazio si inventerà qualcosa\"",
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/23-153494666/fabiani_dedico_la_supercoppa_a_gattuso_mercato_la_lazio_si_inventer_qualcosa/",
@@ -37,18 +49,6 @@
       "punteggio": 190,
       "pubblicato": "2026-12-23T08:49:01+00:00",
       "squadra": "Lazio"
-    },
-    {
-      "id": "9837898391",
-      "titolo": "Dopo la Supercoppa è tempo di riflessioni di mercato in casa Inter: tutti i nomi al vaglio",
-      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/supercoppa-riflessioni-mercato-casa-inter-nomi-vaglio-2306786",
-      "estratto": "Per l'Inter, dopo la sconfitta in Supercoppa Italiana contro la Lazio, è tempo di riflessioni.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 150,
-      "pubblicato": "2026-12-23T23:45:29+00:00",
-      "squadra": "Inter Milan"
     },
     {
       "id": "f469d3c4bb",
@@ -63,52 +63,38 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "63f6a166f0",
-      "titolo": "Gianni Pascale: \"Juve e Fiorentina protagoniste. Avellino, Russo vuole la A... meglio in biancoverde\"",
-      "url": "https://www.tuttomercatoweb.com/a-tu-per-tu/gianni-pascale-juve-fiorentina-protagoniste-avellino-russo-vuole-a-bianconere-2306822",
-      "estratto": "\"Dal mercato di gennaio mi aspetto parecchi movimenti da parte di squadre che sono in ritardo in classifica.",
-      "fonte": "TMW",
-      "serie": "Serie A",
+      "id": "9b1ebba421",
+      "titolo": "Cosa sta succedendo davvero a Rio Ngumoha? Con le voci sul Bayern Monaco che persistono, Lewis Steele svela gli ultimi aggiornamenti sul loro interesse, la posizione di Ngumoha sul rinnovo con il Liverpool e il motivo per cui si è sentito \"a disagio\" durante l'estate",
+      "url": "https://www.dailymail.com/sport/football/article-16390475/rio-ngumoha-bayern-munich-liverpool-contract.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "In ogni relazione che inizia con un tradimento, ci sono sempre il timore che una delle parti possa ricascare nei vecchi vizi. Ecco perché i tifosi del Liverpool sono così in ansia per il futuro di Ngumoha.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
       "citazione": true,
       "punteggio": 70,
-      "pubblicato": "2026-12-23T23:48:09+00:00",
-      "squadra": "Juventus"
+      "pubblicato": "2026-12-24T02:00:50+00:00",
+      "squadra": "Monaco"
     },
     {
-      "id": "91c68ff1da",
-      "titolo": "Pellegatti a sorpresa: \"Scamacca è stato proposto al Milan. Lui verrebbe di corsa\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/pellegatti-sorpresa-scamacca-proposto-milan-verrebbe-corsa-2306818",
-      "estratto": "Clamorosa indiscrezione di mercato da parte di Carlo Pellegatti.",
-      "fonte": "TMW",
+      "id": "34b3bb2ff8",
+      "titolo": "Faticanti sogna in grande: \"Tornare alla Juve? Decidono le società, io penso…\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153497140/faticanti_sogna_in_grande_tornare_alla_juve_decidono_le_societ_io_penso/",
+      "estratto": "Il centrocampista dell'Avellino pensa al presente in B ma guarda anche al futuro con il bianconero sullo sfondo",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 70,
-      "pubblicato": "2026-12-23T23:30:03+00:00",
-      "squadra": "Milan"
+      "pubblicato": "2026-12-23T12:32:47+00:00"
     },
     {
-      "id": "744293ba9c",
-      "titolo": "Ravanelli: \"Mi sembra che Spalletti abbia trovato la quadra, con la Roma possibile svolta\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/ravanelli-mi-spalletti-quadra-roma-possibile-svolta-2306817",
-      "estratto": "L'ex attaccante della Juventus Fabrizio Ravanelli ha parlato a Tuttosport del 2026 della squadra bianconera, prendendo la vittoria contro la Roma all'Olimpico come possibile punto di svolta: \"Non posso dare una sufficienza alla prima parte del 2026..",
-      "fonte": "TMW",
+      "id": "55f3f064ea",
+      "titolo": "La Roma tratta il rinnovo di de Roon: \"Ne parleremo a febbraio, ma voglio assolutamente prolungare\"",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/roma/2026/12/23-153494669/la_roma_tratta_il_rinnovo_di_de_roon_ne_parleremo_a_febbraio_ma_voglio_assolutamente_prolungare/",
+      "estratto": "Nel corso di un'intervista a un'emittente olandese, l'ex centrocampista dell'Atalanta ha parlato anche del suo futuro in giallorosso",
+      "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 70,
-      "pubblicato": "2026-12-23T23:23:55+00:00",
-      "squadra": "AS Roma"
-    },
-    {
-      "id": "6a0dfa8f9a",
-      "titolo": "M. Orlando sulla Fiorentina: \"Dopo il ko col Bologna avrei cambiato allenatore\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/m-orlando-fiorentina-dopo-ko-bologna-cambiato-allenatore-2306797",
-      "estratto": "Ai microfoni di RadioFirenzeviola, Massimo Orlando ha parlato della difficile situazione della squadra di Paolo Vanoli a cominciare dalla contestazione annunciata dalla Curva Fiesole l'1 gennaio: \"Le contestazioni sono sempre difficili da prevedere.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 70,
-      "pubblicato": "2026-12-23T23:04:42+00:00",
-      "squadra": "Fiorentina"
+      "pubblicato": "2026-12-23T08:46:16+00:00"
     },
     {
       "id": "081384a40b",
@@ -123,6 +109,28 @@
       "squadra": "Napoli"
     },
     {
+      "id": "b3f53bf7b5",
+      "titolo": "Vucinic, la lezione di Spalletti dopo il 7-1 e la Juve di Conte: \"È una cosa che mi è entrata dentro\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153492175/vucinic_la_lezione_di_spalletti_dopo_il_7-1_e_la_juve_di_conte_una_cosa_che_mi_entrata_dentro/",
+      "estratto": "L'intervista all'ex attaccante bianconero tra passato, presente e futuro: i consigli di chi conosce l'allenatore e il club",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 70,
+      "pubblicato": "2026-12-23T07:42:28+00:00"
+    },
+    {
+      "id": "29b3d83785",
+      "titolo": "La rivincita di Gattuso: “Dicevano che non potevo giocare al Milan, poi da tecnico solo etichette…\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/lazio/2026/12/22-153490344/la_rivincita_di_gattuso_dicevano_che_non_potevo_giocare_al_milan_poi_da_tecnico_solo_etichette/",
+      "estratto": "Il tecnico della Lazio è intervenuto ai microfoni di Sport Mediaset dopo aver conquistato la Supercoppa Italiana contro l'Inter",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 70,
+      "pubblicato": "2026-12-22T22:23:35+00:00"
+    },
+    {
       "id": "7f10ebe3c4",
       "titolo": "\"Non ho alcun interesse a tornare in Premier League\": Ollie Watkins ribadisce di essere \"molto felice\" all'Al-Hilal nonostante la moglie cerchi rifugio nel Regno Unito, sferrando una beffa di mercato a gennaio ad Arsenal, Manchester United, Tottenham ed Everton",
       "url": "https://www.dailymail.com/sport/football/article-16386727/I-no-going-Premier-League-Ollie-Watkins-insists-happy-Al-Hilal-despite-wife-seeking-sanctuary-UK-January-transfer-blow-Arsenal-Man-United-Tottenham-Everton.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -135,6 +143,17 @@
       "squadra": "Al Hilal"
     },
     {
+      "id": "6d56d59a23",
+      "titolo": "Ronaldo, gol decisivo (e infortunio) in Supercoppa saudita: l'ex Juve a un passo dalle 1000 reti",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153499617/ronaldo_gol_decisivo_e_infortunio_in_supercoppa_saudita_l_ex_juve_a_un_passo_dalle_1000_reti/",
+      "estratto": "CR7 segna ancora, vince l'ennesimo trofeo della sua carriera ma si fa male: al suo posto un'altra vecchia conoscenza bianconera",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 50,
+      "pubblicato": "2026-12-23T17:59:28+00:00"
+    },
+    {
       "id": "0fcf40b02f",
       "titolo": "Gary Neville insiste di avere le PROVE che Bruno Fernandes «voleva» uscire nel tracollo per 7-0 contro il Liverpool e riaccende la polemica, svelando un confronto con la stella del Man United dopo le critiche pubbliche",
       "url": "https://www.dailymail.com/sport/football/article-16391533/Gary-Neville-insists-PROOF-Bruno-Fernandes-wanted-come-7-0-thrashing-Liverpool-reignites-row-reveals-talks-Man-United-star-public-criticism.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -144,7 +163,7 @@
       "citazione": true,
       "punteggio": 40,
       "pubblicato": "2026-12-23T22:57:20+00:00",
-      "squadra": "Liverpool"
+      "squadra": "Liverpool "
     },
     {
       "id": "93139d0738",
@@ -189,7 +208,7 @@
       "citazione": true,
       "punteggio": 40,
       "pubblicato": "2026-12-23T16:59:40+00:00",
-      "squadra": "Chelsea "
+      "squadra": "Chelsea"
     },
     {
       "id": "00d2f979d6",
@@ -271,16 +290,139 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "1c785712c5",
-      "titolo": "Atalanta, Ederson può partire a gennaio: il Nottingham Forest ci sta provando",
-      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-ederson-partire-gennaio-nottingham-forest-provando-2306804",
-      "estratto": "C'è una notizia che ha abbastanza del clamoroso in casa Atalanta e riguarda una possibile partenza a gennaio da parte del capitano e simbolo Ederson.",
+      "id": "75a54513a4",
+      "titolo": "Monza, tutti vogliono Varela: il Napoli lo vuole subito, l'Inter pensa alla punta per l'estate",
+      "url": "https://www.tuttomercatoweb.com/serie-a/monza-vogliono-varela-napoli-vuole-subito-inter-pensa-punta-estate-2306831",
+      "estratto": "Occhi puntati su Gustavo Varela in casa Monza.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 30,
-      "pubblicato": "2026-12-23T23:08:00+00:00",
+      "pubblicato": "2026-12-24T06:42:00+00:00",
+      "squadra": "Monza"
+    },
+    {
+      "id": "fdd471fd4a",
+      "titolo": "Bernasconi-Atalanta, i nerazzurri fanno muro per gennaio. La situazione",
+      "url": "https://www.tuttomercatoweb.com/serie-a/bernasconi-atalanta-offerte-juve-calciomercato-serie-a-mercato-giuntoli-sarri-2306697",
+      "estratto": "Il mercato è sempre più vicino e le voci, abbastanza intense, si fanno sentire anche in casa Atalanta: ad oggi in piena valutazione sui reparti.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-24T06:38:00+00:00",
       "squadra": "Atalanta"
+    },
+    {
+      "id": "abdcc2176c",
+      "titolo": "Cardinale ha fatto una promessa sul mercato del Milan e Scaroni l'ha ribadita",
+      "url": "https://www.tuttomercatoweb.com/serie-a/cardinale-scaroni-promessa-mercato-milan-gennaio-difensore-gila-ganiou-2306714",
+      "estratto": "“Mi pare l’abbia detto Gerry Cardinale e che non abbia dubbi su questo”.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-24T06:30:39+00:00"
+    },
+    {
+      "id": "46a8bb3c40",
+      "titolo": "Yildiz, voci mercato sul Psg: cosa c’è di vero e la risposta della Juventus",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/24-153500969/yildiz_voci_mercato_sul_psg_cosa_c_di_vero_e_la_risposta_della_juventus/",
+      "estratto": "I retroscena sui movimenti dei grandi club europei per il numero 10 bianconero e le prospettive per il 2027 con Spalletti",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-24T06:26:00+00:00"
+    },
+    {
+      "id": "961cdb6d15",
+      "titolo": "Roma, il caso degli attaccanti bocciati. In due sono in cerca di sistemazione",
+      "url": "https://www.tuttomercatoweb.com/serie-a/roma-attaccanti-bocciati-cerca-sistemazione-2306639",
+      "estratto": "I Friedkin, nel corso della propria esperienza romana, hanno speso tantissimo.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-24T06:05:27+00:00"
+    },
+    {
+      "id": "92c563363e",
+      "titolo": "La Fiorentina e la strategia sul mercato: Mastantuono può tornare al Real, occhio a un esterno offensivo",
+      "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-strategia-mercato-possibili-colpi-servono-uscite-2306742",
+      "estratto": "Il momento in casa Fiorentina è molto delicato.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-24T06:01:11+00:00",
+      "squadra": "Fiorentina"
+    },
+    {
+      "id": "b04e85ee4b",
+      "titolo": "Roma, non solo mercato in entrata: il 2027 dovrà essere l'anno dei rinnovi di Malen ed Hermoso",
+      "url": "https://www.tuttomercatoweb.com/serie-a/roma-mercato-entrata-2027-rinnovi-malen-hermoso-2306761",
+      "estratto": "Gennaio ormai è alle porte e con lui una finestra di mercato che dovrà essere strategica per la Roma.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-24T05:53:00+00:00"
+    },
+    {
+      "id": "31df3dcd7d",
+      "titolo": "Carnevali e Massara riflettono: la Juventus può cambiare strategia sul mercato",
+      "url": "https://www.tuttomercatoweb.com/serie-a/carnevali-massara-riflettono-juventus-cambiare-strategia-mercato-2306758",
+      "estratto": "La Juventus si gode le festività natalizie con la squadra che è a riposo dopo la bella vittoria ottenuta contro la Roma.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-24T05:45:01+00:00"
+    },
+    {
+      "id": "962f91352a",
+      "titolo": "Roma, il lavoro dell’EFC porta al contributo Fifa di 650mila euro",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/23-153499814/roma_il_lavoro_dellefc_porta_al_contributo_fifa_di_650mila_euro/",
+      "estratto": "La società giallorossa è una delle cinque società di Serie A ad avere avuto accesso al fondo di solidarietà concesso dalla FIFA",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-23T18:32:09+00:00"
+    },
+    {
+      "id": "8e32cf9444",
+      "titolo": "Calciomercato Milan, il centrale? Meglio se in Italia. Tiago Gabriel, offerto da Mendes, primo della lista",
+      "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/23-153494437/calciomercato_milan_il_centrale_meglio_se_in_italia_tiago_gabriel_offerto_da_mendes_primo_della_lista/",
+      "estratto": "Poi tra gli altri ci sono Ghilardi, Rrahmani e Solet. Il club non esclude le piste estere, ma a metà stagione è meglio un giocatore che conosca già il nostro calcio",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-23T09:39:13+00:00"
+    },
+    {
+      "id": "74902b4094",
+      "titolo": "Vlahovic-Openda-David o Woltemade-Kolo Muani-Ekhator? Juve, il confronto è spietato",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153494423/vlahovic-openda-david_o_woltemade-kolo_muani-ekhator_juve_il_confronto_spietato/",
+      "estratto": "Il paragone tra i numeri del tridente d'attacco della passata stagione e quello attuale parla chiaro: tutti i dettagli",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-23T09:07:20+00:00"
+    },
+    {
+      "id": "a65ecd3875",
+      "titolo": "Da Udogie a Balde, la Juve si muove sul mercato: l'operazione Ait-Nouri è possibile. Ma c’è anche Tagliafico...",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/juventus/2026/12/23-153494039/da_udogie_a_balde_la_juve_si_muove_sul_mercato_l_operazione_ait-nouri_possibile_ma_c_anche_tagliafico_/",
+      "estratto": "Ecco le opzioni che i bianconeri stanno valutando per coprire il ruolo di terzino sinistro a costi contenuti",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-23T08:15:38+00:00"
     },
     {
       "id": "1051c9b9c2",
@@ -303,6 +445,95 @@
       "citazione": false,
       "punteggio": 30,
       "pubblicato": "2026-12-23T07:42:07+00:00"
+    },
+    {
+      "id": "c3b9983ab9",
+      "titolo": "Licina, il progetto per il futuro è chiaro: cosa pensa la Juve e la strategia mercato",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153488895/licina_il_progetto_per_il_futuro_chiaro_cosa_pensa_la_juve_e_la_strategia_mercato/",
+      "estratto": "Il classe 2007 sta crescendo tantissimo sul piano della personalità e ormai è una presenza stabile nelle rotazioni del reparto offensivo della Cremonese",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-23T06:32:10+00:00"
+    },
+    {
+      "id": "7f2b00e04d",
+      "titolo": "Abraham-Frosinone, Raimondo-Bologna. E Dovbyk? C'è l'Udinese in pressing",
+      "url": "https://www.tuttomercatoweb.com/serie-a/abraham-frosinone-raimondo-bologna-dovbyk-udinese-pressing-2306566",
+      "estratto": "A differenza degli anni passati, o della tradizione, quando il valzer dei centravanti risuonava sempre verso la mezzanotte della sessione del calciomercato, stavolta i numeri nove si stanno muovendo, o muoveranno, già alle prime luci del mattino dell",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T06:45:00+00:00",
+      "squadra": "Bologna"
+    },
+    {
+      "id": "fc29d40a2c",
+      "titolo": "Supercoppa Italiana, Ringhio, ergo sunt",
+      "url": "https://www.tuttomercatoweb.com/altre-notizie/supercoppa-italiana-ringhio-ergo-sunt-2306830",
+      "estratto": "E' della Lazio, con pieno merito, la Supercoppa nata a un tavolo del ristorante Dongiò di Milano e che il calcio italiano deve alla scintilla di un grande giornalista, Enzo D’Orsi.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T06:31:47+00:00"
+    },
+    {
+      "id": "74b1cb8f13",
+      "titolo": "Creare capitale rinunciando al bomber (ma in prestito): Frosinone saluta Raimondo?",
+      "url": "https://www.tuttomercatoweb.com/serie-a/creare-capitale-rinunciando-bomber-ma-prestito-frosinone-saluta-raimondo-2306563",
+      "estratto": "Sarebbe e sarà una mossa coraggiosa, quella del Frosinone.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T06:15:00+00:00"
+    },
+    {
+      "id": "e6fc555a92",
+      "titolo": "Le prime pagine dei quotidiani italiani e stranieri di oggi, giovedì 24 dicembre",
+      "url": "https://www.tuttomercatoweb.com/rassegna-stampa/prime-pagine-quotidiani-italiani-stranieri-oggi-giovedi-24-dicembre-2306824",
+      "estratto": "Giornata di interviste sui quotidiani sportivi italiani in questa vigilia di Natale.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T06:11:00+00:00"
+    },
+    {
+      "id": "024ab9164e",
+      "titolo": "Haaland, piano da guastafeste dell’Arsenal",
+      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2026/12/24-153500974/haaland_piano_da_guastafeste_dellarsenal/",
+      "estratto": "Il City a Newcastle per mettere pressione ai londinesi, che giocano domenica contro il Crystal Palace",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T05:30:00+00:00"
+    },
+    {
+      "id": "020b9e5ffc",
+      "titolo": "Bragança: 5 partite e sarà tutto granata",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/24-153500967/bragana_5_partite_e_sar_tutto_granata/",
+      "estratto": "Già a fine gennaio potrà scattare l’obbligo di acquisto. La chiave: presenze da almeno 45 minuti",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T05:00:00+00:00"
+    },
+    {
+      "id": "41b5f1c862",
+      "titolo": "Alexis Mac Allister, senza un nuovo accordo sul contratto. Ma la trattativa è all'inizio",
+      "url": "https://www.tuttomercatoweb.com/nato-oggi/alexis-mac-allister-accordo-contratto-trattativa-inizio-2306393",
+      "estratto": "C'è ancora un anno e mezzo di contratto per Alexis Mac Allister, centrocampista del Liverpool che è seguito da diversi club importanti come il Real Madrid per la prossima stagione.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T04:00:11+00:00"
     },
     {
       "id": "e1cc35a312",
@@ -328,40 +559,6 @@
       "pubblicato": "2026-12-24T00:00:21+00:00"
     },
     {
-      "id": "e1fe8b1dd5",
-      "titolo": "Il Frosinone ha il suo nuovo attaccante. Ma aumentano le voci sul possibile addio di Raimondo",
-      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/frosinone-attaccante-aumentano-voci-possibile-addio-raimondo-2306809",
-      "estratto": "Il Frosinone si porta avanti ed è pronto ad annunciare un nuovo importante rinforzo offensivo da aggiungere alla rosa di mister Alvini per la seconda parte di stagione.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-23T23:53:16+00:00"
-    },
-    {
-      "id": "553177a576",
-      "titolo": "Ronaldo ancora nella storia: 992 gol e Supercoppa con l'Al Nassr. È il suo 38° trofeo",
-      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/ronaldo-storia-992-gol-supercoppa-nassr-38-trofeo-2306816",
-      "estratto": "L'Arabia Saudita è ancora una volta ai piedi di Cristiano Ronaldo.",
-      "fonte": "TMW",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-23T23:38:59+00:00",
-      "squadra": "Al Nassr"
-    },
-    {
-      "id": "742d103de5",
-      "titolo": "A Pescara sono giorni intensi: fra situazione societaria, mercato e le mosse di Verratti",
-      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/pescara-intensi-situazione-societaria-mercato-mosse-verratti-2306815",
-      "estratto": "In casa Pescara sono giorni intensi con la questione societaria che tiene banco dopo l’indagine che ha coinvolto l’ormai ex presidente Daniele Sebastiani portando alle sue dimissioni dall’incarico, con Giorgio Fraccastoro che ha preso il suo posto, e",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-23T23:34:38+00:00"
-    },
-    {
       "id": "099a19c192",
       "titolo": "L'ex portiere di Premier League Russell Hoult muore a 54 anni dopo una lunga battaglia contro il cancro",
       "url": "https://www.dailymail.com/sport/football/article-16391957/Former-Premier-League-goalkeeper-Russell-Hoult-dies-aged-54-long-battle-cancer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -373,73 +570,16 @@
       "pubblicato": "2026-12-23T23:31:22+00:00"
     },
     {
-      "id": "95c1106f4e",
-      "titolo": "Il Barcellona punta il talento marocchino Hidaoui: il difensore ha già detto no alle big inglesi",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/barcellona-punta-talento-marocchino-hidaoui-difensore-big-inglesi-2306790",
-      "estratto": "Il Barcellona lavora per assicurarsi uno dei talenti più promettenti del calcio marocchino.",
-      "fonte": "TMW",
+      "id": "57c2a87514",
+      "titolo": "Natale in anticipo per Cristiano! Ronaldo si porta a otto gol dal traguardo dei 1000 e trascina l'Al-Nassr al trionfo nella Supercoppa Saudita tra grandi festeggiamenti, con l'obiettivo del Man United Ivan Toney anche lui nel tabellino dei marcatori",
+      "url": "https://www.dailymail.com/sport/football/article-16391651/Cristiano-Ronaldo-Saudi-Super-Cup-1000-Ivan-Toney-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Il Natale è arrivato in anticipo per Cristiano Ronaldo, che si è portato a otto reti dai 1000 gol in carriera e ha contribuito a regalare la Supercoppa Saudita all'Al-Nassr.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2026-12-23T23:26:26+00:00",
-      "squadra": "Barcelona"
-    },
-    {
-      "id": "a6f7b08ece",
-      "titolo": "Cagliari, presto l'agente di Aurelio incontrerà Accardi: il 26enne verso la Serie B",
-      "url": "https://www.tuttomercatoweb.com/serie-a/cagliari-presto-agente-aurelio-incontrera-accardi-26enne-serie-b-2306807",
-      "estratto": "Giuseppe Aurelio ha giocato solamente 2 volte in Serie A con la maglia del Cagliari e di conseguenza sta valutando anche l'idea di lasciare la Sardegna.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-23T23:15:43+00:00",
-      "squadra": "Cagliari"
-    },
-    {
-      "id": "62c89ecab9",
-      "titolo": "PSG, furto in casa di Lucas Digne mentre è in vacanza: arrestato uno dei tre sospettati",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/psg-furto-casa-lucas-digne-vacanza-arrestato-sospettati-2306788",
-      "estratto": "Ancora un furto ai danni di un calciatore del Paris Saint-Germain.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-23T23:11:06+00:00"
-    },
-    {
-      "id": "b265b12783",
-      "titolo": "24 dicembre 1914, la tregua di Natale. Con partite di calcio, la più famosa a Ypres",
-      "url": "https://www.tuttomercatoweb.com/accadde-oggi/24-dicembre-1914-tregua-natale-partite-calcio-famosa-ypres-2306388",
-      "estratto": "Il 24 dicembre 1914, nel pieno della Prima guerra mondiale, accade qualcosa di straordinario: una tregua che coinvolge anche il calcio.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-23T23:00:58+00:00"
-    },
-    {
-      "id": "3f4501f976",
-      "titolo": "Natale in casa Galliani: i veleni federali non sono finiti, auguri. La Serie A vuole comandare, ma non ci riesce nemmeno a casa sua. Supercoppa in Italia, ma i tifosi sul divano: non era meglio l’Arabia?",
-      "url": "https://www.tuttomercatoweb.com/editoriale/natale-casa-galliani-veleni-federali-finiti-auguri-serie-vuole-comandare-riesce-casa-sua-supercoppa-2306692",
-      "estratto": "Se qualcuno si era illuso che i veleni della corsa elettorale fossero stati estirpati dall’organismo il 14 dicembre, con la vittoria di Adriano Galliani, il primo consiglio federale l’ha svegliato.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-23T23:00:03+00:00"
-    },
-    {
-      "id": "6d8508f8bb",
-      "titolo": "Rumors di mercato: il Monaco apre alla cessione dell'obiettivo del Man United Folarin Balogun",
-      "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-      "estratto": "Il Monaco ha spianato la strada al Manchester United per l'acquisto dell'attaccante statunitense Folarin Balogun. Tutte le ultime novità nella nostra rubrica di calciomercato.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-23T21:46:14+00:00",
-      "squadra": "Monaco"
+      "pubblicato": "2026-12-23T21:22:00+00:00",
+      "squadra": "Al Nassr"
     },
     {
       "id": "3239241874",
@@ -542,18 +682,6 @@
       "punteggio": 0,
       "pubblicato": "2026-12-23T11:30:22+00:00",
       "squadra": "Real Madrid"
-    },
-    {
-      "id": "22823bfd00",
-      "titolo": "Raimondo può tornare a Bologna, ecco il piano di Palladino per riprenderlo dal Frosinone",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/bologna/2026/12/23-153496009/raimondo_pu_tornare_a_bologna_ecco_il_piano_di_palladino_per_riprenderlo_dal_frosinone/",
-      "estratto": "Il giovane rossoblù resterebbe chiuso a Frosinone dopo l’arrivo di Abraham: il tecnico pronto a dargli fiducia",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-23T10:22:07+00:00",
-      "squadra": "Bologna"
     },
     {
       "id": "f4bad8713b",
@@ -779,15 +907,15 @@
       "squadra": "Lazio"
     },
     {
-      "id": "124d717cb7",
-      "titolo": "Inter, Juventus, ma anche Real e Atletico su Mandas: la Lazio vuole 50 milioni di euro",
-      "url": "https://www.tuttomercatoweb.com/serie-a/inter-juventus-real-atletico-mandas-lazio-vuole-50-euro-2306820",
-      "estratto": "Christos Mandas è l'uomo in più in casa Lazio, quello che sta continuando a stupire nonostante abbia già raggiunto livelli altissimi.",
+      "id": "365326106f",
+      "titolo": "Inter, Carlos Augusto lavora alla Pinetina: il suo pieno recupero è sempre più vicino",
+      "url": "https://www.tuttomercatoweb.com/serie-a/inter-carlos-augusto-lavora-pinetina-recupero-2306827",
+      "estratto": "Dopo la delusione della Supercoppa, vinta dalla Lazio a San Siro, in casa Inter è scattato il rompete le righe, con la formazione nerazzurra che si ritroverà a partire da lunedì 28 dicembre; sarà anche il giorno degli esami medici di Federico Dimarco",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -50,
-      "pubblicato": "2026-12-23T22:59:52+00:00",
+      "pubblicato": "2026-12-24T06:25:07+00:00",
       "squadra": "Inter Milan"
     },
     {
@@ -803,42 +931,6 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "34b3bb2ff8",
-      "titolo": "Faticanti sogna in grande: \"Tornare alla Juve? Decidono le società, io penso…\"",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153497140/faticanti_sogna_in_grande_tornare_alla_juve_decidono_le_societ_io_penso/",
-      "estratto": "Il centrocampista dell'Avellino pensa al presente in B ma guarda anche al futuro con il bianconero sullo sfondo",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -130,
-      "pubblicato": "2026-12-23T12:32:47+00:00",
-      "squadra": "Juventus"
-    },
-    {
-      "id": "55f3f064ea",
-      "titolo": "La Roma tratta il rinnovo di de Roon: \"Ne parleremo a febbraio, ma voglio assolutamente prolungare\"",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/roma/2026/12/23-153494669/la_roma_tratta_il_rinnovo_di_de_roon_ne_parleremo_a_febbraio_ma_voglio_assolutamente_prolungare/",
-      "estratto": "Nel corso di un'intervista a un'emittente olandese, l'ex centrocampista dell'Atalanta ha parlato anche del suo futuro in giallorosso",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -130,
-      "pubblicato": "2026-12-23T08:46:16+00:00",
-      "squadra": "AS Roma"
-    },
-    {
-      "id": "29b3d83785",
-      "titolo": "La rivincita di Gattuso: “Dicevano che non potevo giocare al Milan, poi da tecnico solo etichette…\"",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/lazio/2026/12/22-153490344/la_rivincita_di_gattuso_dicevano_che_non_potevo_giocare_al_milan_poi_da_tecnico_solo_etichette/",
-      "estratto": "Il tecnico della Lazio è intervenuto ai microfoni di Sport Mediaset dopo aver conquistato la Supercoppa Italiana contro l'Inter",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -130,
-      "pubblicato": "2026-12-22T22:23:35+00:00",
-      "squadra": "Milan"
-    },
-    {
       "id": "230f3a4b52",
       "titolo": "\"Tutti sanno che mi sono rifatto denti e capelli\": l'ex tecnico del Liverpool Jürgen Klopp svela i segreti della sua trasformazione e della perdita di venti chili",
       "url": "https://www.dailymail.com/sport/football/article-16390831/jurgen-klopp-liverpool-transformation-weight-loss.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -848,7 +940,7 @@
       "citazione": true,
       "punteggio": -160,
       "pubblicato": "2026-12-23T14:41:27+00:00",
-      "squadra": "Liverpool"
+      "squadra": "Liverpool "
     },
     {
       "id": "b8bc04e67c",
@@ -887,6 +979,18 @@
       "squadra": "Napoli"
     },
     {
+      "id": "e52a5704b1",
+      "titolo": "Gittens alla Roma? La chiave è Koné. Svelata la strategia di D’Amico con il Chelsea",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/roma/2026/12/23-153494411/gittens_alla_roma_la_chiave_kon_svelata_la_strategia_di_damico_con_il_chelsea/",
+      "estratto": "Il ds sta intensificando i contatti con i Blues che intanto continuano a monitorare il mediano per il mercato estivo",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -170,
+      "pubblicato": "2026-12-23T08:20:17+00:00",
+      "squadra": "Chelsea"
+    },
+    {
       "id": "8ba8d4b728",
       "titolo": "Declan Rice è sparito dai radar e se l'Arsenal non cresce può DIMENTICARSI la vittoria della Champions League; in più, la mia mossa per Bruno Fernandes se fossi alla guida dello United: IAN LADYMAN",
       "url": "https://www.dailymail.com/sport/football/article-16385173/arsenal-champions-league-bruno-fernandes.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -899,28 +1003,40 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "57c2a87514",
-      "titolo": "Natale in anticipo per Cristiano! Ronaldo si porta a otto gol dal traguardo dei 1000 e trascina l'Al-Nassr al trionfo nella Supercoppa Saudita tra grandi festeggiamenti, con l'obiettivo del Man United Ivan Toney anche lui nel tabellino dei marcatori",
-      "url": "https://www.dailymail.com/sport/football/article-16391651/Cristiano-Ronaldo-Saudi-Super-Cup-1000-Ivan-Toney-Man-United.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il Natale è arrivato in anticipo per Cristiano Ronaldo, che si è portato a otto reti dai 1000 gol in carriera e ha contribuito a regalare la Supercoppa Saudita all'Al-Nassr.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-23T21:22:00+00:00",
-      "squadra": "Al Nassr"
-    },
-    {
-      "id": "f5099c3afa",
-      "titolo": "Leboeuf ritiene che Palmer debba 'svegliarsi' dopo la sconfitta del Chelsea contro l'Aston Villa",
-      "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
-      "estratto": "Steve Nicol, Frank Leboeuf, Theo Walcott e Dan Thomas di ESPN discutono della pessima stagione di Cole Palmer al Chelsea sotto la guida di Xabi Alonso.",
+      "id": "6d8508f8bb",
+      "titolo": "Rumors di mercato: il Monaco apre alla cessione dell'obiettivo del Man United Folarin Balogun",
+      "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
+      "estratto": "Il Monaco ha spianato la strada al Manchester United per l'acquisto dell'attaccante statunitense Folarin Balogun. Tutte le ultime novità nella nostra rubrica di calciomercato.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -200,
-      "pubblicato": "2026-12-23T08:32:55+00:00",
-      "squadra": "Chelsea "
+      "pubblicato": "2026-12-23T21:46:14+00:00",
+      "squadra": "Monaco"
+    },
+    {
+      "id": "204217b984",
+      "titolo": "L'Al-Nassr di Ronaldo vince la Supercoppa saudita: -8 ai mille gol per CR7!",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/saudi-league/2026/12/23-153500124/l_al-nassr_di_ronaldo_vince_la_supercoppa_saudita_-8_ai_mille_gol_per_cr7_/",
+      "estratto": "Esulta la squadra del fuoriclasse portoghese, sempre più vicino al suo obiettivo: a segno anche Mané",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -200,
+      "pubblicato": "2026-12-23T19:39:23+00:00",
+      "squadra": "Al Nassr"
+    },
+    {
+      "id": "22823bfd00",
+      "titolo": "Raimondo può tornare a Bologna, ecco il piano di Palladino per riprenderlo dal Frosinone",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/bologna/2026/12/23-153496009/raimondo_pu_tornare_a_bologna_ecco_il_piano_di_palladino_per_riprenderlo_dal_frosinone/",
+      "estratto": "Il giovane rossoblù resterebbe chiuso a Frosinone dopo l’arrivo di Abraham: il tecnico pronto a dargli fiducia",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -200,
+      "pubblicato": "2026-12-23T10:22:07+00:00",
+      "squadra": "Bologna"
     },
     {
       "id": "9e8a900dac",
@@ -935,28 +1051,28 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "5b4292b0f8",
-      "titolo": "La festa della Lazio va avanti. Il giorno dopo parlano Lotito e Fabiani",
-      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/festa-lazio-avanti-parlano-lotito-fabiani-2306760",
-      "estratto": "Non si placa la voglia di fare festa della Lazio, dopo il successo in Supercoppa Italiana contro l'Inter che va a coronare una prima parte di stagione straordinaria sotto tutti i punti di vista.",
+      "id": "311ec88ac7",
+      "titolo": "Asta internazionale per Ovando, tre big di Serie A sfidano il Boca Juniors",
+      "url": "https://www.tuttomercatoweb.com/calciomercato/asta-internazionale-ovando-big-serie-sfidano-boca-juniors-2306829",
+      "estratto": "Il calcio sudamericano continua a sfornare profili di altissimo livello e l'ultimo nome finito in cima ai taccuini degli osservatori europei è quello di Ignacio Ovando.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -250,
-      "pubblicato": "2026-12-23T23:42:31+00:00",
-      "squadra": "Lazio"
+      "pubblicato": "2026-12-24T06:20:10+00:00",
+      "squadra": "Inter Milan"
     },
     {
-      "id": "e6a22550b7",
-      "titolo": "Calciomercato Inter, spunta l’idea Le Normand. Aperte pure le piste Rrahmani e Ghilardi: i dettagli",
-      "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/23-153493658/calciomercato_inter_spunta_lidea_le_normand_aperte_pure_le_piste_rrahmani_e_ghilardi_i_dettagli/",
-      "estratto": "Il centrale non trova spazio all’Atletico: il club nerazzurro interessato al prestito, meno a un colpo da 10-15 milioni. Marotta: \"Niente fretta, valutiamo\"",
-      "fonte": "Tuttosport",
+      "id": "8f5687b915",
+      "titolo": "Lazio, si guarda (comunque) al mercato. La priorità resta il riscatto di Frattesi",
+      "url": "https://www.tuttomercatoweb.com/serie-a/lazio-guarda-comunque-mercato-priorita-resta-riscatto-frattesi-2306825",
+      "estratto": "Intanto un primo posto in classifica.",
+      "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -250,
-      "pubblicato": "2026-12-23T09:02:12+00:00",
-      "squadra": "Inter Milan"
+      "pubblicato": "2026-12-24T06:20:00+00:00",
+      "squadra": "Lazio"
     },
     {
       "id": "e20179a607",
@@ -971,30 +1087,6 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "b3f53bf7b5",
-      "titolo": "Vucinic, la lezione di Spalletti dopo il 7-1 e la Juve di Conte: \"È una cosa che mi è entrata dentro\"",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153492175/vucinic_la_lezione_di_spalletti_dopo_il_7-1_e_la_juve_di_conte_una_cosa_che_mi_entrata_dentro/",
-      "estratto": "L'intervista all'ex attaccante bianconero tra passato, presente e futuro: i consigli di chi conosce l'allenatore e il club",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -330,
-      "pubblicato": "2026-12-23T07:42:28+00:00",
-      "squadra": "Juventus"
-    },
-    {
-      "id": "3e746c2db7",
-      "titolo": "Milan, mercato in fermento: con Endrick in stand by, occhi puntati su difensore e esterno sinistro",
-      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/milan-mercato-fermento-endrick-stand-by-occhi-puntati-difensore-esterno-sinistro-2306806",
-      "estratto": "In casa Milan è sempre più caldo il tema calciomercato, con l'avvicinarsi della sessione invernale.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -370,
-      "pubblicato": "2026-12-23T23:49:11+00:00",
-      "squadra": "Milan"
-    },
-    {
       "id": "8b22f0ba42",
       "titolo": "Mastantuono insoddisfatto, è tensione con la Fiorentina: futuro incerto",
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/23-153500982/mastantuono_insoddisfatto_tensione_con_la_fiorentina_futuro_incerto/",
@@ -1005,18 +1097,6 @@
       "punteggio": -370,
       "pubblicato": "2026-12-23T22:11:00+00:00",
       "squadra": "Fiorentina"
-    },
-    {
-      "id": "962f91352a",
-      "titolo": "Roma, il lavoro dell’EFC porta al contributo Fifa di 650mila euro",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/23-153499814/roma_il_lavoro_dellefc_porta_al_contributo_fifa_di_650mila_euro/",
-      "estratto": "La società giallorossa è una delle cinque società di Serie A ad avere avuto accesso al fondo di solidarietà concesso dalla FIFA",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -370,
-      "pubblicato": "2026-12-23T18:32:09+00:00",
-      "squadra": "AS Roma"
     },
     {
       "id": "435c701632",
@@ -1040,19 +1120,7 @@
       "citazione": false,
       "punteggio": -400,
       "pubblicato": "2026-12-23T22:31:13+00:00",
-      "squadra": "Liverpool"
-    },
-    {
-      "id": "204217b984",
-      "titolo": "L'Al-Nassr di Ronaldo vince la Supercoppa saudita: -8 ai mille gol per CR7!",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/saudi-league/2026/12/23-153500124/l_al-nassr_di_ronaldo_vince_la_supercoppa_saudita_-8_ai_mille_gol_per_cr7_/",
-      "estratto": "Esulta la squadra del fuoriclasse portoghese, sempre più vicino al suo obiettivo: a segno anche Mané",
-      "fonte": "Corriere dello Sport",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -400,
-      "pubblicato": "2026-12-23T19:39:23+00:00",
-      "squadra": "Al Nassr"
+      "squadra": "Liverpool "
     },
     {
       "id": "fde0b43ee7",
@@ -1079,16 +1147,28 @@
       "squadra": "Man City"
     },
     {
-      "id": "b88126656e",
-      "titolo": "La villa da 4,5 milioni di sterline della stella del Chelsea e dell'Inghilterra Cole Palmer DERUBATA durante la sconfitta dei Blues per 2-0 contro l'Aston Villa con la fidanzata Olivia Holder in casa durante il furto",
-      "url": "https://www.dailymail.com/sport/football/article-16389639/Chelsea-Cole-Palmer-robbed-girlfriend-Olivia-Holder-inside.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "La villa da 4,5 milioni di sterline della stella del Chelsea e dell'Inghilterra Cole Palmer è stata 'svaligiata mentre la sua fidanzata Olivia Holder si trovava all'interno'. Il furto opportunistico è avvenuto mentre Palmer stava giocando per il Chel",
-      "fonte": "Daily Mail",
+      "id": "f5099c3afa",
+      "titolo": "Leboeuf ritiene che Palmer debba 'svegliarsi' dopo la sconfitta del Chelsea contro l'Aston Villa",
+      "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
+      "estratto": "Steve Nicol, Frank Leboeuf, Theo Walcott e Dan Thomas di ESPN discutono della pessima stagione di Cole Palmer al Chelsea sotto la guida di Xabi Alonso.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -400,
-      "pubblicato": "2026-12-23T02:05:58+00:00",
-      "squadra": "Chelsea "
+      "pubblicato": "2026-12-23T08:32:55+00:00",
+      "squadra": "Chelsea"
+    },
+    {
+      "id": "5dde97f75d",
+      "titolo": "Inter, tre cose su cui riflettere a Natale per svoltare la stagione e puntare altri obiettivi",
+      "url": "https://www.tuttomercatoweb.com/serie-a/inter-cose-riflettere-natale-svoltare-stagione-puntare-obiettivi-2306644",
+      "estratto": "L'Inter si trova davanti a una domanda alla quale non può più sottrarsi.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -450,
+      "pubblicato": "2026-12-24T06:00:00+00:00",
+      "squadra": "Inter Milan"
     },
     {
       "id": "04af3f41e1",
@@ -1103,18 +1183,6 @@
       "squadra": "Lazio"
     },
     {
-      "id": "29033651fa",
-      "titolo": "Quella battuta sui salmoni e sugli squali: il retroscena di Lotito svelato dopo Inter-Lazio",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/22-153492850/lotito_show_dopo_il_trionfo_della_lazio_in_supercoppa_isaksen_e_provstgaard_da_salmoni_a_squali/",
-      "estratto": "Il presidente dei biancocelesti incontenibile dopo il successo sull'Inter a San Siro: il retroscena svelato in diretta tv",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -450,
-      "pubblicato": "2026-12-22T23:24:58+00:00",
-      "squadra": "Inter Milan"
-    },
-    {
       "id": "0c58179ee6",
       "titolo": "Paul Scholes consiglia al Man United di ingaggiare in prestito il trentottenne Robert Lewandowski per salvarli dalla retrocessione, dopo che le preoccupazioni della moglie sulla nuova vita a Chicago in seguito al trasferimento in MLS",
       "url": "https://www.dailymail.com/sport/football/article-16390581/paul-scholes-manchester-united-robert-lewandowski-chicago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1125,18 +1193,6 @@
       "punteggio": -500,
       "pubblicato": "2026-12-23T10:40:25+00:00",
       "squadra": "Man Utd"
-    },
-    {
-      "id": "40affce9a8",
-      "titolo": "“Due di quei tre sono di troppo”, “Licina torna solo se…”: il mercato Juve a Tuttosport",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/22-153482897/due_di_quei_tre_sono_di_troppo_licina_torna_solo_se_il_mercato_juve_a_tuttosport/",
-      "estratto": "Dagli incroci tra Gatti e Olivera agli obiettivi sulle fasce: sul nostro canale YouTube il punto sulle strategie bianconere",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -530,
-      "pubblicato": "2026-12-22T19:23:05+00:00",
-      "squadra": "Juventus"
     },
     {
       "id": "8da9c491ac",
@@ -1151,30 +1207,6 @@
       "squadra": "Fiorentina"
     },
     {
-      "id": "8e32cf9444",
-      "titolo": "Calciomercato Milan, il centrale? Meglio se in Italia. Tiago Gabriel, offerto da Mendes, primo della lista",
-      "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/23-153494437/calciomercato_milan_il_centrale_meglio_se_in_italia_tiago_gabriel_offerto_da_mendes_primo_della_lista/",
-      "estratto": "Poi tra gli altri ci sono Ghilardi, Rrahmani e Solet. Il club non esclude le piste estere, ma a metà stagione è meglio un giocatore che conosca già il nostro calcio",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -570,
-      "pubblicato": "2026-12-23T09:39:13+00:00",
-      "squadra": "Milan"
-    },
-    {
-      "id": "e52a5704b1",
-      "titolo": "Gittens alla Roma? La chiave è Koné. Svelata la strategia di D’Amico con il Chelsea",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/roma/2026/12/23-153494411/gittens_alla_roma_la_chiave_kon_svelata_la_strategia_di_damico_con_il_chelsea/",
-      "estratto": "Il ds sta intensificando i contatti con i Blues che intanto continuano a monitorare il mediano per il mercato estivo",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -570,
-      "pubblicato": "2026-12-23T08:20:17+00:00",
-      "squadra": "AS Roma"
-    },
-    {
       "id": "ce5c1e10ff",
       "titolo": "Iraola del Liverpool loda l'impatto di Ngumoha ed evita le domande sul futuro",
       "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
@@ -1184,7 +1216,7 @@
       "citazione": false,
       "punteggio": -600,
       "pubblicato": "2026-12-23T16:35:09+00:00",
-      "squadra": "Liverpool"
+      "squadra": "Liverpool "
     },
     {
       "id": "8c0de6286e",
@@ -1199,16 +1231,16 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "fc013dfd1d",
-      "titolo": "A Xabi Alonso vengono fatte molte domande e non è chiaro se abbia le risposte... un Chelsea erratico è bloccato in un vicolo cieco, scrive OLIVER HOLT",
-      "url": "https://www.dailymail.com/sport/football/article-16388349/Xabi-Alonso-asked-lot-questions-not-clear-answers-erratic-Chelsea-stuck-no-mans-land-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "È buona fortuna di Xabi Alonso se il Manchester United sta vivendo una stagione da soap opera horror.",
+      "id": "b88126656e",
+      "titolo": "La villa da 4,5 milioni di sterline della stella del Chelsea e dell'Inghilterra Cole Palmer DERUBATA durante la sconfitta dei Blues per 2-0 contro l'Aston Villa con la fidanzata Olivia Holder in casa durante il furto",
+      "url": "https://www.dailymail.com/sport/football/article-16389639/Chelsea-Cole-Palmer-robbed-girlfriend-Olivia-Holder-inside.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "La villa da 4,5 milioni di sterline della stella del Chelsea e dell'Inghilterra Cole Palmer è stata 'svaligiata mentre la sua fidanzata Olivia Holder si trovava all'interno'. Il furto opportunistico è avvenuto mentre Palmer stava giocando per il Chel",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -600,
-      "pubblicato": "2026-12-22T15:54:34+00:00",
-      "squadra": "Chelsea "
+      "pubblicato": "2026-12-23T02:05:58+00:00",
+      "squadra": "Chelsea"
     },
     {
       "id": "b6e447229a",
@@ -1235,15 +1267,15 @@
       "squadra": "Lazio"
     },
     {
-      "id": "c884d4b51f",
-      "titolo": "Dimarco ko, Chivu lo perde al 45': cosa è successo durante Inter-Lazio",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/22-153488043/dimarco_ko_chivu_lo_perde_al_45_cosa_successo_durante_inter-lazio/",
-      "estratto": "Dura solo un tempo la finale di Supercoppa italiana del numero 32 nerazzurro: dentro Diouf al suo posto all'intervallo",
+      "id": "6fe0419fbc",
+      "titolo": "Calciomercato Juve, il profilo ideale per gennaio se parte Gatti: Massara può strapparlo a Inter e Milan",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153494536/calciomercato_juve_il_profilo_ideale_per_gennaio_se_parte_gatti_massara_pu_strapparlo_a_inter_e_milan/",
+      "estratto": "Il giocatore della Roma è un pallino del dirigente bianconero, ma D’Amico lo libera solo a titolo definitivo",
       "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -650,
-      "pubblicato": "2026-12-22T21:26:35+00:00",
+      "pubblicato": "2026-12-23T09:57:43+00:00",
       "squadra": "Inter Milan"
     },
     {
@@ -1259,30 +1291,6 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "6d56d59a23",
-      "titolo": "Ronaldo, gol decisivo (e infortunio) in Supercoppa saudita: l'ex Juve a un passo dalle 1000 reti",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153499617/ronaldo_gol_decisivo_e_infortunio_in_supercoppa_saudita_l_ex_juve_a_un_passo_dalle_1000_reti/",
-      "estratto": "CR7 segna ancora, vince l'ennesimo trofeo della sua carriera ma si fa male: al suo posto un'altra vecchia conoscenza bianconera",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -750,
-      "pubblicato": "2026-12-23T17:59:28+00:00",
-      "squadra": "Juventus"
-    },
-    {
-      "id": "9864758657",
-      "titolo": "Roma, a sorpresa spunta Dorgu: perché l’esterno può arrivare dal Manchester United",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/roma/2026/12/23-153494443/roma_a_sorpresa_spunta_dorgu_perch_lesterno_pu_arrivare_dal_manchester_united/",
-      "estratto": "I giallorossi concentrano le attenzioni anche sulla fascia sinistra, un ruolo nel quale si vuole intervenire per consegnare a Gasperini un rinforzo in grado di garantire qualità e soluzioni sulla corsia",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -770,
-      "pubblicato": "2026-12-23T08:01:25+00:00",
-      "squadra": "AS Roma"
-    },
-    {
       "id": "d892cc73df",
       "titolo": "\"L'Arsenal è messo peggio dell'anno scorso\" - Theo Walcott",
       "url": "https://www.espn.com/soccer/story/_/id/50865730/arsenal-theo-walcott-premier-league",
@@ -1295,16 +1303,16 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "6d7302732f",
-      "titolo": "Alonso: il Chelsea sta subendo troppi gol da occasioni minime",
-      "url": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
-      "estratto": "Xabi Alonso insiste sul fatto che il Chelsea sia impegnato nella fase difensiva dopo la sconfitta per 2-0 contro l'Aston Villa.",
-      "fonte": "ESPN",
+      "id": "fc013dfd1d",
+      "titolo": "A Xabi Alonso vengono fatte molte domande e non è chiaro se abbia le risposte... un Chelsea erratico è bloccato in un vicolo cieco, scrive OLIVER HOLT",
+      "url": "https://www.dailymail.com/sport/football/article-16388349/Xabi-Alonso-asked-lot-questions-not-clear-answers-erratic-Chelsea-stuck-no-mans-land-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "È buona fortuna di Xabi Alonso se il Manchester United sta vivendo una stagione da soap opera horror.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -800,
-      "pubblicato": "2026-12-22T10:29:17+00:00",
-      "squadra": "Chelsea "
+      "pubblicato": "2026-12-22T15:54:34+00:00",
+      "squadra": "Chelsea"
     },
     {
       "id": "5b28805ebb",
@@ -1331,15 +1339,15 @@
       "squadra": "Lazio"
     },
     {
-      "id": "5adf584f11",
-      "titolo": "Inter al tappeto, la Lazio si prende la Supercoppa! Show di Isaksen e Mandas, tutte le reazioni",
-      "url": "https://www.tuttosport.com/news/calcio/2026/12/22-153482102/inter-lazio_diretta_supercoppa_italiana_formazioni_e_risultato_in_tempo_reale_chivu_sfida_gattuso/",
-      "estratto": "Il primo trofeo della stagione va alla squadra di Gattuso, che batte 2-1 i nerazzurri. Decide la doppietta dell'attaccante danese",
+      "id": "e6a22550b7",
+      "titolo": "Calciomercato Inter, spunta l’idea Le Normand. Aperte pure le piste Rrahmani e Ghilardi: i dettagli",
+      "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/23-153493658/calciomercato_inter_spunta_lidea_le_normand_aperte_pure_le_piste_rrahmani_e_ghilardi_i_dettagli/",
+      "estratto": "Il centrale non trova spazio all’Atletico: il club nerazzurro interessato al prestito, meno a un colpo da 10-15 milioni. Marotta: \"Niente fretta, valutiamo\"",
       "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -850,
-      "pubblicato": "2026-12-22T18:30:00+00:00",
+      "pubblicato": "2026-12-23T09:02:12+00:00",
       "squadra": "Inter Milan"
     },
     {
@@ -1355,18 +1363,6 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "6fe0419fbc",
-      "titolo": "Calciomercato Juve, il profilo ideale per gennaio se parte Gatti: Massara può strapparlo a Inter e Milan",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153494536/calciomercato_juve_il_profilo_ideale_per_gennaio_se_parte_gatti_massara_pu_strapparlo_a_inter_e_milan/",
-      "estratto": "Il giocatore della Roma è un pallino del dirigente bianconero, ma D’Amico lo libera solo a titolo definitivo",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -970,
-      "pubblicato": "2026-12-23T09:57:43+00:00",
-      "squadra": "Juventus"
-    },
-    {
       "id": "aaf4bba1ec",
       "titolo": "Walcott: l'Arsenal è in difficoltà in questa stagione",
       "url": "https://www.espn.com/video/clip/_/id/50862271/arsenal-worse-season",
@@ -1379,16 +1375,16 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "4376eb72e7",
-      "titolo": "La difesa del Chelsea si scava di nuovo la fossa da sola: l'Aston Villa allunga a 12 la striscia di imbattibilità e si vendica della frecciata sul \"cimitero\" di Emi Martinez, scrive KIERAN GILL",
-      "url": "https://www.dailymail.com/sport/football/article-16379495/Chelsea-defence-digs-grave-Aston-Villa-stretch-unbeaten-run-Emi-Martinez.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "KIERAN GILL A STAMFORD BRIDGE: \"'È questo un cimitero?' hanno intonato i tifosi dell'Aston Villa per pungere Emiliano Martinez dopo i suoi commenti denigratori sulla loro amata città.\"",
-      "fonte": "Daily Mail",
+      "id": "6d7302732f",
+      "titolo": "Alonso: il Chelsea sta subendo troppi gol da occasioni minime",
+      "url": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
+      "estratto": "Xabi Alonso insiste sul fatto che il Chelsea sia impegnato nella fase difensiva dopo la sconfitta per 2-0 contro l'Aston Villa.",
+      "fonte": "ESPN",
       "serie": "Estero",
-      "citazione": true,
+      "citazione": false,
       "punteggio": -1000,
-      "pubblicato": "2026-12-22T08:27:48+00:00",
-      "squadra": "Chelsea "
+      "pubblicato": "2026-12-22T10:29:17+00:00",
+      "squadra": "Chelsea"
     },
     {
       "id": "8b93f3152a",
@@ -1403,6 +1399,18 @@
       "squadra": "Lazio"
     },
     {
+      "id": "29033651fa",
+      "titolo": "Quella battuta sui salmoni e sugli squali: il retroscena di Lotito svelato dopo Inter-Lazio",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/22-153492850/lotito_show_dopo_il_trionfo_della_lazio_in_supercoppa_isaksen_e_provstgaard_da_salmoni_a_squali/",
+      "estratto": "Il presidente dei biancocelesti incontenibile dopo il successo sull'Inter a San Siro: il retroscena svelato in diretta tv",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -1050,
+      "pubblicato": "2026-12-22T23:24:58+00:00",
+      "squadra": "Inter Milan"
+    },
+    {
       "id": "21d29e4dc1",
       "titolo": "Roy Keane si sbaglia: ecco perché Mauricio Pochettino deve fare di Marcus Rashford il suo uomo chiave per salvare il Manchester United dalla retrocessione, scrive OLIVER HOLT",
       "url": "https://www.dailymail.com/sport/football/article-16385055/Rashford-Keane-Pochettino-Manchester-United-Holt.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1415,28 +1423,16 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "74902b4094",
-      "titolo": "Vlahovic-Openda-David o Woltemade-Kolo Muani-Ekhator? Juve, il confronto è spietato",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153494423/vlahovic-openda-david_o_woltemade-kolo_muani-ekhator_juve_il_confronto_spietato/",
-      "estratto": "Il paragone tra i numeri del tridente d'attacco della passata stagione e quello attuale parla chiaro: tutti i dettagli",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -1170,
-      "pubblicato": "2026-12-23T09:07:20+00:00",
-      "squadra": "Juventus"
-    },
-    {
-      "id": "f74c86b2ed",
-      "titolo": "Chelsea-Aston Villa, le reazioni: settima sconfitta in Premier League per i Blues, la doppietta nel primo tempo di Alysson regala il successo agli ospiti in 10; il VAR cancella anche il rosso al match-winner",
-      "url": "https://www.dailymail.com/sport/football/article-16379493/Chelsea-vs-Aston-Villa-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Benvenuti alla diretta testuale di Daily Mail Sport per la sfida di Premier League del lunedì sera tra Chelsea e Aston Villa a Stamford Bridge.",
+      "id": "4376eb72e7",
+      "titolo": "La difesa del Chelsea si scava di nuovo la fossa da sola: l'Aston Villa allunga a 12 la striscia di imbattibilità e si vendica della frecciata sul \"cimitero\" di Emi Martinez, scrive KIERAN GILL",
+      "url": "https://www.dailymail.com/sport/football/article-16379495/Chelsea-defence-digs-grave-Aston-Villa-stretch-unbeaten-run-Emi-Martinez.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "KIERAN GILL A STAMFORD BRIDGE: \"'È questo un cimitero?' hanno intonato i tifosi dell'Aston Villa per pungere Emiliano Martinez dopo i suoi commenti denigratori sulla loro amata città.\"",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": false,
+      "citazione": true,
       "punteggio": -1200,
-      "pubblicato": "2026-12-21T23:07:58+00:00",
-      "squadra": "Chelsea "
+      "pubblicato": "2026-12-22T08:27:48+00:00",
+      "squadra": "Chelsea"
     },
     {
       "id": "cbfc68967d",
@@ -1451,28 +1447,16 @@
       "squadra": "Arsenal"
     },
     {
-      "id": "a65ecd3875",
-      "titolo": "Da Udogie a Balde, la Juve si muove sul mercato: l'operazione Ait-Nouri è possibile. Ma c’è anche Tagliafico...",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/juventus/2026/12/23-153494039/da_udogie_a_balde_la_juve_si_muove_sul_mercato_l_operazione_ait-nouri_possibile_ma_c_anche_tagliafico_/",
-      "estratto": "Ecco le opzioni che i bianconeri stanno valutando per coprire il ruolo di terzino sinistro a costi contenuti",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -1370,
-      "pubblicato": "2026-12-23T08:15:38+00:00",
-      "squadra": "Juventus"
-    },
-    {
-      "id": "8df6426b73",
-      "titolo": "L'enigma Emi Martinez: un fastidio, un provocatore, un compagno di squadra scomodo... e il motivo per cui i suoi allenatori al Chelsea e all'Aston Villa hanno preferito chiudere un occhio",
-      "url": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Quando Emi Martinez sarà in porta sotto il settore ospiti di Stamford Bridge, è probabile che i tifosi dell'Aston Villa lo ricopriranno di insulti per quello che ha detto sulla loro città. Ma d'altra parte sanno bene quanto chiunque altro quale sia i",
+      "id": "f74c86b2ed",
+      "titolo": "Chelsea-Aston Villa, le reazioni: settima sconfitta in Premier League per i Blues, la doppietta nel primo tempo di Alysson regala il successo agli ospiti in 10; il VAR cancella anche il rosso al match-winner",
+      "url": "https://www.dailymail.com/sport/football/article-16379493/Chelsea-vs-Aston-Villa-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Benvenuti alla diretta testuale di Daily Mail Sport per la sfida di Premier League del lunedì sera tra Chelsea e Aston Villa a Stamford Bridge.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -1400,
-      "pubblicato": "2026-12-21T17:19:06+00:00",
-      "squadra": "Chelsea "
+      "pubblicato": "2026-12-21T23:07:58+00:00",
+      "squadra": "Chelsea"
     },
     {
       "id": "1e74fda8ac",
@@ -1499,16 +1483,16 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "c3b9983ab9",
-      "titolo": "Licina, il progetto per il futuro è chiaro: cosa pensa la Juve e la strategia mercato",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153488895/licina_il_progetto_per_il_futuro_chiaro_cosa_pensa_la_juve_e_la_strategia_mercato/",
-      "estratto": "Il classe 2007 sta crescendo tantissimo sul piano della personalità e ormai è una presenza stabile nelle rotazioni del reparto offensivo della Cremonese",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
+      "id": "8df6426b73",
+      "titolo": "L'enigma Emi Martinez: un fastidio, un provocatore, un compagno di squadra scomodo... e il motivo per cui i suoi allenatori al Chelsea e all'Aston Villa hanno preferito chiudere un occhio",
+      "url": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Quando Emi Martinez sarà in porta sotto il settore ospiti di Stamford Bridge, è probabile che i tifosi dell'Aston Villa lo ricopriranno di insulti per quello che ha detto sulla loro città. Ma d'altra parte sanno bene quanto chiunque altro quale sia i",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
       "citazione": false,
-      "punteggio": -1570,
-      "pubblicato": "2026-12-23T06:32:10+00:00",
-      "squadra": "Juventus"
+      "punteggio": -1600,
+      "pubblicato": "2026-12-21T17:19:06+00:00",
+      "squadra": "Chelsea"
     },
     {
       "id": "adffb6de51",
@@ -1535,6 +1519,18 @@
       "squadra": "Man Utd"
     },
     {
+      "id": "9864758657",
+      "titolo": "Roma, a sorpresa spunta Dorgu: perché l’esterno può arrivare dal Manchester United",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/roma/2026/12/23-153494443/roma_a_sorpresa_spunta_dorgu_perch_lesterno_pu_arrivare_dal_manchester_united/",
+      "estratto": "I giallorossi concentrano le attenzioni anche sulla fascia sinistra, un ruolo nel quale si vuole intervenire per consegnare a Gasperini un rinforzo in grado di garantire qualità e soluzioni sulla corsia",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -2170,
+      "pubblicato": "2026-12-23T08:01:25+00:00",
+      "squadra": "Man Utd"
+    },
+    {
       "id": "1a6afd0cbb",
       "titolo": "Obiettivi di mercato del Man United a gennaio: perché Ivan Toney è il profilo ideale, i motivi per evitare Jean-Philippe Mateta e ha ragione Paul Scholes a volere Robert Lewandowski?",
       "url": "https://www.dailymail.com/sport/football/article-16390547/man-united-striker-targets-ranked.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1542,7 +1538,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -2200,
+      "punteggio": -2400,
       "pubblicato": "2026-12-23T18:44:55+00:00",
       "squadra": "Man Utd"
     },
@@ -1554,7 +1550,7 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -2400,
+      "punteggio": -2600,
       "pubblicato": "2026-12-23T11:22:31+00:00",
       "squadra": "Man Utd"
     },
@@ -1566,7 +1562,7 @@
       "fonte": "Corriere dello Sport",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -2600,
+      "punteggio": -2800,
       "pubblicato": "2026-12-23T07:40:42+00:00",
       "squadra": "Man Utd"
     },
@@ -1578,7 +1574,7 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -2800,
+      "punteggio": -3000,
       "pubblicato": "2026-12-22T21:21:21+00:00",
       "squadra": "Man Utd"
     },
@@ -1590,7 +1586,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -3000,
+      "punteggio": -3200,
       "pubblicato": "2026-12-21T23:24:36+00:00",
       "squadra": "Man Utd"
     },
@@ -1602,7 +1598,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": true,
-      "punteggio": -3200,
+      "punteggio": -3400,
       "pubblicato": "2026-12-21T21:00:49+00:00",
       "squadra": "Man Utd"
     },
@@ -1614,7 +1610,7 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -3400,
+      "punteggio": -3600,
       "pubblicato": "2026-12-21T20:21:06+00:00",
       "squadra": "Man Utd"
     },
@@ -1626,7 +1622,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -3600,
+      "punteggio": -3800,
       "pubblicato": "2026-12-21T15:31:52+00:00",
       "squadra": "Man Utd"
     },
@@ -1638,7 +1634,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -3800,
+      "punteggio": -4000,
       "pubblicato": "2026-12-21T15:02:22+00:00",
       "squadra": "Man Utd"
     },
@@ -1650,7 +1646,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -4000,
+      "punteggio": -4200,
       "pubblicato": "2026-12-21T10:55:09+00:00",
       "squadra": "Man Utd"
     }
