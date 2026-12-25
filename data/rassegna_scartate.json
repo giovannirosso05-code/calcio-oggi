@@ -1,16 +1,7 @@
 {
-  "aggiornato": "2026-12-24T20:16:34.252819+00:00",
-  "totale": 40,
+  "aggiornato": "2026-12-25T00:32:15.168715+00:00",
+  "totale": 33,
   "articoli": [
-    {
-      "id": "ef2e78fc1a",
-      "titolo": "\"Buon Maalox a tutti\": il derby Lazio-Roma arriva nel Consiglio Regionale",
-      "url": "https://www.tuttomercatoweb.com/serie-a/buon-maalox-tutti-derby-lazio-roma-arriva-regionale-2307089",
-      "estratto": "La conquista della Supercoppa italiana da parte della Lazio allenata da Gattuso continua a far godere i sostenitori biancocelesti, che da poco hanno vinto il derby e che vedono i propri beniamini restare in vetta alla classifica di Serie A.",
-      "fonte": "TMW",
-      "serie": "Estero",
-      "pubblicato": "2026-12-24T19:52:00+00:00"
-    },
     {
       "id": "46096c764c",
       "titolo": "Dal VAR che 'inganna' gli arbitri al declino dei talenti ribelli e al calcio che 'sta diventando uno sport senza contatto': Dave Bassett e David Pleat svelano cosa non va nel calcio moderno",
@@ -19,6 +10,15 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-24T15:03:10+00:00"
+    },
+    {
+      "id": "1c893bab28",
+      "titolo": "Clamoroso: l'ex calciatore Joey Barton, attualmente in carcere, finisce in isolamento dopo che 'un cellulare, un decoder TV Wi-Fi e della cannabis sono stati trovati nella sua cella'",
+      "url": "https://www.dailymail.com/news/article-16377817/Jailed-ex-footballer-Joey-Barton-placed-segregation-mobile-phone-wifi-TV-box-cannabis-prison-cell.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Le squadre cinofile di perquisizione hanno trovato il telefono nascosto sotto il letto e un caricabatterie celato all'interno di un armadietto.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-24T13:07:38+00:00"
     },
     {
       "id": "e919de3a02",
@@ -183,15 +183,6 @@
       "pubblicato": "2026-12-23T12:05:40+00:00"
     },
     {
-      "id": "22cbbc23b0",
-      "titolo": "Bryan Mbeumo e Leny Yoro del Man United non riescono a battere uno YouTuber in una sfida di calci piazzati",
-      "url": "https://www.espn.com/soccer/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro",
-      "estratto": "Il duo del Manchester United formato da Bryan Mbeumo e Leny Yoro non è riuscito a battere lo YouTuber Chris MD in una sfida di calci piazzati.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-23T11:31:02+00:00"
-    },
-    {
       "id": "3e0e4f1921",
       "titolo": "Dietro le quinte dell'accademia del Nottingham Forest: abbiamo trascorso due giorni con i stakanovisti che danno la carica alla 'cantera' del club - questi sono i talenti che entusiasmano di più e i test a cui vengono sottoposti",
       "url": "https://www.dailymail.com/sport/football/article-16385205/nottingham-forest-academy-reid-mcguane.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -307,60 +298,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-22T08:38:07+00:00"
-    },
-    {
-      "id": "05f02e2ee2",
-      "titolo": "Il Burnley colpito da UN ALTRO blocco del calciomercato dopo che i proprietari non hanno presentato i bilanci in tempo, lasciando i lottatori della Championship nel limbo in vista della sessione di gennaio",
-      "url": "https://www.dailymail.com/sport/football/article-16387113/Burnley-hit-transfer-embargo-club-owners-fail-submit-accounts-time-leaving-Championship-strugglers-limbo-ahead-January-window.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il Burnley è stato colpito da un blocco del calciomercato per la seconda volta in quattro anni sotto la gestione degli attuali proprietari.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-21T23:46:41+00:00"
-    },
-    {
-      "id": "1a57a2d65b",
-      "titolo": "Fare follie per il talento Bouanani è una mossa importante per i Rangers",
-      "url": "https://www.dailymail.com/sport/football/article-16386339/Breaking-bank-classy-Bouanani-big-call-Rangers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Nonostante i Rangers abbiano avuto problemi di vecchia data con la qualità del loro scouting in questi ultimi anni, sono comunque riusciti a scovare qualche diamante grezzo lungo il cammino.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-21T23:18:27+00:00"
-    },
-    {
-      "id": "bfcef382df",
-      "titolo": "OSTACOLO! Doccia fredda per il Dundee, con i dirigenti della viabilità che chiedono il veto sui piani per il nuovo stadio",
-      "url": "https://www.dailymail.com/sport/football/article-16386543/ROADBLOCK-Dundee-dealt-blow-traffic-bosses-call-veto-new-stadium-plans.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "L'amministratore delegato del Dundee, John Nelms, ha espresso la sua 'estrema sorpresa' dopo che Transport Scotland ha raccomandato di respingere il permesso di costruire per un nuovo stadio.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-21T23:15:27+00:00"
-    },
-    {
-      "id": "f439dc39db",
-      "titolo": "L'incubo arabo di Ollie Watkins: la stella dell'Inghilterra litiga con un compagno e la moglie torna nel Regno Unito, con QUATTRO club di Premier League pronti a intervenire a gennaio",
-      "url": "https://www.dailymail.com/sport/football/article-16379375/ollie-watkins-saudi-arabia-premier-league.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "L'inglese, 30 anni, ad agosto aveva lasciato l'Aston Villa per l'Al-Hilal con un trasferimento da 51 milioni di sterline, parlando con entusiasmo della nuova sfida e della nuova frontiera culturale.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-21T22:52:05+00:00"
-    },
-    {
-      "id": "fa78146306",
-      "titolo": "È necessaria una brutale onestà per alzare l'asticella all'Aberdeen, dice Nicky Devlin",
-      "url": "https://www.dailymail.com/sport/football/article-16386343/Brutal-honesty-required-drive-standards-Aberdeen-says-Nicky-Devlin.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Nicky Devlin insiste sul fatto che la squadra in difficoltà dell'Aberdeen abbia bisogno che il nuovo allenatore Mario Frick continui a usare una brutale onestà, dopo averli accusati di avere paura del Celtic.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-21T22:02:39+00:00"
-    },
-    {
-      "id": "6a2ff6406b",
-      "titolo": "Il Dundee rende omaggio alla leggenda vincitrice di titoli Ian Ure... 'uno dei più grandi a giocare per i Dark Blues'",
-      "url": "https://www.dailymail.com/sport/football/article-16386769/Dundee-pay-tribute-title-winning-legend-Ian-Ure-one-greatest-play-Dark-Blues.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il Dundee ha guidato i tributi alla leggenda del club Ian Ure, scomparso all'età di 87 anni. Il centrale difensivo, stimolante e indomabile, è stato uno dei loro giocatori più grandi.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-21T21:39:32+00:00"
     }
   ]
 }

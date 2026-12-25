@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-24T20:16:34.285573+00:00",
-  "totale": 137,
+  "aggiornato": "2026-12-25T00:32:15.198481+00:00",
+  "totale": 133,
   "articoli": [
     {
       "id": "2f0889c109",
@@ -15,18 +15,6 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "302dd27117",
-      "titolo": "Inter, sarebbe stato fallimento senza Oaktree. Oltre ad Hakimi, Lukaku e Onana",
-      "url": "https://www.tuttomercatoweb.com/serie-a/inter-2021-bilancio-245-milioni-positivo-austerity-2306973",
-      "estratto": "Come tornare in attivo ed essere felici? Chiedere all’Inter di Giuseppe Marotta che dall’incredibile bilancio di meno 245,6 ai tempi del Covid è arrivata a chiudere gli ultimi due con un aggregato di +58,1, dando vita a una nuova era per il club. I n",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 330,
-      "pubblicato": "2026-12-24T18:30:45+00:00",
-      "squadra": "Inter Milan"
-    },
-    {
       "id": "1eba43e241",
       "titolo": "Pensate ai tifosi! I gruppi di sostenitori del Manchester City supplicano la Premier League di considerare l'impatto di sanzioni severe sul pubblico pagante e sul sostentamento dello staff del club",
       "url": "https://www.dailymail.com/sport/football/article-16389159/Think-fans-Manchester-City-supporter-groups-beg-Premier-League-consider-impact-severe-sanctions-paying-public-livelihoods-club-staff.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -39,84 +27,52 @@
       "squadra": "Man City"
     },
     {
-      "id": "b265bfecdd",
-      "titolo": "\"Se il Manchester United non fa quattro punti nelle prossime due partite retrocederà!\": Nicky Butt avverte che lo spettro della retrocessione incombe e dice di \"non vedere lo spirito di lotta in metà della rosa\" per evitare il baratro",
-      "url": "https://www.dailymail.com/sport/football/article-16386617/If-Man-United-dont-four-points-two-games-Nicky-Butt-warns-relegation-looms-says-doesnt-fight-half-squad-avoid-drop.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "L'ex centrocampista del Manchester United e dell'Inghilterra Nicky Butt ha espresso i propri timori per la retrocessione, affermando che la sua vecchia squadra andrà giù se non riuscirà a conquistare quattro punti nelle prossime DUE partite.",
+      "id": "e20179a607",
+      "titolo": "Classifica della difficoltà delle partite festive in Premier League: il Man United fanalino di coda deve approfittare degli impegni ostici delle rivali per la salvezza, il Tottenham affronta un calendario da incubo e l'Arsenal potrebbe allungare in vetta già a inizio gennaio",
+      "url": "https://www.dailymail.com/sport/football/article-16390535/Festive-fixture-difficulty-rankings-Good-news-rock-bottom-Man-Utd.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Certamente non è il periodo più bello dell'anno per i Red Devils, che saranno ultimi in classifica in Premier League il giorno di Natale dopo la sconfitta di domenica contro l'Arsenal.",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": true,
-      "punteggio": 140,
-      "pubblicato": "2026-12-22T00:13:46+00:00",
+      "citazione": false,
+      "punteggio": 100,
+      "pubblicato": "2026-12-23T13:08:36+00:00",
       "squadra": "Man Utd"
     },
     {
-      "id": "35c15abb94",
-      "titolo": "Il suggerimento di Franco Ordine al Milan: \"Fate come con l'infortunio di Kjaer nel 2021\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/suggerimento-franco-ordine-milan-fate-infortunio-kjaer-2021-2307090",
-      "estratto": "Nel corso del suo editoriale per MilanNews.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 90,
-      "pubblicato": "2026-12-24T19:37:28+00:00"
-    },
-    {
-      "id": "a66357dee8",
-      "titolo": "Chierico: \"Roma, ora serve correre ai ripari. Lookman sarebbe un gran colpo\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/chierico-roma-serve-correre-ripari-lookman-gran-colpo-2306899",
-      "estratto": "Il mercato diventa quanto mai importante per la Roma.",
+      "id": "3d440600fd",
+      "titolo": "De Laurentiis rilancia il Napoli: \"Fatti errori. Mercato? Spero si sappia verificare cosa fare\"",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/de-laurentiis-rilancia-napoli-fatti-errori-mercato-spero-sappia-verificare-fare-2307072",
+      "estratto": "Aurelio De Laurentiis regala sempre notizie.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 70,
-      "pubblicato": "2026-12-24T20:15:37+00:00"
-    },
-    {
-      "id": "43f96083a2",
-      "titolo": "Ramos fatica nel Milan, Brambati: \"È stato venduto come punta d'area, ma non lo è mai stato\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/ramos-fatica-milan-brambati-e-venduto-punta-area-stato-2307091",
-      "estratto": "In esclusiva per MilanNews.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 70,
-      "pubblicato": "2026-12-24T20:07:56+00:00"
-    },
-    {
-      "id": "7ea7fd8dc2",
-      "titolo": "Agostinelli: \"Napoli, Esposito sarebbe ok. De Bruyne via? Ne guadagna lo spogliatoio\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/agostinelli-napoli-esposito-ok-de-bruyne-via-guadagna-spogliatoio-2306862",
-      "estratto": "Il Napoli si prepara ad una mini rivoluzione sul mercato di gennaio.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 70,
-      "pubblicato": "2026-12-24T19:15:10+00:00",
+      "pubblicato": "2026-12-24T22:38:31+00:00",
       "squadra": "Napoli"
     },
     {
-      "id": "80f2bd81d5",
-      "titolo": "La Posta del Direttore: \"Chiesa può servire alla Fiorentina?\". No e mai al posto di Mastantuono",
-      "url": "https://www.tuttomercatoweb.com/altre-notizie/posta-direttore-chiesa-servire-fiorentina-mastantuono-2304681",
-      "estratto": "Gabriele Ceccarelli (Firenze): \"Il ritorno di Chiesa a Firenze potrebbe essere utile per aiutare la Fiorentina a conquistare la salvezza?\".",
+      "id": "eef6796e2d",
+      "titolo": "Galante: \"Inter, a gennaio o un top o resto così. Calhanoglu può essere il vero acquisto\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/galante-inter-gennaio-top-resto-cosi-calhanoglu-vero-acquisto-2307022",
+      "estratto": "Come può ripartire adesso l'Inter? Che tipo di aiuti potrà avere dal mercato? Domande che si pongono in molti, anche dopo la Supercoppa conquistata dalla Lazio.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 70,
-      "pubblicato": "2026-12-24T18:53:22+00:00",
-      "squadra": "Fiorentina"
+      "pubblicato": "2026-12-24T22:00:43+00:00",
+      "squadra": "Inter Milan"
     },
     {
-      "id": "d920762c91",
-      "titolo": "Eranio: \"Milan, mi piacerebbe Ghilardi per presente e futuro. Con Gasp è cresciuto\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/eranio-milan-ghilardi-piace-presente-futuro-gasp-cresciuto-2306695",
-      "estratto": "Il Milan aspetta i giorni del mercato per piazzare i colpi giusti per continuare ad essere competitivo.",
+      "id": "441877c4aa",
+      "titolo": "Atalanta, Carnesecchi sul rivale Sportiello: \"Uno dei più sottovalutati di questi anni\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-carnesecchi-rivale-sportiello-uno-sottovalutati-anni-2307084",
+      "estratto": "Maurizio Sarri aspetta il rientro di Marco Carnesecchi (e degli altri giocatori di rientro dall'infermeria).",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 70,
-      "pubblicato": "2026-12-24T18:15:35+00:00"
+      "pubblicato": "2026-12-24T21:23:00+00:00",
+      "squadra": "Atalanta"
     },
     {
       "id": "95d7a1b480",
@@ -166,18 +122,6 @@
       "squadra": "Al Hilal"
     },
     {
-      "id": "03b74e1d48",
-      "titolo": "Mirante esalta Palladino: \"Media da Champions\". E sul Bologna in Europa: \"Perché no?\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/mirante-esalta-palladino-media-champions-bologna-europa-perche-no-2306885",
-      "estratto": "Antonio Mirante promuove il Bologna di Raffaele Palladino.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": 60,
-      "pubblicato": "2026-12-24T18:23:00+00:00",
-      "squadra": "Bologna"
-    },
-    {
       "id": "6d56d59a23",
       "titolo": "Ronaldo, gol decisivo (e infortunio) in Supercoppa saudita: l'ex Juve a un passo dalle 1000 reti",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/23-153499617/ronaldo_gol_decisivo_e_infortunio_in_supercoppa_saudita_l_ex_juve_a_un_passo_dalle_1000_reti/",
@@ -189,37 +133,38 @@
       "pubblicato": "2026-12-23T17:59:28+00:00"
     },
     {
-      "id": "d827be6151",
-      "titolo": "Serie A, svelati i sei candidati al premio di \"Player of the Month\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/serie-a-svelati-candidati-premio-player-of-the-month-2307088",
-      "estratto": "I candidati all'EA SPORTS FC Player Of The Month di dicembre sono: Barella (Inter), Mangas (Monza), Ghedjemis (Frosinone), Krstović (Atalanta), Woltemade (Juventus), Zaccagni (Lazio).",
+      "id": "ac9a65e063",
+      "titolo": "Pierfrancesco Strano: “Treviso, annata bellissima ora avanti così. Questo il nostro mercato…”",
+      "url": "https://www.tuttomercatoweb.com/a-tu-per-tu/pierfrancesco-strano-treviso-annata-bellissima-cosi-mercato-2307106",
+      "estratto": "“Sicuramente è stato un anno un anno bellissimo, perché l'anno scorso siamo riusciti a tornare ai professionisti dopo tredici anni ed è stato tutto molto emozionante, grazie al lavoro di tutti, dal presidente al mister allo staff tecnico e a tutti i ",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 40,
-      "pubblicato": "2026-12-24T19:23:31+00:00"
+      "pubblicato": "2026-12-25T00:02:02+00:00"
     },
     {
-      "id": "0a4bd99cd0",
-      "titolo": "Tchouameni scherza: \"Maignan è un maniaco dell'ordine\". Lui replica: \"Non è vero\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/tchouameni-scherza-maignan-maniaco-ordine-replica-non-vero-2306921",
-      "estratto": "Aurelien Tchouameni, centrocampista del Real Madrid, ha creato un podcast chiamato The Bridge e recentemente ha ospitato Mike Maignan e Adrien Rabiot per parlare di temi non solo riguardanti il calcio.",
+      "id": "0e2828255e",
+      "titolo": "Dybala in crisi, Cassano: \"Mettendo lui e Soulé, Gasperini li perde entrambi\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/dybala-crisi-cassano-mettendo-soule-gasperini-perde-entrambi-2307096",
+      "estratto": "È giunto il momento di mettere in discussione a livello di titolarità Paulo Dybala? È di questo avviso l'ex fantasista giallorosso, Antonio Cassano, che al podcast Viva el Futbol ha spiegato: \"La Roma è in calo, perché nell'idea di Gasperini devi via",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": 40,
-      "pubblicato": "2026-12-24T18:38:24+00:00"
+      "pubblicato": "2026-12-24T22:08:00+00:00"
     },
     {
-      "id": "c61de9e531",
-      "titolo": "Jurgen Klopp, denti e capelli rifatti: \"È la cosa su di me più cercata su Google\"",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/jurgen-klopp-denti-capelli-rifatti-e-cercata-google-2307056",
-      "estratto": "Nessun problema per Jurgen Klopp nell'ammettere quello che in tanti gli hanno chiesto, riguardo a denti e capelli rifatti.",
-      "fonte": "TMW",
-      "serie": "Serie A",
+      "id": "0588efa84a",
+      "titolo": "L'accordo di Richarlison per giocare al fianco di Mo Salah: il Trabzonspor svela le cifre esatte dello stipendio dell'attaccante dopo il trasferimento da 10 milioni di sterline per porre fine al suo esilio da separato in casa, mentre il brasiliano lancia una frecciata d'addio a 'coloro che mi hanno deluso' al Tottenham",
+      "url": "https://www.dailymail.com/sport/football/article-16393053/Richarlisons-deal-play-alongside-Mo-Salah-Trabzonspor-reveal-exact-details-strikers-salary-agreed-10m-end-outcast-exile-Brazilian-sends-parting-shot-let-Tottenham.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Sono stati resi noti i dettagli dell'accordo tra Richarlison e il Trabzonspor, dopo che il giocatore ha accettato di lasciare il Tottenham per raggiungere Mo Salah nella formazione turca.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
       "citazione": true,
       "punteggio": 40,
-      "pubblicato": "2026-12-24T17:56:00+00:00"
+      "pubblicato": "2026-12-24T21:00:49+00:00",
+      "squadra": "Trabzonspor"
     },
     {
       "id": "f7dfaea262",
@@ -323,27 +268,27 @@
       "pubblicato": "2026-12-23T07:43:31+00:00"
     },
     {
-      "id": "129536d512",
-      "titolo": "Solo DUE giocatori dell'Arsenal nella formazione ideale di metà stagione della Premier League di Gary Neville e Jamie Carragher: la leggenda del Liverpool afferma che la scarsa rappresentanza della capolista dimostra che \"non c'è nulla che spicchi\" nel massimo campionato",
-      "url": "https://www.dailymail.com/sport/football/article-16386563/TWO-Arsenal-players-Gary-Neville-Jamie-Carragher-Premier-League-team-season-Liverpool.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Nonostante l'Arsenal stia provando la fuga sulle rivali, c'è penuria di stelle dei Gunners nelle scelte di Carragher e Neville con l'avvicinarsi del giro di boa stagionale.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2026-12-21T22:51:22+00:00",
-      "squadra": "Arsenal"
-    },
-    {
-      "id": "d1dfef2e31",
-      "titolo": "Roma, 964,8 milioni di buco dal 2018 fino a ora. E in estate ne sono stati spesi altri 100",
-      "url": "https://www.tuttomercatoweb.com/serie-a/roma-964-8-buco-2018-ora-estate-spesi-100-2306985",
-      "estratto": "\"Io e Gasperini abbiamo ereditato una situazione con vincoli reali: ci sono paletti finanziari da rispettare per uscire dal piano a fine giugno.",
+      "id": "1d1e3e42ba",
+      "titolo": "Fiorentina, è una carneficina: costi a 280 milioni, -136,4 di buco. E l'anno prossimo...",
+      "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-carneficina-costi-280-milioni-136-4-buco-prossimo-2307021",
+      "estratto": "Rocco Commisso lo aveva sempre detto.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 30,
-      "pubblicato": "2026-12-24T19:30:13+00:00"
+      "pubblicato": "2026-12-24T22:30:39+00:00",
+      "squadra": "Fiorentina"
+    },
+    {
+      "id": "431cf67c3f",
+      "titolo": "Piaceva in Serie A, è meteora in Spagna: Elliott chiede l'interruzione del prestito al Valencia",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/piaceva-serie-a-meteora-spagna-elliott-chiede-interruzione-prestito-valencia-2307098",
+      "estratto": "Secondo quanto riportato da The Athletic, Harvey Elliott ha chiesto l'interruzione anticipata del prestito al Valencia.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 30,
+      "pubblicato": "2026-12-24T21:52:21+00:00"
     },
     {
       "id": "a21ffe0c0a",
@@ -500,38 +445,92 @@
       "pubblicato": "2026-12-23T18:32:09+00:00"
     },
     {
-      "id": "7dd9cce087",
-      "titolo": "Il PSG ha speso 828,6 milioni di euro in quattro anni. Poi ha iniziato a vincere",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/psg-speso-828-6-euro-anni-iniziato-vincere-2306990",
-      "estratto": "Vincere aiuta a pareggiare le spese, ma anche i ricavi commerciali sono una bella botta e quelli parigini equivalgono a quasi metà del fatturato organico: 372 milioni di euro.",
+      "id": "84b3efe5eb",
+      "titolo": "In anteprima tutte le venti lettere di Natale degli allenatori di Serie A coi desideri sul calciomercato! Chi chiede rinforzi, chi li pretende, chi non vuol far partire i big, chi ha problemi coi conti: tutto svelato, club per club",
+      "url": "https://www.tuttomercatoweb.com/editoriale/anteprima-venti-lettere-natale-allenatori-serie-desideri-calciomercato-chiede-rinforzi-pretende-vuol-2306685",
+      "estratto": "Venti allenatori in cerca di un dono felice.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2026-12-24T20:00:11+00:00"
+      "pubblicato": "2026-12-25T00:15:00+00:00"
     },
     {
-      "id": "7802166d2d",
-      "titolo": "Villarreal ok, Tottenham -420 milioni in 7 anni. Bruges miracolo, francesi a rischio",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/villarreal-ok-tottenham-420-7-anni-bruges-miracolo-francesi-rischio-2306988",
-      "estratto": "Sapere dove si è e sperare di fare qualcosa di storico.",
+      "id": "05a171ab54",
+      "titolo": "25 dicembre 1973, il secondo Pallone d'Oro di Johan Cruijff. Davanti a Zoff",
+      "url": "https://www.tuttomercatoweb.com/accadde-oggi/25-dicembre-1973-pallone-oro-johan-cruijff-zoff-2306601",
+      "estratto": "Il 25 dicembre 1973, proprio nel giorno di Natale, France Football assegna il Pallone d'Oro a Johan Cruijff.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2026-12-24T19:45:27+00:00"
+      "pubblicato": "2026-12-24T23:00:55+00:00"
     },
     {
-      "id": "c474f38ebe",
-      "titolo": "L'Atletico Madrid fattura la metà di Real Madrid e Barcellona. Ma qualche volta vince",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/atletico-madrid-fattura-real-madrid-barcellona-vince-2306981",
-      "estratto": "Come combattere con due super potenze come Real Madrid e Barcellona, magari vincendo LaLiga? È il miracolo di Diego Pablo Simeone con il suo Atletico Madrid, considerando che non ha nemmeno metà dei ricavi delle due vere big di Spagna.",
+      "id": "8c7df86ed1",
+      "titolo": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 24 dicembre",
+      "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-i-stop-indiscrezioni-trattative-retroscena-24-dicembre-2307062",
+      "estratto": "INTER, IL RINNOVO DI CALHANOGLU SEMPRE PIU' VICINO.",
       "fonte": "TMW",
-      "serie": "Estero",
+      "serie": "Serie A",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2026-12-24T19:07:04+00:00",
-      "squadra": "Atlético"
+      "pubblicato": "2026-12-24T23:00:00+00:00"
+    },
+    {
+      "id": "1ac96dfac5",
+      "titolo": "Sorpresa Lecce, scelto Bonucci per la panchina. Ma il legame con la FIGC è un problema",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/sorpresa-lecce-scelto-bonucci-panchina-legame-figc-problema-2307077",
+      "estratto": "Prima Fabio Liverani, poi Fabio Cannavaro e infine Dejan Stankovic, Andrea Pirlo e Guillermo Giacomazzi.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T22:53:34+00:00"
+    },
+    {
+      "id": "daad3da1cc",
+      "titolo": "Come lavorano le migliori d'Europa sul mercato? Tanti club in rosso fuoco, ma ci sono altri miracoli",
+      "url": "https://www.tuttomercatoweb.com/serie-a/lavorano-migliori-europa-mercato-tanti-club-rosso-fuoco-miracoli-2307038",
+      "estratto": "Nessuno lo direbbe, ma il Manchester City è diventato un club virtuoso dopo gli anni fino al 2018, quelli che rischiano di pesare e di far retrocedere il club.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T22:45:03+00:00"
+    },
+    {
+      "id": "cd00f240c5",
+      "titolo": "Come fanno le squadre turche a permettersi Osimhen o Lukaku? Ci pensa lo stato",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/squadre-turche-permettersi-osimhen-lukaku-pensa-2307016",
+      "estratto": "Come fanno le squadre turche a reggere stipendi straordinari come quelli di Victor Osimhen oppure di Romelu Lukaku? È semplice ma non scontato, perché i contratti vengono spesso redatti in lira turca e dal 2022, in Turchia, i bilanci sono redatti sec",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T21:45:58+00:00"
+    },
+    {
+      "id": "72413a6917",
+      "titolo": "Cosa funziona e cosa non convince del nuovo corso arbitrale. Per ora Orsato è da 6",
+      "url": "https://www.tuttomercatoweb.com/serie-a/funziona-on-convince-corso-arbitrale-orsato-2306902",
+      "estratto": "Il voto è 6.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T21:38:00+00:00"
+    },
+    {
+      "id": "f305225a31",
+      "titolo": "La galassia Red Bull è sempre in utile: per Lipsia e Salisburgo vincere è secondario",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/galassia-red-bull-utile-lipsia-salisburgo-vincere-secondario-2307009",
+      "estratto": "La Red Bull è entrata nel mercato calcistico europeo in punta di piedi.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T21:15:10+00:00"
     },
     {
       "id": "e938f9e7c5",
@@ -544,18 +543,6 @@
       "punteggio": 0,
       "pubblicato": "2026-12-24T18:06:09+00:00",
       "squadra": "Real Madrid"
-    },
-    {
-      "id": "98b0eadd22",
-      "titolo": "Richarlison verso il trasferimento al Trabzonspor dopo l'accordo trovato con il Tottenham",
-      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-      "estratto": "Richarlison ha completato il suo trasferimento al Trabzonspor dal Tottenham, come annunciato dal club di Premier League.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-24T16:24:06+00:00",
-      "squadra": "Trabzonspor"
     },
     {
       "id": "dce55f1e7f",
@@ -659,6 +646,18 @@
       "pubblicato": "2026-12-24T09:20:00+00:00"
     },
     {
+      "id": "28c6ef3376",
+      "titolo": "Classifica dei maglioni di Natale più brutti del calcio: Arsenal, Liverpool, Manchester United e altri",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "estratto": "È il periodo più meraviglioso dell'anno! Esaminiamo i maglioni più eleganti e stravaganti che i club di calcio hanno realizzato per i tifosi da indossare durante le festività.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T08:57:04+00:00",
+      "squadra": "Arsenal"
+    },
+    {
       "id": "c3fe28029e",
       "titolo": "Gattuso, un uomo che stravince",
       "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/24-153503884/gattuso_un_uomo_che_stravince/",
@@ -701,6 +700,18 @@
       "citazione": false,
       "punteggio": 0,
       "pubblicato": "2026-12-24T08:28:06+00:00"
+    },
+    {
+      "id": "75dbeac8d8",
+      "titolo": "Raimondo, partita aperta: il Bologna vuole riportarlo a casa e chiede garanzie",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/24-153503670/raimondo_partita_aperta_il_bologna_vuole_riportarlo_a_casa_e_chiede_garanzie/",
+      "estratto": "L’arrivo di Abraham a Frosinone cambia gli scenari: il club al lavoro per anticipare il suo rientro. A giugno tornerà sicuramente per fine prestito ma non basta",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-24T08:21:06+00:00",
+      "squadra": "Bologna"
     },
     {
       "id": "0c83646db2",
@@ -961,28 +972,28 @@
       "pubblicato": "2026-12-22T17:58:10+00:00"
     },
     {
-      "id": "096c509b37",
-      "titolo": "I campioni del Manchester United NON hanno clausole per la retrocessione in caso di discesa in Championship, con il monte ingaggi attuale dei Red Devils pari a 302 MILIONI di sterline",
-      "url": "https://www.dailymail.com/sport/football/article-16386149/Manchester-United-NO-relegation-clauses-drop-Championship.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Al momento, il monte ingaggi annuale del club ammonta a circa 302 milioni di sterline, con gli ultimi risultati finanziari che mostrano un incremento dell'8,6% nello stesso periodo, toccando i 79,9 milioni per il trimestre.",
+      "id": "0c58179ee6",
+      "titolo": "Paul Scholes consiglia al Man United di ingaggiare in prestito il trentottenne Robert Lewandowski per salvarli dalla retrocessione, dopo che le preoccupazioni della moglie sulla nuova vita a Chicago in seguito al trasferimento in MLS",
+      "url": "https://www.dailymail.com/sport/football/article-16390581/paul-scholes-manchester-united-robert-lewandowski-chicago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Paul Scholes ha suggerito Robert Lewandowski come potenziale acquisto in prestito per il Manchester United, e le recenti dichiarazioni della moglie del trentottenne attaccante potrebbero alimentare qualche speranza.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -80,
-      "pubblicato": "2026-12-21T23:13:32+00:00",
+      "punteggio": -100,
+      "pubblicato": "2026-12-23T10:40:25+00:00",
       "squadra": "Man Utd"
     },
     {
-      "id": "e03c0a25e3",
-      "titolo": "Marianella: \"La Fiorentina non rischia la B. Mastantuono deve essere la certezza\"",
-      "url": "https://www.tuttomercatoweb.com/serie-a/marianella-la-fiorentina-rischia-b-mastantuono-certezza-2307082",
-      "estratto": "Massimo Marianella, giornalista di Sky Sport, è intervenuto ai microfoni di Radio FirenzeViola, parlando così della situazione della Fiorentina e dell'espulsione di Oulai contro il Bologna: \"Quello che ha fatto è abbastanza incredibile, trovo inimmag",
+      "id": "c2ab359db2",
+      "titolo": "Inter, Zanetti: \"Lautaro vuole sempre di più. Nico Paz? Ha un futuro enorme davanti a sé\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/inter-zanetti-lautaro-vuole-piu-nico-paz-enorme-se-2307097",
+      "estratto": "Javier Zanetti, vicepresidente dell'Inter, è intervenuto ai microfoni di DirecTV, parlando così di Lautaro Martinez e della possibilità che sia lui l'erede di Messi e che vesta la 10 dell'Argentina: \"Rappresenta tantissimo, perché i campioni straordi",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": -130,
-      "pubblicato": "2026-12-24T18:08:28+00:00",
-      "squadra": "Fiorentina"
+      "pubblicato": "2026-12-24T21:08:13+00:00",
+      "squadra": "Inter Milan"
     },
     {
       "id": "dc6a499c1b",
@@ -995,18 +1006,6 @@
       "punteggio": -130,
       "pubblicato": "2026-12-24T14:37:27+00:00",
       "squadra": "Napoli"
-    },
-    {
-      "id": "0172915c06",
-      "titolo": "Acerbi il retroscena di mercato, la stoccata all'Inter e il futuro dopo l'addio al calcio: \"Ho deciso cosa farò\"",
-      "url": "https://www.corrieredellosport.it/news/calcio/2026/12/24-153505925/acerbi_il_retroscena_di_mercato_la_stoccata_all_inter_e_il_futuro_dopo_l_addio_al_calcio_ho_deciso_cosa_far/",
-      "estratto": "L'ex difensore a tutto campo: ha parlato anche del rapporto con i tifosi della Lazio e della corsa Scudetto",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": true,
-      "punteggio": -130,
-      "pubblicato": "2026-12-24T10:28:10+00:00",
-      "squadra": "Inter Milan"
     },
     {
       "id": "230f3a4b52",
@@ -1033,28 +1032,52 @@
       "squadra": "Man City"
     },
     {
-      "id": "a0f0213a60",
-      "titolo": "Lazio, il momento della gioia. Il Milan sceglie il difensore",
-      "url": "https://www.tuttomercatoweb.com/serie-a/lazio-gioia-milan-sceglie-difensore-2307093",
-      "estratto": "Nel corso del TMW News di oggi spazio a tutte le considerazioni sulla Lazio reduce dalla conquista della supercoppa a San Siro contro l'Inter.",
+      "id": "5ef8e43fe9",
+      "titolo": "Atalanta, i Percassi fuoriclasse nei conti. Oltre 222 milioni guadagnati negli ultimi sette anni",
+      "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-percassi-fuoriclasse-conti-222-guadagnati-ultimi-2307014",
+      "estratto": "Un’azienda padronale che ha cambiato faccia.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -170,
-      "pubblicato": "2026-12-24T19:00:03+00:00",
+      "pubblicato": "2026-12-24T21:30:25+00:00",
+      "squadra": "Atalanta"
+    },
+    {
+      "id": "743bffb9bc",
+      "titolo": "Mastantuono adesso è diventato un caso: cosa può succedere a gennaio con la Fiorentina",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/24-153502202/mastantuono_adesso_diventato_un_caso_cosa_pu_succedere_a_gennaio_con_la_fiorentina/",
+      "estratto": "Un altro temporale sui viola. Contattato il Real: a gennaio vertice per decidere cosa fare. Due panchine di fila e il ruolo: l’argentino si lamenta",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -170,
+      "pubblicato": "2026-12-24T06:42:27+00:00",
+      "squadra": "Fiorentina"
+    },
+    {
+      "id": "04af3f41e1",
+      "titolo": "Diogo Leite, lacrime di gioia dopo il primo trofeo con la Lazio, conquistato da protagonista",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/23-153498865/diogo_leite_lacrime_di_gioia_dopo_il_primo_trofeo_con_la_lazio_conquistato_da_protagonista/",
+      "estratto": "A fine partita il difensore portoghese, tra i migliori in campo, si è sciolto in un pianto liberatorio sotto il settore dei tifosi biancocelesti: prestazione e numeri top",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -170,
+      "pubblicato": "2026-12-23T16:32:18+00:00",
       "squadra": "Lazio"
     },
     {
-      "id": "1da152b93b",
-      "titolo": "Arsenal, il modello Kroenke è sempre in negativo (ma di poco). Speso tantissimo per calciatori",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/arsenal-modello-kroenke-negativo-ma-poco-speso-tantissimi-giocatori-2306977",
-      "estratto": "Investire, investire e ancora investire.",
-      "fonte": "TMW",
+      "id": "98b0eadd22",
+      "titolo": "Richarlison verso il trasferimento al Trabzonspor dopo l'accordo trovato con il Tottenham",
+      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+      "estratto": "Richarlison ha completato il suo trasferimento al Trabzonspor dal Tottenham, come annunciato dal club di Premier League.",
+      "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -200,
-      "pubblicato": "2026-12-24T18:45:34+00:00",
-      "squadra": "Arsenal"
+      "pubblicato": "2026-12-24T16:24:06+00:00",
+      "squadra": "Trabzonspor"
     },
     {
       "id": "f123067975",
@@ -1067,18 +1090,6 @@
       "punteggio": -200,
       "pubblicato": "2026-12-24T12:05:42+00:00",
       "squadra": "Chelsea"
-    },
-    {
-      "id": "75dbeac8d8",
-      "titolo": "Raimondo, partita aperta: il Bologna vuole riportarlo a casa e chiede garanzie",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/bologna/2026/12/24-153503670/raimondo_partita_aperta_il_bologna_vuole_riportarlo_a_casa_e_chiede_garanzie/",
-      "estratto": "L’arrivo di Abraham a Frosinone cambia gli scenari: il club al lavoro per anticipare il suo rientro. A giugno tornerà sicuramente per fine prestito ma non basta",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-24T08:21:06+00:00",
-      "squadra": "Bologna"
     },
     {
       "id": "6d8508f8bb",
@@ -1105,6 +1116,18 @@
       "squadra": "Al Nassr"
     },
     {
+      "id": "fde0b43ee7",
+      "titolo": "Arteta non affretterà il rientro di Bukayo Saka in campo con l'Arsenal",
+      "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
+      "estratto": "Mikel Arteta fornisce un aggiornamento sulle condizioni di Bukayo Saka mentre l'esterno inglese si avvicina al ritorno in campo.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -200,
+      "pubblicato": "2026-12-23T16:36:54+00:00",
+      "squadra": "Arsenal"
+    },
+    {
       "id": "87f1822e2b",
       "titolo": "Come appare il Real Madrid a sei mesi dal nuovo regno di José Mourinho alla guida dei giganti della Liga",
       "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
@@ -1117,15 +1140,15 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "e20179a607",
-      "titolo": "Classifica della difficoltà delle partite festive in Premier League: il Man United fanalino di coda deve approfittare degli impegni ostici delle rivali per la salvezza, il Tottenham affronta un calendario da incubo e l'Arsenal potrebbe allungare in vetta già a inizio gennaio",
-      "url": "https://www.dailymail.com/sport/football/article-16390535/Festive-fixture-difficulty-rankings-Good-news-rock-bottom-Man-Utd.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Certamente non è il periodo più bello dell'anno per i Red Devils, che saranno ultimi in classifica in Premier League il giorno di Natale dopo la sconfitta di domenica contro l'Arsenal.",
+      "id": "d7eb360f4f",
+      "titolo": "Il Manchester United aggiunge Ivan Toney agli obiettivi di mercato di gennaio per evitare la retrocessione - ma i Red Devils dovrebbero pagare all'attaccante 1,2 MILIONI DI STERLINE A SETTIMANA per eguagliare il suo stipendio all'Al-Ahli",
+      "url": "https://www.dailymail.com/sport/football/article-16389529/Man-United-transfer-news-Ivan-Toney.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "SIMON JONES: Il Manchester United ha aggiunto Ivan Toney alla sua lunga lista di potenziali obiettivi per gennaio. Il trentenne attaccante inglese è felice in Arabia Saudita, dove si è dimostrato prolifico.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -300,
-      "pubblicato": "2026-12-23T13:08:36+00:00",
+      "pubblicato": "2026-12-23T00:09:56+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1141,40 +1164,40 @@
       "squadra": "Napoli"
     },
     {
-      "id": "ade8775b89",
-      "titolo": "Acerbi duro: \"Inter triste, non la riconosco più. Tre volte più forte degli altri ma...\"",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/24-153504265/acerbi_duro_inter_triste_non_la_riconosco_pi_tre_volte_pi_forte_degli_altri_ma_/",
-      "estratto": "L'ex difensore nerazzurro: \"Mancano lo spirito e il morale: lo Scudetto ha mascherato le difficoltà\"",
-      "fonte": "Tuttosport",
+      "id": "0172915c06",
+      "titolo": "Acerbi il retroscena di mercato, la stoccata all'Inter e il futuro dopo l'addio al calcio: \"Ho deciso cosa farò\"",
+      "url": "https://www.corrieredellosport.it/news/calcio/2026/12/24-153505925/acerbi_il_retroscena_di_mercato_la_stoccata_all_inter_e_il_futuro_dopo_l_addio_al_calcio_ho_deciso_cosa_far/",
+      "estratto": "L'ex difensore a tutto campo: ha parlato anche del rapporto con i tifosi della Lazio e della corsa Scudetto",
+      "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": true,
       "punteggio": -330,
-      "pubblicato": "2026-12-24T09:45:59+00:00",
+      "pubblicato": "2026-12-24T10:28:10+00:00",
       "squadra": "Inter Milan"
     },
     {
-      "id": "743bffb9bc",
-      "titolo": "Mastantuono adesso è diventato un caso: cosa può succedere a gennaio con la Fiorentina",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/24-153502202/mastantuono_adesso_diventato_un_caso_cosa_pu_succedere_a_gennaio_con_la_fiorentina/",
-      "estratto": "Un altro temporale sui viola. Contattato il Real: a gennaio vertice per decidere cosa fare. Due panchine di fila e il ruolo: l’argentino si lamenta",
+      "id": "8b22f0ba42",
+      "titolo": "Mastantuono insoddisfatto, è tensione con la Fiorentina: futuro incerto",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/23-153500982/mastantuono_insoddisfatto_tensione_con_la_fiorentina_futuro_incerto/",
+      "estratto": "Il fantasista di proprietà del Real Madrid, partito dalla panchina nell'ultimo match contro il Bologna, è insoddisfatto per il minutaggio accumulato in maglia viola",
       "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -370,
-      "pubblicato": "2026-12-24T06:42:27+00:00",
+      "pubblicato": "2026-12-23T22:11:00+00:00",
       "squadra": "Fiorentina"
     },
     {
-      "id": "04af3f41e1",
-      "titolo": "Diogo Leite, lacrime di gioia dopo il primo trofeo con la Lazio, conquistato da protagonista",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/23-153498865/diogo_leite_lacrime_di_gioia_dopo_il_primo_trofeo_con_la_lazio_conquistato_da_protagonista/",
-      "estratto": "A fine partita il difensore portoghese, tra i migliori in campo, si è sciolto in un pianto liberatorio sotto il settore dei tifosi biancocelesti: prestazione e numeri top",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
+      "id": "79382531bd",
+      "titolo": "Enzo Maresca: il Man City deve ritrovare la forma di inizio stagione per lottare per i trofei",
+      "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
+      "estratto": "Il manager del Manchester City, Enzo Maresca, ammette che la sua squadra deve ritrovare la continuità mostrata a inizio stagione per poter competere per i titoli.",
+      "fonte": "ESPN",
+      "serie": "Estero",
       "citazione": false,
-      "punteggio": -370,
-      "pubblicato": "2026-12-23T16:32:18+00:00",
-      "squadra": "Lazio"
+      "punteggio": -400,
+      "pubblicato": "2026-12-24T21:30:26+00:00",
+      "squadra": "Man City"
     },
     {
       "id": "e04c715b94",
@@ -1189,28 +1212,16 @@
       "squadra": "Liverpool "
     },
     {
-      "id": "28c6ef3376",
-      "titolo": "Classifica dei maglioni di Natale più brutti del calcio: Arsenal, Liverpool, Manchester United e altri",
-      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "estratto": "È il periodo più meraviglioso dell'anno! Esaminiamo i maglioni più eleganti e stravaganti che i club di calcio hanno realizzato per i tifosi da indossare durante le festività.",
+      "id": "8c0de6286e",
+      "titolo": "Piero Hincapié firma un nuovo contratto a lungo termine con l'Arsenal",
+      "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
+      "estratto": "Piero Hincapié ha firmato un nuovo contratto a lungo termine con l'Arsenal, come confermato dal club mercoledì.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -400,
-      "pubblicato": "2026-12-24T08:57:04+00:00",
+      "pubblicato": "2026-12-23T15:42:39+00:00",
       "squadra": "Arsenal"
-    },
-    {
-      "id": "cbe8640020",
-      "titolo": "L'accordo con Nico O'Reilly dimostra che il Man City è attrattivo nonostante le accuse, dice Enzo Maresca",
-      "url": "https://www.espn.com/soccer/story/_/id/50865809/nico-oreilly-enzo-maresca-man-city",
-      "estratto": "Enzo Maresca ha dichiarato che la decisione di Nico O'Reilly di firmare un nuovo contratto con il Manchester City è la prova che il club resta una destinazione ambita.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -400,
-      "pubblicato": "2026-12-23T11:43:58+00:00",
-      "squadra": "Man City"
     },
     {
       "id": "b88126656e",
@@ -1225,39 +1236,15 @@
       "squadra": "Chelsea"
     },
     {
-      "id": "9e8a900dac",
-      "titolo": "Endrick potrebbe lasciare il Real Madrid a gennaio?",
-      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
-      "estratto": "Nedum Onuoha analizza la situazione \"delicata\" vissuta da Endrick al Real Madrid, mentre José Mourinho continua a concedergli un minutaggio ridotto.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -400,
-      "pubblicato": "2026-12-22T00:18:19+00:00",
-      "squadra": "Real Madrid"
-    },
-    {
-      "id": "0c58179ee6",
-      "titolo": "Paul Scholes consiglia al Man United di ingaggiare in prestito il trentottenne Robert Lewandowski per salvarli dalla retrocessione, dopo che le preoccupazioni della moglie sulla nuova vita a Chicago in seguito al trasferimento in MLS",
-      "url": "https://www.dailymail.com/sport/football/article-16390581/paul-scholes-manchester-united-robert-lewandowski-chicago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Paul Scholes ha suggerito Robert Lewandowski come potenziale acquisto in prestito per il Manchester United, e le recenti dichiarazioni della moglie del trentottenne attaccante potrebbero alimentare qualche speranza.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -500,
-      "pubblicato": "2026-12-23T10:40:25+00:00",
-      "squadra": "Man Utd"
-    },
-    {
-      "id": "1c7a1919fb",
-      "titolo": "Inter, da cosa dipende l'affondo su Le Normand: si studia la formula giusta con l'Atletico",
-      "url": "https://www.tuttomercatoweb.com/serie-a/inter-dipende-affondo-normand-studia-formula-giusta-2307078",
-      "estratto": "L'Inter si lecca le ferite dopo la sconfitta rimediata in Supercoppa contro la Lazio.",
-      "fonte": "TMW",
+      "id": "ade8775b89",
+      "titolo": "Acerbi duro: \"Inter triste, non la riconosco più. Tre volte più forte degli altri ma...\"",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/24-153504265/acerbi_duro_inter_triste_non_la_riconosco_pi_tre_volte_pi_forte_degli_altri_ma_/",
+      "estratto": "L'ex difensore nerazzurro: \"Mancano lo spirito e il morale: lo Scudetto ha mascherato le difficoltà\"",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -570,
-      "pubblicato": "2026-12-24T18:00:00+00:00",
+      "citazione": true,
+      "punteggio": -530,
+      "pubblicato": "2026-12-24T09:45:59+00:00",
       "squadra": "Inter Milan"
     },
     {
@@ -1273,15 +1260,15 @@
       "squadra": "Napoli"
     },
     {
-      "id": "8b22f0ba42",
-      "titolo": "Mastantuono insoddisfatto, è tensione con la Fiorentina: futuro incerto",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2026/12/23-153500982/mastantuono_insoddisfatto_tensione_con_la_fiorentina_futuro_incerto/",
-      "estratto": "Il fantasista di proprietà del Real Madrid, partito dalla panchina nell'ultimo match contro il Bologna, è insoddisfatto per il minutaggio accumulato in maglia viola",
-      "fonte": "Corriere dello Sport",
+      "id": "8da9c491ac",
+      "titolo": "Clamoroso Mastantuono, già via dalla Fiorentina? Il prestito può essere interrotto",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/fiorentina/2026/12/23-153500437/clamoroso_mastantuono_gi_via_dalla_fiorentina_il_prestito_pu_essere_interrotto/",
+      "estratto": "Malcontento dell’argentino per ruolo tattico e scarso minutaggio con Vanoli: contatti tra società viola e Real Madrid",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -570,
-      "pubblicato": "2026-12-23T22:11:00+00:00",
+      "pubblicato": "2026-12-23T19:43:21+00:00",
       "squadra": "Fiorentina"
     },
     {
@@ -1297,16 +1284,16 @@
       "squadra": "Liverpool "
     },
     {
-      "id": "fde0b43ee7",
-      "titolo": "Arteta non affretterà il rientro di Bukayo Saka in campo con l'Arsenal",
-      "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
-      "estratto": "Mikel Arteta fornisce un aggiornamento sulle condizioni di Bukayo Saka mentre l'esterno inglese si avvicina al ritorno in campo.",
+      "id": "cbe8640020",
+      "titolo": "L'accordo con Nico O'Reilly dimostra che il Man City è attrattivo nonostante le accuse, dice Enzo Maresca",
+      "url": "https://www.espn.com/soccer/story/_/id/50865809/nico-oreilly-enzo-maresca-man-city",
+      "estratto": "Enzo Maresca ha dichiarato che la decisione di Nico O'Reilly di firmare un nuovo contratto con il Manchester City è la prova che il club resta una destinazione ambita.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -600,
-      "pubblicato": "2026-12-23T16:36:54+00:00",
-      "squadra": "Arsenal"
+      "pubblicato": "2026-12-23T11:43:58+00:00",
+      "squadra": "Man City"
     },
     {
       "id": "fc013dfd1d",
@@ -1321,39 +1308,27 @@
       "squadra": "Chelsea"
     },
     {
-      "id": "5b28805ebb",
-      "titolo": "Il legale del Manchester City, Lord Pannick, conferma che il ricorso contro il verdetto di colpevolezza \"è del tutto concluso\": a gennaio attesa la decisione sul clamoroso caso di Premier League",
-      "url": "https://www.dailymail.com/sport/football/article-16386739/Man-City-lawyer-Lord-Pannick-confirms-appeal-against-guilty-verdict-finished-decision-seismic-Premier-League-case-set-reached-January.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Lord Pannick KC, che ha guidato la difesa del Manchester City durante l'intero procedimento, è stato visto lasciare sorridente il centro arbitrale Sports Resolutions lunedì.",
+      "id": "0fd7a2cba4",
+      "titolo": "Senne Lammens rivela che il regime di allenamento di Mauricio Pochettino è stato un \"grande shock\" - e ammette che i giocatori del Man United facevano \"quello che volevano\" in palestra prima delle partite",
+      "url": "https://www.dailymail.com/sport/football/article-16391055/Senne-Lammens-reveals-Mauricio-Pochettinos-training-regime-came-big-shock.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Senne Lammens si è espresso sui cambiamenti introdotti da Mauricio Pochettino nelle sessioni di allenamento del Manchester United, ammettendo che i nuovi metodi sono stati inizialmente un \"grande shock\".",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": true,
-      "punteggio": -600,
-      "pubblicato": "2026-12-22T09:48:03+00:00",
-      "squadra": "Man City"
-    },
-    {
-      "id": "d7eb360f4f",
-      "titolo": "Il Manchester United aggiunge Ivan Toney agli obiettivi di mercato di gennaio per evitare la retrocessione - ma i Red Devils dovrebbero pagare all'attaccante 1,2 MILIONI DI STERLINE A SETTIMANA per eguagliare il suo stipendio all'Al-Ahli",
-      "url": "https://www.dailymail.com/sport/football/article-16389529/Man-United-transfer-news-Ivan-Toney.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "SIMON JONES: Il Manchester United ha aggiunto Ivan Toney alla sua lunga lista di potenziali obiettivi per gennaio. Il trentenne attaccante inglese è felice in Arabia Saudita, dove si è dimostrato prolifico.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -700,
-      "pubblicato": "2026-12-23T00:09:56+00:00",
+      "punteggio": -760,
+      "pubblicato": "2026-12-24T12:56:32+00:00",
       "squadra": "Man Utd"
     },
     {
-      "id": "8abba612a0",
-      "titolo": "Calhanoglu-Inter, il futuro è deciso: è vicinissimo alla firma del rinnovo",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/24-153507040/calhanoglu-inter_il_futuro_deciso_vicinissimo_alla_firma_del_rinnovo/",
-      "estratto": "Nel mentre, Dimarco sarà valutato alla ripresa, Carlos Augusto si è invece allenato pure ieri",
-      "fonte": "Tuttosport",
+      "id": "169b6b081a",
+      "titolo": "Inter e Calhanoglu, il matrimonio prosegue: a gennaio la firma sul rinnovo fino al 2029",
+      "url": "https://www.tuttomercatoweb.com/i-fatti-del-giorno/inter-calhanoglu-matrimonio-prosegue-gennaio-firma-rinnovo-2029-2307068",
+      "estratto": "Hakan Calhanoglu e l'Inter non sono mai stati così vicini alla fumata bianca per il rinnovo di contratto del turco.",
+      "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -770,
-      "pubblicato": "2026-12-24T12:31:26+00:00",
+      "pubblicato": "2026-12-24T22:23:29+00:00",
       "squadra": "Inter Milan"
     },
     {
@@ -1369,18 +1344,6 @@
       "squadra": "Napoli"
     },
     {
-      "id": "8da9c491ac",
-      "titolo": "Clamoroso Mastantuono, già via dalla Fiorentina? Il prestito può essere interrotto",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/fiorentina/2026/12/23-153500437/clamoroso_mastantuono_gi_via_dalla_fiorentina_il_prestito_pu_essere_interrotto/",
-      "estratto": "Malcontento dell’argentino per ruolo tattico e scarso minutaggio con Vanoli: contatti tra società viola e Real Madrid",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -770,
-      "pubblicato": "2026-12-23T19:43:21+00:00",
-      "squadra": "Fiorentina"
-    },
-    {
       "id": "1a07179283",
       "titolo": "Crisi natalizia per il Liverpool: QUATTRO big potrebbero saltare la trasferta di Boxing Day a Hull, con Virgil van Dijk in dubbio per infortunio e Victor Munoz assente in allenamento per malattia",
       "url": "https://www.dailymail.com/sport/football/article-16391197/liverpool-sickness-four-players-struggling.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1393,16 +1356,16 @@
       "squadra": "Liverpool "
     },
     {
-      "id": "8c0de6286e",
-      "titolo": "Piero Hincapié firma un nuovo contratto a lungo termine con l'Arsenal",
-      "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
-      "estratto": "Piero Hincapié ha firmato un nuovo contratto a lungo termine con l'Arsenal, come confermato dal club mercoledì.",
-      "fonte": "ESPN",
+      "id": "5b28805ebb",
+      "titolo": "Il legale del Manchester City, Lord Pannick, conferma che il ricorso contro il verdetto di colpevolezza \"è del tutto concluso\": a gennaio attesa la decisione sul clamoroso caso di Premier League",
+      "url": "https://www.dailymail.com/sport/football/article-16386739/Man-City-lawyer-Lord-Pannick-confirms-appeal-against-guilty-verdict-finished-decision-seismic-Premier-League-case-set-reached-January.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Lord Pannick KC, che ha guidato la difesa del Manchester City durante l'intero procedimento, è stato visto lasciare sorridente il centro arbitrale Sports Resolutions lunedì.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": false,
+      "citazione": true,
       "punteggio": -800,
-      "pubblicato": "2026-12-23T15:42:39+00:00",
-      "squadra": "Arsenal"
+      "pubblicato": "2026-12-22T09:48:03+00:00",
+      "squadra": "Man City"
     },
     {
       "id": "4376eb72e7",
@@ -1417,15 +1380,27 @@
       "squadra": "Chelsea"
     },
     {
-      "id": "46d08569ea",
-      "titolo": "L'Inter per rimediare al flop mercato: un nome dall'Atletico e chi può lasciare subito",
-      "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/24-153504766/l_inter_per_rimediare_al_flop_mercato_un_nome_dall_atletico_e_chi_pu_lasciare_subito/",
-      "estratto": "La fase difensiva dei nerazzurri è un pianto. Ora a Chivu servono un mediano e un marcatore",
-      "fonte": "Tuttosport",
+      "id": "adffb6de51",
+      "titolo": "Chi sono i nuovi nomi sulla lista di mercato del Manchester United? Roberto Fernandez si trasferisce? Amad Diallo e Joshua Zirkzee partiranno? NATHAN SALT svela tutto nello speciale Q&A di Man United Confidential",
+      "url": "https://www.dailymail.com/sport/football/article-16385207/man-united-transfer-shortlist-fernandez-diallo-zirkzee.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "NATHAN SALT RISPONDE ALLE VOSTRE DOMANDE: Questa settimana vi proponiamo uno speciale Q&A di Man United Confidential sulle questioni scottanti che circondano questo club sulle montagne russe.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": true,
+      "punteggio": -960,
+      "pubblicato": "2026-12-23T09:33:34+00:00",
+      "squadra": "Man Utd"
+    },
+    {
+      "id": "de01235986",
+      "titolo": "Le Normand-Inter, due big su Cambiaghi, Dorgu-Roma: le top news delle 22",
+      "url": "https://www.tuttomercatoweb.com/serie-a/normand-inter-big-cambiaghi-dorgu-roma-top-news-22-2307099",
+      "estratto": "Fra i profili che sono monitorati dell'Inter per le prossime settimane è spuntato quello di Robin Le Normand, che l'Atletico Madrid potrebbe pensare di far uscire nella finestra invernale dei trasferimenti.",
+      "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -970,
-      "pubblicato": "2026-12-24T10:07:00+00:00",
+      "pubblicato": "2026-12-24T21:00:00+00:00",
       "squadra": "Inter Milan"
     },
     {
@@ -1453,27 +1428,51 @@
       "squadra": "Liverpool "
     },
     {
-      "id": "f74c86b2ed",
-      "titolo": "Chelsea-Aston Villa, le reazioni: settima sconfitta in Premier League per i Blues, la doppietta nel primo tempo di Alysson regala il successo agli ospiti in 10; il VAR cancella anche il rosso al match-winner",
-      "url": "https://www.dailymail.com/sport/football/article-16379493/Chelsea-vs-Aston-Villa-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Benvenuti alla diretta testuale di Daily Mail Sport per la sfida di Premier League del lunedì sera tra Chelsea e Aston Villa a Stamford Bridge.",
+      "id": "8abba612a0",
+      "titolo": "Calhanoglu-Inter, il futuro è deciso: è vicinissimo alla firma del rinnovo",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/24-153507040/calhanoglu-inter_il_futuro_deciso_vicinissimo_alla_firma_del_rinnovo/",
+      "estratto": "Nel mentre, Dimarco sarà valutato alla ripresa, Carlos Augusto si è invece allenato pure ieri",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -1170,
+      "pubblicato": "2026-12-24T12:31:26+00:00",
+      "squadra": "Inter Milan"
+    },
+    {
+      "id": "c8418149a9",
+      "titolo": "Manchester United, bruciati oltre 450 milioni. Spendendone 250 per il mercato ogni anno",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/manchester-united-bruciati-450-milioni-spendendone-250-mercato-2307028",
+      "estratto": "Il Manchester United non è più un club capace di esprimersi in positivo.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -1200,
+      "pubblicato": "2026-12-24T22:15:23+00:00",
+      "squadra": "Man Utd"
+    },
+    {
+      "id": "46d08569ea",
+      "titolo": "L'Inter per rimediare al flop mercato: un nome dall'Atletico e chi può lasciare subito",
+      "url": "https://www.tuttosport.com/news/calcio/calciomercato/2026/12/24-153504766/l_inter_per_rimediare_al_flop_mercato_un_nome_dall_atletico_e_chi_pu_lasciare_subito/",
+      "estratto": "La fase difensiva dei nerazzurri è un pianto. Ora a Chivu servono un mediano e un marcatore",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -1370,
+      "pubblicato": "2026-12-24T10:07:00+00:00",
+      "squadra": "Inter Milan"
+    },
+    {
+      "id": "f19637cad5",
+      "titolo": "Scegli la LISTA DEI DESIDERI per il calciomercato di gennaio del TUO club: usa il nostro nuovo, fantastico strumento per ingaggiare tre stelle con i budget reali delle squadre. Salverai il Man United nei panni di Mauricio Pochettino o darai nuova linfa al Liverpool?",
+      "url": "https://www.dailymail.com/sport/football/article-16388237/club-january-transfer-wishlist-pochettino-liverpool.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "La sessione invernale di calciomercato è ormai alle porte e i club stanno definendo i piani su chi acquistare e chi cedere. Con il nostro nuovo strumento, TU puoi scegliere chi la tua squadra acquisterà o prenderà in prestito il mese prossimo.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -1000,
-      "pubblicato": "2026-12-21T23:07:58+00:00",
-      "squadra": "Chelsea"
-    },
-    {
-      "id": "0fd7a2cba4",
-      "titolo": "Senne Lammens rivela che il regime di allenamento di Mauricio Pochettino è stato un \"grande shock\" - e ammette che i giocatori del Man United facevano \"quello che volevano\" in palestra prima delle partite",
-      "url": "https://www.dailymail.com/sport/football/article-16391055/Senne-Lammens-reveals-Mauricio-Pochettinos-training-regime-came-big-shock.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Senne Lammens si è espresso sui cambiamenti introdotti da Mauricio Pochettino nelle sessioni di allenamento del Manchester United, ammettendo che i nuovi metodi sono stati inizialmente un \"grande shock\".",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": true,
-      "punteggio": -1160,
-      "pubblicato": "2026-12-24T12:56:32+00:00",
+      "punteggio": -1400,
+      "pubblicato": "2026-12-24T21:55:46+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1484,20 +1483,20 @@
       "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
-      "punteggio": -1170,
+      "punteggio": -1570,
       "pubblicato": "2026-12-24T09:37:00+00:00",
       "squadra": "Inter Milan"
     },
     {
-      "id": "adffb6de51",
-      "titolo": "Chi sono i nuovi nomi sulla lista di mercato del Manchester United? Roberto Fernandez si trasferisce? Amad Diallo e Joshua Zirkzee partiranno? NATHAN SALT svela tutto nello speciale Q&A di Man United Confidential",
-      "url": "https://www.dailymail.com/sport/football/article-16385207/man-united-transfer-shortlist-fernandez-diallo-zirkzee.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "NATHAN SALT RISPONDE ALLE VOSTRE DOMANDE: Questa settimana vi proponiamo uno speciale Q&A di Man United Confidential sulle questioni scottanti che circondano questo club sulle montagne russe.",
-      "fonte": "Daily Mail",
+      "id": "cf7caf616a",
+      "titolo": "Voci e notizie di mercato: Pochettino vuole che il Manchester United ingaggi Darwin Núñez",
+      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
+      "estratto": "L'ex attaccante del Liverpool Darwin Núñez è un'opzione per il Manchester United nella sessione di mercato di gennaio. Transfer Talk ha gli ultimi aggiornamenti.",
+      "fonte": "ESPN",
       "serie": "Estero",
-      "citazione": true,
-      "punteggio": -1360,
-      "pubblicato": "2026-12-23T09:33:34+00:00",
+      "citazione": false,
+      "punteggio": -1600,
+      "pubblicato": "2026-12-24T21:25:47+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1508,20 +1507,8 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": true,
-      "punteggio": -1600,
-      "pubblicato": "2026-12-24T19:59:11+00:00",
-      "squadra": "Man Utd"
-    },
-    {
-      "id": "cf7caf616a",
-      "titolo": "Voci e notizie di mercato: Pochettino vuole che il Manchester United ingaggi Darwin Núñez",
-      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-      "estratto": "L'ex attaccante del Liverpool Darwin Núñez è un'opzione per il Manchester United nella sessione di mercato di gennaio. Transfer Talk ha gli ultimi aggiornamenti.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
       "punteggio": -1800,
-      "pubblicato": "2026-12-24T12:34:19+00:00",
+      "pubblicato": "2026-12-24T19:59:11+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1546,42 +1533,6 @@
       "citazione": false,
       "punteggio": -2200,
       "pubblicato": "2026-12-23T18:44:55+00:00",
-      "squadra": "Man Utd"
-    },
-    {
-      "id": "1138ef51ee",
-      "titolo": "I dati svelano: per salvarsi al Manchester United serve un miracolo di Natale, con la squadra di Mauricio Pochettino ultima per la prima volta in 90 ANNI",
-      "url": "https://www.dailymail.com/sport/football/article-16384917/The-numbers-prove-Man-United-need-Christmas-miracle-beat-drop-Mauricio-Pochettinos-sit-bottom-time-90-YEARS.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "È una frase che sarebbe sembrata impensabile solo da scrivere, persino alla luce delle difficoltà incontrate dal club dopo il ritiro di Sir Alex Ferguson nel 2013.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -2400,
-      "pubblicato": "2026-12-21T23:24:36+00:00",
-      "squadra": "Man Utd"
-    },
-    {
-      "id": "775df05e42",
-      "titolo": "Patrice Evra demolisce Bruno Fernandes: invita il capitano del Manchester United ad \"andarsene a gennaio\" e sostiene che i Red Devils starebbero meglio senza di lui perché \"non è un leader\"",
-      "url": "https://www.dailymail.com/sport/football/article-16386427/Patrice-Evra-Bruno-Fernandes-Man-United-captain-January-better-without-not-leader.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Fernandes ha firmato entrambi i gol dei Red Devils nella sconfitta per 3-2 all'Emirates, con il fuoriclasse portoghese che finora ha segnato o fornito assist in 11 dei 21 gol totali in campionato della squadra.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": true,
-      "punteggio": -2600,
-      "pubblicato": "2026-12-21T21:00:49+00:00",
-      "squadra": "Man Utd"
-    },
-    {
-      "id": "7048fa7ba9",
-      "titolo": "Voci di mercato: il Bayern punta Joshua Zirkzee del Manchester United per sostituire Harry Kane",
-      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-      "estratto": "L'attaccante del Manchester United Joshua Zirkzee è un'opzione per rimpiazzare l'infortunato centravanti del Bayern Monaco Harry Kane. Transfer Talk aggiorna sulle ultime notizie.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -2800,
-      "pubblicato": "2026-12-21T20:21:06+00:00",
       "squadra": "Man Utd"
     }
   ]
