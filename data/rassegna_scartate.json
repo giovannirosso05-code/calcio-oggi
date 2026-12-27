@@ -1,7 +1,25 @@
 {
-  "aggiornato": "2026-12-27T06:52:58.037064+00:00",
-  "totale": 42,
+  "aggiornato": "2026-12-27T14:14:20.485947+00:00",
+  "totale": 36,
   "articoli": [
+    {
+      "id": "166f337888",
+      "titolo": "Premiership, Altena uomo risolutore: gli Hearts battono di misura in casa l'Hibernian",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/premiership-altena-risolutore-hearts-battono-misura-casa-hibernian-2307444",
+      "estratto": "La domenica di calcio europeo porta tifosi e addetti ai lavori ad osservare con interesse cosa accede in Scozia, dove è andata in scena la sfida di Premiership tra Hearts e Hibernian.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T13:56:46+00:00"
+    },
+    {
+      "id": "14fb44e897",
+      "titolo": "Kovacic torna in Serie A? Intanto il CT Bilic conferma: \"Credo che se ne andrà dal City\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/kovacic-torna-serie-a-ct-bilic-conferma-credo-andra-city-2307443",
+      "estratto": "Nella lunga intervista concessa ai microfoni di Sportske Novosti, il Commissario Tecnico della Croazia Slaven Bilic ha fatto il punto sul futuro di Mateo Kovacic.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T13:45:36+00:00"
+    },
     {
       "id": "1081003025",
       "titolo": "Doku salva Donnarumma con uno splendido gol",
@@ -73,33 +91,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-26T22:15:10+00:00"
-    },
-    {
-      "id": "13406f0beb",
-      "titolo": "Alfie Cresswell, la rinascita del Leeds e il codice Farke",
-      "url": "https://www.corrieredellosport.it/news/calcio/talent-scout/2026/12/26-153528966/alfie_cresswell_la_rinascita_del_leeds_e_il_codice_farke/",
-      "estratto": "Mediano-regista, 19 anni, è uno dei nuovi tesori di un club tornato protagonista dopo cadute e risalite: dal mito di Don Revie alle acrobazie di Cantona",
-      "fonte": "Corriere dello Sport",
-      "serie": "Estero",
-      "pubblicato": "2026-12-26T22:10:56+00:00"
-    },
-    {
-      "id": "3f4f168e5a",
-      "titolo": "Ryūnosuke Satō, il primo giapponese nella storia del Valencia",
-      "url": "https://www.corrieredellosport.it/news/calcio/talent-scout/2026/12/26-153527849/ryu_nosuke_sato_il_primo_giapponese_nella_storia_del_valencia/",
-      "estratto": "La sua stanza a Tokyo, il poster di Cristiano Ronaldo, il contratto fino al 2031 con il club spagnolo: la scalata di un jolly offensivo che sfiora il 90% di precisione nei passaggi",
-      "fonte": "Corriere dello Sport",
-      "serie": "Estero",
-      "pubblicato": "2026-12-26T21:30:03+00:00"
-    },
-    {
-      "id": "3a75321d0d",
-      "titolo": "Simone Inzaghi operato d'urgenza: il comunicato dell'Al Hilal",
-      "url": "https://www.corrieredellosport.it/news/calcio/2026/12/26-153527444/simone_inzaghi_operato_d_urgenza_il_comunicato_dell_al_hilal/",
-      "estratto": "Il tecnico è stato operato di appendicite. Sarà regolarmente in panchina il primo gennaio contro l'Al Nassr di Cristiano Ronaldo",
-      "fonte": "Corriere dello Sport",
-      "serie": "Estero",
-      "pubblicato": "2026-12-26T21:03:48+00:00"
     },
     {
       "id": "c2186729e6",
@@ -183,15 +174,6 @@
       "pubblicato": "2026-12-26T17:27:46+00:00"
     },
     {
-      "id": "38a24a5abb",
-      "titolo": "L'Ipswich conquista la prima porta inviolata nello 0-0 contro il Brentford",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879196",
-      "estratto": "Un Ipswich orfano del proprio allenatore ha strappato un punto prezioso nella corsa alla salvezza in Premier League grazie a un encomiabile e combattuto pareggio a reti inviolate contro il Brentford, in lotta per l'Europa, a Portman Road.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-26T17:27:09+00:00"
-    },
-    {
       "id": "321fc5b975",
       "titolo": "Continuano i guai dell'Everton dopo la sconfitta interna per 2-0 contro il Sunderland",
       "url": "http://www.espn.com/soccer/report/_/gameId/401879197",
@@ -201,15 +183,6 @@
       "pubblicato": "2026-12-26T17:24:31+00:00"
     },
     {
-      "id": "108a855c93",
-      "titolo": "Crescono le preoccupazioni in casa Fulham dopo la goleada casalinga subita dal Brighton",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878734",
-      "estratto": "Le condizioni di pioggia battente a Craven Cottage si sono rivelate fin troppo simboliche mentre il Fulham si ritrova a scivolare nella lotta per non retrocedere.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-26T16:59:20+00:00"
-    },
-    {
       "id": "eda83fec75",
       "titolo": "Come il re degli assist Ben White si è ripreso il posto nell'Arsenal: Isaan Khan svela il ritiro isolato in Portogallo della stella inglese, un reset mentale e come domini le classifiche di forza dei campioni",
       "url": "https://www.dailymail.com/sport/football/article-16390473/Ben-White-Arsenal-England-assists-strength.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -217,15 +190,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-26T16:12:27+00:00"
-    },
-    {
-      "id": "f232c4f3d1",
-      "titolo": "L'Aston Villa batte il Leeds grazie a un autogol di Ilia Gruev e allunga a 13 partite la striscia di imbattibilità",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878737",
-      "estratto": "Un clamoroso autogol di Ilia Gruev ha aiutato l'Aston Villa a battere il Leeds 2-0, prolungando a 13 partite la striscia di imbattibilità in Premier League.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-26T14:41:03+00:00"
     },
     {
       "id": "620b6ac2d5",
@@ -361,24 +325,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-24T15:03:10+00:00"
-    },
-    {
-      "id": "2661464a8e",
-      "titolo": "Guida al calciomercato di gennaio club per club in Premier League: chi punta la TUA squadra? Quanto può spendere? E quali big sono in uscita?",
-      "url": "https://www.dailymail.com/sport/football/article-16390595/Premier-League-January-transfer-news.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Chi sta monitorando il vostro club? Qual è il budget? E chi varcherà la porta d'uscita? Simon Jones svela tutto quello che c'è da sapere in vista di un mese di fuoco sul mercato.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-24T10:44:47+00:00"
-    },
-    {
-      "id": "0276999423",
-      "titolo": "Il Norwich ingaggia un sostituto temporaneo per il manager Philippe Clement, malato di cancro al pancreas - con Jon Dahl Tomasson pronto a subentrare nel club affranto dal dolore",
-      "url": "https://www.dailymail.com/sport/football/article-16392711/norwich-philippe-clement-jon-dahl-tomasson.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Il Norwich City è a un passo dall'ingaggiare Jon Dahl Tomasson come allenatore temporaneo ad interim, dopo che a Philippe Clement è stato diagnosticato un cancro al pancreas.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-24T09:36:13+00:00"
     }
   ]
 }
