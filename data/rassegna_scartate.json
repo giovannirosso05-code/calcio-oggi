@@ -1,15 +1,105 @@
 {
-  "aggiornato": "2026-12-27T18:54:58.989724+00:00",
-  "totale": 37,
+  "aggiornato": "2026-12-27T22:46:49.813213+00:00",
+  "totale": 44,
   "articoli": [
     {
-      "id": "9b6dd3aa43",
-      "titolo": "I tifosi del Man United tingono Old Trafford di verde e oro nell'ennesima protesta contro la proprietà",
-      "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
-      "estratto": "Migliaia di tifosi del Manchester United hanno colorato di verde e oro l'interno di Old Trafford domenica, nell'ultima protesta contro la proprietà del club.",
+      "id": "8550699cfd",
+      "titolo": "Hutchison: Pochettino non dovrebbe toccare l'undici titolare prima del Sunderland",
+      "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
+      "estratto": "Don Hutchison ritiene che Pochettino non debba apportare modifiche all'attuale formazione titolare del Manchester United, reduce dal successo per 2-0 contro il Nottingham Forest in Premier League.",
       "fonte": "ESPN",
       "serie": "Estero",
-      "pubblicato": "2026-12-27T18:38:12+00:00"
+      "pubblicato": "2026-12-27T22:30:25+00:00"
+    },
+    {
+      "id": "68f96aa71f",
+      "titolo": "Non c'è spazio al Bournemouth, Araujo vola in Messico: è fatta per il prestito ai Rayados",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/araujo-ufficiale-bournemouth-addio-messico-fatta-prestito-rayados-2307588",
+      "estratto": "Julian Araujo è un nuovo giocatore dei Rayados.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T21:41:03+00:00"
+    },
+    {
+      "id": "b3ee74ef85",
+      "titolo": "Il Dundee deve togliere Owen Goodman dalla linea di tiro: il portiere incline all'errore è in piena crisi di fiducia",
+      "url": "https://www.dailymail.com/sport/football/article-16396259/Dundee-Owen-Goodman-firing-line-error-prone-goalkeeper-suffers-crisis-confidence.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Facendo parte del gruppo di lavoro per trovare l'erede del partente Steven Pressley, il tecnico ad interim del Dundee David Longwell avrà un peso in una decisione cruciale.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T21:12:30+00:00"
+    },
+    {
+      "id": "bbfd2d3ef9",
+      "titolo": "On The Road: Ha visitato 269 stadi e divorato innumerevoli torte salate, ma per Bruce Walker la vera gioia è il viaggio",
+      "url": "https://www.dailymail.com/sport/football/article-16395989/On-Road-visited-269-grounds-scoffed-countless-pies-Bruce-Walker-says-joy-journey.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Fa il suo ingresso nel caffè di Dunfermline con un'energia e un'agilità tali da far dimenticare che si tratta di un uomo che mangia più di 100 torte salate all'anno.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T20:33:15+00:00"
+    },
+    {
+      "id": "4c072e9afb",
+      "titolo": "Camilo Durán, dalle biciclette di papà Hugo ai 13 gol nel Celtic",
+      "url": "https://www.corrieredellosport.it/news/calcio/talent-scout/2026/12/27-153549576/camilo_durn_dalle_biciclette_di_pap_hugo_ai_13_gol_nel_celtic/",
+      "estratto": "Centravanti, 24 anni, colombiano: è arrivato in estate dal Qarabağ per cinque milioni di sterline",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T20:18:50+00:00"
+    },
+    {
+      "id": "679a285410",
+      "titolo": "Marc Santos e il muro del Levante: clausola da 50 milioni",
+      "url": "https://www.corrieredellosport.it/news/calcio/talent-scout/2026/12/27-153549302/marc_santos_e_il_muro_del_levante_clausola_da_50_milioni/",
+      "estratto": "Terzino sinistro, classe 2010, spagnolo, ha stregato le big della Liga: è la sorpresa del 4-2-3-1 di Luís Castro",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T20:10:24+00:00"
+    },
+    {
+      "id": "919726062a",
+      "titolo": "Carlos Macià, il regalo al nonno e la Champions con il Villarreal",
+      "url": "https://www.corrieredellosport.it/news/calcio/talent-scout/2026/12/27-153549208/carlos_maci_il_regalo_al_nonno_e_la_champions_con_il_villarreal/",
+      "estratto": "Regista, classe 2008, è una delle rivelazioni della Liga: in Spagna lo paragonano a Rodri e a Sergio Busquets",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T20:01:40+00:00"
+    },
+    {
+      "id": "49a66ec79c",
+      "titolo": "Il capitano dell'Everton James Tarkowski: I tifosi hanno «tutto il diritto» di fischiarci",
+      "url": "https://www.espn.com/soccer/story/_/id/50893298/everton-david-moyes-james-tarkowski-fans-boos",
+      "estratto": "Il capitano dell'Everton James Tarkowski si è schierato con i tifosi che hanno contestato la squadra dopo il ko interno per 2-0 contro il Sunderland, ma ha sottolineato che il tecnico David Moyes non dovrebbe essere l'unico ad addossarsi le colpe.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T20:00:23+00:00"
+    },
+    {
+      "id": "564fede9c5",
+      "titolo": "Reedijk mastica amaro per un altro rigore negato: il ko nel derby lascia l'Hibernian all'ultimo posto a pari merito",
+      "url": "https://www.dailymail.com/sport/football/article-16396281/Reedijk-Hibernian-Hearts-derby-penalthy.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Marink Reedijk ha ribadito che la sua squadra è stata di nuovo penalizzata da un altro pesante episodio da rigore a sfavore.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T19:51:34+00:00"
+    },
+    {
+      "id": "98df62aba6",
+      "titolo": "Il tecnico del Celtic Martin O'Neill spiega che l'ala Haissem Hassan è stata esclusa per «motivi disciplinari»",
+      "url": "https://www.dailymail.com/sport/football/article-16396085/Celtic-boss-Martin-ONeill-says-winger-Haissem-Hassan-left-disciplinary-issues.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Martin O'Neill ha rivelato che l'ala Haissem Hassan, finito ai margini, è stato escluso dall'elenco dei convocati del Celtic per motivi disciplinari.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T19:50:22+00:00"
+    },
+    {
+      "id": "161debc1dd",
+      "titolo": "L'ala Yang svela dove il Celtic deve migliorare in vista del big match da dentro o fuori a Ibrox",
+      "url": "https://www.dailymail.com/sport/football/article-16396123/Winger-Yang-reveals-Celtic-need-improve-begin-countdown-win-Ibrox-blockbuster.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Yang Hyun-jun ammette che il Celtic deve mostrare più energia e fame per garantire che la corsa al titolo resti viva oltre la fine di questa settimana.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-27T19:41:53+00:00"
     },
     {
       "id": "e6e4b755b8",
@@ -165,15 +255,6 @@
       "pubblicato": "2026-12-26T20:09:14+00:00"
     },
     {
-      "id": "ffcaf5fc22",
-      "titolo": "Scott Parker trae aspetti positivi dal pareggio con il Norwich mentre il West Ham allunga la striscia di imbattibilità",
-      "url": "https://www.espn.com/soccer/story/_/id/50885899/scott-parker-west-ham-championship",
-      "estratto": "Il tecnico del West Ham Scott Parker ha trovato riscontri positivi nel prolungare a tre partite la striscia di imbattibilità della sua squadra dopo l'1-1 contro il Norwich al London Stadium.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-26T20:00:11+00:00"
-    },
-    {
       "id": "ad4296153c",
       "titolo": "CELTIC 1 MOTHERWELL 1: Un gol nel finale non può nascondere i problemi di una corsa al titolo balbettante per il Parkhead",
       "url": "https://www.dailymail.com/sport/football/article-16395081/CELTIC-1-MOTHERWELL-1-Late-leveller-paper-cracks-faltering-Parkhead-title-challenge.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -183,15 +264,6 @@
       "pubblicato": "2026-12-26T19:12:19+00:00"
     },
     {
-      "id": "97ee290048",
-      "titolo": "Roberto De Zerbi su Omar Marmoush escluso: 'Quello che sta facendo finora non basta'",
-      "url": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league",
-      "estratto": "Roberto De Zerbi ha lanciato un avvertimento ai suoi opachi attaccanti del Tottenham dopo aver escluso Omar Marmoush nella vittoria casalinga di sabato per 1-0 contro il Bournemouth.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "pubblicato": "2026-12-26T19:07:23+00:00"
-    },
-    {
       "id": "dc116f6acf",
       "titolo": "BOTTO CAPITOLINO: Le rivali di Edimburgo condividono la stessa città ma attualmente sono lontane anni luce sul campo... riuscirà una trasferta a Tynecastle a tirare fuori il meglio dai feriti Hibs?",
       "url": "https://www.dailymail.com/sport/football/article-16394715/CAPITAL-CRACKER-Edinburgh-rivals-share-city-currently-worlds-apart-field-trip-Tynecastle-bring-best-hurting-Hibs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -199,15 +271,6 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2026-12-26T17:49:18+00:00"
-    },
-    {
-      "id": "eda83fec75",
-      "titolo": "Come il re degli assist Ben White si è ripreso il posto nell'Arsenal: Isaan Khan svela il ritiro isolato in Portogallo della stella inglese, un reset mentale e come domini le classifiche di forza dei campioni",
-      "url": "https://www.dailymail.com/sport/football/article-16390473/Ben-White-Arsenal-England-assists-strength.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "ISAAN KHAN: Niente di tutto ciò sarebbe stato possibile per White senza la forza mentale necessaria per superare gli ostacoli che si sono susseguiti negli ultimi due anni.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "pubblicato": "2026-12-26T16:12:27+00:00"
     },
     {
       "id": "620b6ac2d5",
