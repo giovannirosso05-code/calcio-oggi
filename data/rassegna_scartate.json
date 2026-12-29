@@ -1,24 +1,123 @@
 {
-  "aggiornato": "2026-12-28T20:59:40.561375+00:00",
-  "totale": 31,
+  "aggiornato": "2026-12-29T03:36:02.812467+00:00",
+  "totale": 42,
   "articoli": [
     {
-      "id": "bb6d5bf50e",
-      "titolo": "Villarreal, il primo rinforzo arriva dall'Olanda: preso Hamache dal Cambuur, le cifre",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/villarreal-rinforzo-arriva-olanda-preso-hamache-cambuur-cifre-2307867",
-      "estratto": "Il Villarreal pesca in Eredivisie per rinforzare il proprio reparto offensivo.",
+      "id": "75a9de0ebb",
+      "titolo": "Angers, rinforzo per la difesa. Dal Lorient arriva in prestito Formose Mendy",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/angers-rinforzo-difesa-lorient-arriva-prestito-formose-mendy-2307895",
+      "estratto": "L'Angers inaugura il proprio mercato invernale con un rinforzo per il reparto arretrato.",
       "fonte": "TMW",
       "serie": "Estero",
-      "pubblicato": "2026-12-28T20:56:50+00:00"
+      "pubblicato": "2026-12-28T23:11:34+00:00"
     },
     {
-      "id": "5d8750ce86",
-      "titolo": "Niente Serie A per Roberto Fernandez? Everton pronto a pagare la clausola: i dettagli",
-      "url": "https://www.tuttomercatoweb.com/serie-a/serie-roberto-fernandez-everton-pronto-pagare-clausola-dettagli-2307886",
-      "estratto": "L'Everton rompe gli indugi nella ricerca di un nuovo centravanti.",
-      "fonte": "TMW",
+      "id": "2f3f440598",
+      "titolo": "\"Quello che sta facendo non basta\": Roberto De Zerbi demolisce Omar Marmoush e delinea le richieste per l'attaccante da 60 milioni di sterline dopo averlo escluso perché fuori forma",
+      "url": "https://www.dailymail.com/sport/football/article-16397781/Roberto-Zerbi-demands-different-Omar-Marmoush-Tottenham-Boxing-Day-axe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Marmoush è stato escluso contro il Bournemouth nel Boxing Day, con De Zerbi che lo ha spedito a migliorare la sua condizione fisica pretendendo di più dal 27enne nazionale egiziano.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
-      "pubblicato": "2026-12-28T20:11:00+00:00"
+      "pubblicato": "2026-12-28T22:44:45+00:00"
+    },
+    {
+      "id": "10898e9c0c",
+      "titolo": "Quiñones piange la scomparsa di sua moglie Ana Gabriela: il comunicato dell'Al-Qadsiah",
+      "url": "https://www.corrieredellosport.it/news/calcio/2026/12/28-153565767/quiones_piange_la_scomparsa_di_sua_moglie_ana_gabriela_il_comunicato_dell_al-qadsiah/",
+      "estratto": "Lutto per l'attaccante messicano, tra i protagonisti dell'ultimo Mondiale e candidato al Pallone d'Oro",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T22:32:31+00:00"
+    },
+    {
+      "id": "120e604fdd",
+      "titolo": "Il difensore olandese Jordi Altena ringrazia il tecnico degli Hearts Wouter Vrancken per avergli dato la libertà di esprimersi al meglio",
+      "url": "https://www.dailymail.com/sport/football/article-16398335/Dutch-defender-Jordi-Altena-thanks-Hearts-boss-Wouter-Vrancken-giving-freedom-flourish.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Il promettente terzino destro degli Hearts Jordi Altena ha rivelato che il tecnico Wouter Vrancken gli ha dato la fiducia necessaria per trovare la sua forma migliore.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T22:15:35+00:00"
+    },
+    {
+      "id": "d509266918",
+      "titolo": "La stella sudcoreana Minsu Kim ringrazia il tecnico dei Rangers Derek McInnes per aver aumentato la sua fiducia",
+      "url": "https://www.dailymail.com/sport/football/article-16398333/South-Korean-star-Minsu-Kim-thanks-Rangers-boss-Derek-McInnes-boosting-confidence.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Minsu Kim ha espresso gratitudine al tecnico dei Rangers Derek McInnes per avergli concesso il tempo di affermarsi in un nuovo ambiente.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T21:07:51+00:00"
+    },
+    {
+      "id": "789b569b4d",
+      "titolo": "Ipswich in trattative avanzate con Carlos Corberan per la panchina: le indiscrezioni",
+      "url": "https://www.espn.com/soccer/story/_/id/50902995/carlos-corberan-ipswich-town",
+      "estratto": "I colloqui tra l'Ipswich Town e Carlos Corberan per la carica di allenatore sono entrati in una fase avanzata, secondo quanto appreso dall'agenzia Press Association.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T20:48:15+00:00"
+    },
+    {
+      "id": "cc042095a8",
+      "titolo": "I piani del Celtic per il mercato di gennaio saranno irrilevanti se perderanno a Tannadice e a Ibrox",
+      "url": "https://www.dailymail.com/sport/football/article-16398009/Celtics-plans-January-transfer-window-irrelevant-lose-Tannadice-Ibrox.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Era ora, si potrebbe obiettare, che Martin O'Neill cercasse di aggiungere un po' di necessaria fisicità e dinamismo al centrocampo del Celtic il mese prossimo.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T20:12:34+00:00"
+    },
+    {
+      "id": "5ca8bddbd8",
+      "titolo": "Il tecnico del Celtic Martin O'Neill ammette che sono alla ricerca di esterni in vista della sessione di mercato di gennaio",
+      "url": "https://www.dailymail.com/sport/football/article-16397991/Celtic-boss-Martin-ONeill-admits-hunting-wide-Bhoys-January-transfer-window.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Martin O'Neill ha confermato che il rafforzamento delle corsie esterne della sua squadra è un obiettivo concreto in vista dell'apertura della sessione di mercato di gennaio.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T19:40:16+00:00"
+    },
+    {
+      "id": "13326e4872",
+      "titolo": "L'Hibernian avvisa i tifosi: basta spettacoli pirotecnici dopo che la SPFL ha ordinato la chiusura parziale di Easter Road",
+      "url": "https://www.dailymail.com/sport/football/article-16398041/HIBS-FEEL-HEAT-fans-told-cut-pyro-displays-SPFL-order-partial-closure-Easter-Road.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "L'Hibernian ha intimato ai sostenitori di smettere di introdurre materiale pirotecnico alle partite dopo essere stato punito dalla SPFL per l'accensione di fumogeni in due recenti gare contro i Rangers.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T19:13:48+00:00"
+    },
+    {
+      "id": "b0942cf807",
+      "titolo": "SVELATO: I 10 club di Premier League aperti agli investitori nel 2027 – e perché le squadre delle 'Big Six' e non solo hanno ora un disperato bisogno di capitali esterni",
+      "url": "https://www.dailymail.com/sport/football/article-16397625/premier-league-clubs-sale-investment.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Il numero di club di Premier League che cercano nuovi proprietari o investitori importanti nel 2027 si estende fino a raggiungere la doppia cifra, riporta IAN HERBERT.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T17:30:43+00:00"
+    },
+    {
+      "id": "226214e451",
+      "titolo": "Il VAR è un'invenzione infernale che sta rubando popolarità alla Premier League e anima al calcio. Ma ecco perché sono fiducioso che una soluzione molto più intelligente sia dietro l'angolo, scrive OLIVER HOLT",
+      "url": "https://www.dailymail.com/sport/football/article-16397351/var-premier-league-coach-challenge-system.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Domenica ci è stato offerto uno scorcio di un futuro meno disfunzionale per il calcio della Premier League e per il modo in cui viene sfigurato e privato della sua spontaneità dal VAR.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T16:59:11+00:00"
+    },
+    {
+      "id": "57fc05fa3f",
+      "titolo": "INTERVISTA AD ETHAN AMPADU: Il capitano di carattere del Leeds United sul suo essere il peggior critico di se stesso, sul mantenere gli standard a Thorp Arch, sul perché si è ubriacato \"un po' troppo\" alla parata per la promozione e sul suo sogno di emulare Billy Bremner",
+      "url": "https://www.dailymail.com/sport/football/article-16395947/ethan-ampadu-leeds-united-captain-interview.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Una singola osservazione tagliente forse rivela perché Ampadu sia un capitano così efficace. È attento, riflessivo e calmo, ma ha anche un lato pungente.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T14:54:48+00:00"
+    },
+    {
+      "id": "4d72302752",
+      "titolo": "Analisi VAR: ecco perché il gol di Havertz contro il Crystal Palace era difficile da annullare",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "estratto": "Il gol del vantaggio di Kai Havertz nel pareggio per 1-1 dell'Arsenal contro il Crystal Palace è stato oggetto di polemiche, ma è stato difficile per il VAR intervenire.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "pubblicato": "2026-12-28T12:56:58+00:00"
     },
     {
       "id": "08181d818e",
