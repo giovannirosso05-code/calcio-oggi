@@ -1,6 +1,6 @@
 {
-  "aggiornato": "2026-12-31T22:40:55.886805+00:00",
-  "totale": 141,
+  "aggiornato": "2027-01-01T03:16:12.927477+00:00",
+  "totale": 143,
   "articoli": [
     {
       "id": "ad57b437a7",
@@ -99,18 +99,6 @@
       "squadra": "Dundee Utd"
     },
     {
-      "id": "2918563888",
-      "titolo": "Tragedia in Brasile: portiere del Santos morto insieme alla madre, al figlio di 11 mesi e la tata",
-      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/sudamerica/brasile/2026/12/30-153581871/tragedia_in_brasile_portiere_del_santos_morto_insieme_alla_madre_al_figlio_di_11_mesi_e_la_tata/",
-      "estratto": "Il 25enne Diogenes Vinicius da Silva è rimasto vittima di un incidente in motoscafo ad Armacao dos Buzios. La conferma è arrivata dal Comune brasiliano",
-      "fonte": "Tuttosport",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 120,
-      "pubblicato": "2026-12-30T13:09:00+00:00",
-      "squadra": "Santos"
-    },
-    {
       "id": "2a8aaf0b4d",
       "titolo": "\"Ci ha impressionati\", dal flop Juve alla Championship: nuova avventura in panchina per Ramsey",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/juventus/2026/12/31-153610971/ci_ha_impressionati_dal_flop_juve_alla_championship_nuova_avventura_in_panchina_per_ramsey/",
@@ -169,6 +157,18 @@
       "punteggio": 70,
       "pubblicato": "2026-12-31T11:31:30+00:00",
       "squadra": "Fiorentina"
+    },
+    {
+      "id": "bb0f654ee0",
+      "titolo": "Cagliari, Melis punge Giulini: \"Mai vicini al salto di qualità, ma fondamentale restare in Serie A\"",
+      "url": "https://www.tuttomercatoweb.com/serie-a/cagliari-melis-punge-giulini-mai-vicini-salto-qualita-fondamentale-restare-serie-a-2308735",
+      "estratto": "Intervistato dai microfoni di Tuttocagliari.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": true,
+      "punteggio": 40,
+      "pubblicato": "2026-12-31T22:55:27+00:00",
+      "squadra": "Cagliari"
     },
     {
       "id": "062695a2f0",
@@ -369,16 +369,71 @@
       "squadra": "Man City"
     },
     {
-      "id": "26274bf953",
-      "titolo": "Dietro le quinte del difficile ritorno di Marcus Rashford al Manchester United: Potrebbe ancora essere il loro salvatore nella lotta contro la retrocessione – ma l'Ineos farà finalmente cassa con un giocatore il cui entourage è rimasto interdetto da Mauricio Pochettino?",
-      "url": "https://www.dailymail.com/sport/football/article-16397441/marcus-rashford-man-united-bayern-munich.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Solo per un momento, sembrava di essere tornati al 2016. Rashford che segna sotto i riflettori di Old Trafford e viene assalito dai compagni di squadra allo Stretford End.",
+      "id": "a190495ac0",
+      "titolo": "Il conducente del motoscafo arrestato dà la colpa alla compagna e alla tata del calciatore Diogenes per il tragico incidente in cui hanno perso la vita il portiere brasiliano e il figlio di 11 mesi, mentre viene trasferito in carcere",
+      "url": "https://www.dailymail.com/sport/football/article-16405087/arrested-speedboat-driver-diogenes-buzios-homicide.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Diogenes, 25 anni, è annegato martedì al largo della costa di Armação dos Búzios insieme al figlio Miguel di 11 mesi, a sua madre Vilma Maria Silva e alla tata della famiglia, Katia Regina Nunes.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": 20,
-      "pubblicato": "2026-12-29T02:40:21+00:00",
-      "squadra": "Man Utd"
+      "punteggio": 0,
+      "pubblicato": "2027-01-01T03:04:25+00:00"
+    },
+    {
+      "id": "94cb34cbc0",
+      "titolo": "Svolta epocale: due big italiane programmano già l'estate coi colpi (e le uscite) di gennaio. Una sta andando clamorosamente all-in, una vorrebbe (ma non puo!), e un'altra è in balia del momento",
+      "url": "https://www.tuttomercatoweb.com/editoriale/svolta-epocale-big-italiane-programmano-estate-colpi-e-uscite-gennaio-andando-clamorosamente-all-in-2308219",
+      "estratto": "È uno degli anni più difficili e convulsi per il calciomercato mondiale e figuriamoci per quello italiani.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2027-01-01T00:15:00+00:00"
+    },
+    {
+      "id": "d6f1c23a16",
+      "titolo": "1 gennaio 2025, il Barcellona non può registrare Dani Olmo. Il comunicato de LaLiga",
+      "url": "https://www.tuttomercatoweb.com/accadde-oggi/1-gennaio-2025-barcellona-registrare-dani-olmo-comunicato-de-laliga-2308438",
+      "estratto": "L'1 di gennaio del 2025, il Barcellona rischia di perdere Dani Olmo e Pau Victor.",
+      "fonte": "TMW",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-31T23:00:50+00:00",
+      "squadra": "Barcelona"
+    },
+    {
+      "id": "a45f4b7e68",
+      "titolo": "Calciomercato no stop - Indiscrezioni, trattative e retroscena del 31 dicembre",
+      "url": "https://www.tuttomercatoweb.com/serie-a/i-calciomercato-i-stop-indiscrezioni-trattative-retroscena-31-dicembre-2308740",
+      "estratto": "NAPOLI, ECCO IL PRIMO ACQUISTO: PRESO ANDRÉ DAL CORINTHIANS.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-31T23:00:01+00:00"
+    },
+    {
+      "id": "90ae975c1e",
+      "titolo": "Top e flop del 2026, il voto ai direttori sportivi: Castagnini il migliore dell'anno, delusione Paratici",
+      "url": "https://www.tuttomercatoweb.com/a-tu-per-tu/top-flop-2026-voto-direttori-sportivi-castagnini-migliore-anno-delusione-paratici-2308743",
+      "estratto": "Primo dell'anno, tempo di bilanci su ciò che è appena passato agli archivi e voglia di proiettarsi al futuro con grande energia.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-31T23:00:00+00:00"
+    },
+    {
+      "id": "6139c60071",
+      "titolo": "Fuori Mercato - Postura da Busquets, cognome da Principe: Federico Redondo sale in cattedra",
+      "url": "https://www.tuttomercatoweb.com/podcast-tmw/mercato-postura-busquets-cognome-principe-federico-redondo-sale-cattedra-2307206",
+      "estratto": "Prende il via oggi una nuova puntata di Fuori Mercato, il podcast di TuttoMercatoWeb.",
+      "fonte": "TMW",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-31T22:44:00+00:00"
     },
     {
       "id": "6cc242d3ef",
@@ -389,7 +444,7 @@
       "serie": "Estero",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2026-12-31T22:30:26+00:00"
+      "pubblicato": "2026-12-31T22:43:40+00:00"
     },
     {
       "id": "1d60e7b385",
@@ -448,51 +503,6 @@
       "punteggio": 0,
       "pubblicato": "2026-12-31T22:05:31+00:00",
       "squadra": "Leeds"
-    },
-    {
-      "id": "89dd2cb657",
-      "titolo": "Erasmo Iacovone, la storia del Maradona di Taranto",
-      "url": "https://www.tuttomercatoweb.com/storie-di-calcio/erasmo-iacovone-storia-maradona-taranto-2283539",
-      "estratto": "Ci sono giocatori che diventano simbolo di una città.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-31T21:26:00+00:00"
-    },
-    {
-      "id": "6bf97388a0",
-      "titolo": "Vicenza, occhi su Tenkorang per il centrocampo: il giocatore è in scadenza con il Ravenna",
-      "url": "https://www.tuttomercatoweb.com/serie-b/vicenza-occhi-tenkorang-centrocampo-giocatore-scadenza-ravenna-2308714",
-      "estratto": "Il centrocampo si prepara a essere il reparto più interessato dalle operazioni del Vicenza nel mercato di gennaio.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-31T21:23:07+00:00",
-      "squadra": "Vicenza"
-    },
-    {
-      "id": "1b61d89154",
-      "titolo": "Fenerbahce, spesi quasi 400 milioni per i calciatori. Ma anche il Galatasaray non è da meno",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/fenerbahce-spesi-400-calciatori-galatasaray-2308399",
-      "estratto": "I due grandi club di Istanbul hanno seguito strategie di mercato ambiziose, ma con caratteristiche differenti.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-31T21:15:14+00:00"
-    },
-    {
-      "id": "ae79ba7391",
-      "titolo": "I migliori marcatori del 2026: Raphinha batte Kane e Malen, nessuno come Toney",
-      "url": "https://www.tuttomercatoweb.com/serie-a/migliori-marcatori-2026-raphinha-batte-kane-malen-toney-2308726",
-      "estratto": "In tutto il 2026, l'anno che si sta per chiudere, nei cinque principali campionati europei, soltanto quattro giocatori hanno segnato più di Donyell Malen.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-31T21:08:33+00:00"
     },
     {
       "id": "91dd7814c9",
@@ -597,18 +607,6 @@
       "pubblicato": "2026-12-30T20:37:09+00:00"
     },
     {
-      "id": "e2471ffb18",
-      "titolo": "Conducente di una barca arrestato dopo la morte della stella del calcio Diogenes e del figlioletto, mentre i testimoni sostengono che sia 'fuggito a nuoto' mentre l'atleta e la sua famiglia annegavano",
-      "url": "https://www.dailymail.com/sport/football/article-16402147/boat-driver-arrested-diogenes-death-buzios.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "È stato confermato il decesso del venticinquenne Diogenes Vinicius da Silva nell'incidente al largo della costa di Armação dos Búzios, nello stato di Rio de Janeiro, insieme al figlio di 11 mesi, alla madre e a una tata.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2026-12-30T19:20:39+00:00",
-      "squadra": "Barcelona"
-    },
-    {
       "id": "b824952c17",
       "titolo": "Calciatore della National League licenziato dal club dopo due cartellini rossi diretti in soli 23 giorni per interventi horror",
       "url": "https://www.dailymail.com/sport/football/article-16402207/National-League-footballer-SACKED-club-two-straight-red-cards-just-23-days-horror-tackles.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -652,6 +650,18 @@
       "citazione": false,
       "punteggio": 0,
       "pubblicato": "2026-12-30T15:19:05+00:00"
+    },
+    {
+      "id": "2918563888",
+      "titolo": "Tragedia in Brasile: portiere del Santos morto insieme alla madre, al figlio di 11 mesi e la tata",
+      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/sudamerica/brasile/2026/12/30-153581871/tragedia_in_brasile_portiere_del_santos_morto_insieme_alla_madre_al_figlio_di_11_mesi_e_la_tata/",
+      "estratto": "Il 25enne Diogenes Vinicius da Silva è rimasto vittima di un incidente in motoscafo ad Armacao dos Buzios. La conferma è arrivata dal Comune brasiliano",
+      "fonte": "Tuttosport",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 0,
+      "pubblicato": "2026-12-30T13:09:00+00:00",
+      "squadra": "Santos"
     },
     {
       "id": "618e6dc677",
@@ -761,27 +771,27 @@
       "squadra": "Genoa"
     },
     {
-      "id": "ebc696f8f9",
-      "titolo": "Ronaldo e Roberto Carlos entrano nell'Inter de Limeira: piano da 75 milioni di euro per la scalata alla Serie A",
-      "url": "https://www.tuttomercatoweb.com/altre-notizie/ronaldo-roberto-carlos-entrano-inter-de-limeira-piano-75-euro-scalata-serie-2308742",
-      "estratto": "Un nuovo, ambizioso capitolo si apre per il calcio brasiliano nel segno di due icone mondiali, Ronaldo Nazário e Roberto Carlos sono entrati ufficialmente nell'azionariato della Inter Holding Ltda, la società che ha assunto il controllo dell'Inter de",
+      "id": "e5201a6e78",
+      "titolo": "Napoli, alla fine André lo allena Allegri. Ufficiale il primo colpo di gennaio, con lo sconto",
+      "url": "https://www.tuttomercatoweb.com/serie-a/napoli-andre-allena-allegri-ufficiale-colpo-gennaio-sconto-2308718",
+      "estratto": "Il Napoli chiude il 2026 con il primo acquisto del mercato invernale.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -170,
-      "pubblicato": "2026-12-31T21:41:51+00:00",
-      "squadra": "Inter Milan"
+      "pubblicato": "2026-12-31T22:52:00+00:00",
+      "squadra": "Napoli"
     },
     {
-      "id": "68a0cea63a",
-      "titolo": "Endrick ko, rischia 6 mesi di stop. E il Milan cambia il mercato: le top news delle 22",
-      "url": "https://www.tuttomercatoweb.com/serie-a/endrick-ko-rischia-6-stop-milan-cambia-mercato-top-news-22-2308748",
-      "estratto": "Arriva la conferma da parte del Real Madrid.",
+      "id": "bc12a311d8",
+      "titolo": "Endrick, sfuma il Milan: frattura al piede e operazione. Rischia cinque mesi di stop, sale Diallo",
+      "url": "https://www.tuttomercatoweb.com/serie-a/endrick-sfuma-milan-frattura-piede-operazione-rischia-stop-sale-diallo-2308745",
+      "estratto": "\"Voglio lasciare il Real Madrid e giocare di più.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -170,
-      "pubblicato": "2026-12-31T21:00:37+00:00",
+      "pubblicato": "2026-12-31T22:50:17+00:00",
       "squadra": "Milan"
     },
     {
@@ -797,16 +807,16 @@
       "squadra": "AS Roma"
     },
     {
-      "id": "f214d006ab",
-      "titolo": "Il colpo André è ufficiale: l'annuncio di De Laurentiis e il comunicato del Napoli",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/31-153610130/il_colpo_andr_ufficiale_l_annuncio_di_de_laurentiis_e_il_comunicato_del_napoli/",
-      "estratto": "Il centrocampista brasiliano classe 2006 arriva a titolo definitivo dal Corinthians",
-      "fonte": "Corriere dello Sport",
+      "id": "f84978eb95",
+      "titolo": "Calciomercato Inter, nuova idea in difesa: Kabak subito. Calhanoglu, sul rinnovo non c’è intesa",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/31-153606611/calciomercato_inter_nuova_idea_in_difesa_kabak_subito_calhanoglu_sul_rinnovo_non_c_intesa/",
+      "estratto": "Il turco dell’Hoffenheim era sotto osservazione per giugno. L’agente del centrocampista: \"Ancora nessun accordo sulle cifre. Hakan è un top\"",
+      "fonte": "Tuttosport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -170,
-      "pubblicato": "2026-12-31T14:17:04+00:00",
-      "squadra": "Napoli"
+      "pubblicato": "2026-12-31T11:07:52+00:00",
+      "squadra": "Inter Milan"
     },
     {
       "id": "a34f136ebf",
@@ -821,28 +831,28 @@
       "squadra": "Lazio"
     },
     {
-      "id": "c1aee17214",
-      "titolo": "Palermo, torna di moda Corazza: offerti 6 milioni al Bologna in caso di promozione",
-      "url": "https://www.tuttomercatoweb.com/serie-b/palermo-torna-moda-corazza-offerti-6-bologna-promozione-2308717",
-      "estratto": "Il Palermo torna alla carica per Tommaso Corazza, esterno arrivato al Vicenza la scorsa estate in prestito dal Bologna.",
-      "fonte": "TMW",
-      "serie": "Serie A",
+      "id": "5f72da42db",
+      "titolo": "Dalla paura e dalla tensione alla sfida e alla determinazione, Jack Gaughan parla con i tifosi del Manchester City e racconta come il verdetto di colpevolezza li stia lacerando",
+      "url": "https://www.dailymail.com/sport/football/article-16404035/Man-City-guilty-verdict-fans.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Richard Burns ha 38 anni. Follemente innamorato del Manchester City, proprio come il suo bambino di sei anni. Il piccolo Burns è un appassionato di Erling Haaland. È la loro passione, li unisce ancora di più. Una passione che ora non è più così facil",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
       "citazione": false,
       "punteggio": -200,
-      "pubblicato": "2026-12-31T21:38:56+00:00",
-      "squadra": "Palermo"
+      "pubblicato": "2027-01-01T02:00:50+00:00",
+      "squadra": "Man City"
     },
     {
-      "id": "5b251a05ce",
-      "titolo": "Catanzaro, vicino il colpo Cretella: trattativa in fase di definizione",
-      "url": "https://www.tuttomercatoweb.com/serie-b/catanzaro-colpo-cretella-trattativa-fase-definizione-2308722",
-      "estratto": "Il Catanzaro è vicino a mettere a segno un rinforzo per il centrocampo: Carmine Cretella.",
+      "id": "524f26acb0",
+      "titolo": "Bologna, 400 milioni spesi in otto anni. Ma il saldo è praticamente in parità",
+      "url": "https://www.tuttomercatoweb.com/serie-a/bologna-400-spesi-anni-saldo-praticamente-parita-2308411",
+      "estratto": "Come opera il Bologna sul mercato? Negli ultimi anni ha modificato progressivamente la propria strategia di mercato, passando da una politica orientata soprattutto alla permanenza in Serie A a un progetto sportivo più ambizioso.",
       "fonte": "TMW",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -200,
-      "pubblicato": "2026-12-31T20:53:08+00:00",
-      "squadra": "Catanzaro"
+      "pubblicato": "2026-12-31T22:45:07+00:00",
+      "squadra": "Bologna"
     },
     {
       "id": "7136e6a81d",
@@ -857,28 +867,16 @@
       "squadra": "Leeds"
     },
     {
-      "id": "5215a81fa4",
-      "titolo": "Gineitis, il Bologna bussa: la posizione del Torino",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/31-153605631/gineitis_il_bologna_bussa_la_posizione_del_torino/",
-      "estratto": "I discorsi tra i granata e la società emiliana non riguardano soltanto Heggem e Kulenovic: a Palladino piace anche il jolly lituano",
-      "fonte": "Tuttosport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-31T11:05:00+00:00",
-      "squadra": "Bologna"
-    },
-    {
-      "id": "b802104967",
-      "titolo": "Cosa sta frustrando Enzo Maresca al Manchester City: scambi \"franchi\" con due dei suoi giocatori negli spogliatoi, dubbi sul futuro di Rayan Cherki e la richiesta di dare di più alle stelle in difficoltà, rivelato da JACK GAUGHAN",
-      "url": "https://www.dailymail.com/sport/football/article-16396217/Whats-frustrating-Enzo-Maresca-Man-City-Frank-exchanges-two-players-dressing-room-doubts-Rayan-Cherkis-future-demanding-struggling-stars-revealed-JACK-GAUGHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "JACK GAUGHAN DAL HILL DICKINSON STADIUM: Lasciando da parte tattiche e stili, forse l'aspetto più difficile dei primi sei mesi alla guida di giocatori della qualità del Manchester City è la gestione dei rapporti.",
+      "id": "e2471ffb18",
+      "titolo": "Conducente di una barca arrestato dopo la morte della stella del calcio Diogenes e del figlioletto, mentre i testimoni sostengono che sia 'fuggito a nuoto' mentre l'atleta e la sua famiglia annegavano",
+      "url": "https://www.dailymail.com/sport/football/article-16402147/boat-driver-arrested-diogenes-death-buzios.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "È stato confermato il decesso del venticinquenne Diogenes Vinicius da Silva nell'incidente al largo della costa di Armação dos Búzios, nello stato di Rio de Janeiro, insieme al figlio di 11 mesi, alla madre e a una tata.",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": true,
+      "citazione": false,
       "punteggio": -200,
-      "pubblicato": "2026-12-31T09:31:52+00:00",
-      "squadra": "Man City"
+      "pubblicato": "2026-12-30T19:20:39+00:00",
+      "squadra": "Barcelona"
     },
     {
       "id": "df11d853ef",
@@ -893,16 +891,16 @@
       "squadra": "Como"
     },
     {
-      "id": "9d2389751c",
-      "titolo": "Lamine Yamal trascorrerà l'intera carriera al Barcellona: la promessa dell'agente Jorge Mendes",
-      "url": "https://www.espn.com/soccer/story/_/id/50908728/lamine-yamal-barcelona-jorge-mendes",
-      "estratto": "Lamine Yamal giocherà per sempre nel Barcellona perché i campioni di Spagna non lo lasceranno mai partire, ha dichiarato l'agente del calciatore.",
-      "fonte": "ESPN",
+      "id": "842065afde",
+      "titolo": "Manchester United, Pochettino chiude alle voci su Rashford: \"Non pensiamo a una sua partenza\"",
+      "url": "https://www.tuttomercatoweb.com/calcio-estero/manchester-united-pochettino-chiude-voci-rashford-non-pensiamo-partenza-2308719",
+      "estratto": "Il futuro di Marcus Rashford continua a far discutere, ma Mauricio Pochettino ha lasciato intendere che l'attaccante inglese resta parte integrante dei suoi piani al Manchester United, nonostante le voci di mercato in vista della finestra di gennaio.",
+      "fonte": "TMW",
       "serie": "Estero",
-      "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-29T11:32:28+00:00",
-      "squadra": "Barcelona"
+      "citazione": true,
+      "punteggio": -240,
+      "pubblicato": "2026-12-31T22:00:25+00:00",
+      "squadra": "Man Utd"
     },
     {
       "id": "6ee1ed4c91",
@@ -965,18 +963,6 @@
       "squadra": "Juventus"
     },
     {
-      "id": "1cb122d0e5",
-      "titolo": "Fiorentina, quasi 500 milioni di investimenti dal 2018. Ma anche tante cessioni importanti",
-      "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-500-investimenti-2018-tante-cessioni-importanti-2308402",
-      "estratto": "Come opera la Fiorentina sul mercato? Negli ultimi anni ha alternato diverse strategie di mercato, principalmente investimenti per rinforzare la rosa e cessioni di giocatori diventati centrali nel progetto tecnico.",
-      "fonte": "TMW",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -370,
-      "pubblicato": "2026-12-31T21:45:47+00:00",
-      "squadra": "Fiorentina"
-    },
-    {
       "id": "b4232364ae",
       "titolo": "Endrick si infortuna al piede: fuori almeno quattro mesi. Cosa cambia per il mercato del Milan",
       "url": "https://www.corrieredellosport.it/news/calcio/2026/12/31-153611661/endrick_si_infortuna_al_piede_fuori_almeno_quattro_mesi_cosa_cambia_per_il_mercato_del_milan/",
@@ -989,15 +975,15 @@
       "squadra": "Milan"
     },
     {
-      "id": "6803602119",
-      "titolo": "Ultimo allenamento del 2026 per il Napoli: gli aggiornamenti da Castel Volturno",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/31-153608630/ultimo_allenamento_del_2026_per_il_napoli_gli_aggiornamenti_da_castel_volturno/",
-      "estratto": "Gli azzurri hanno proseguito la preparazione in vista della trasferta al Tardini contro il Parma",
+      "id": "f214d006ab",
+      "titolo": "Il colpo André è ufficiale: l'annuncio di De Laurentiis e il comunicato del Napoli",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/31-153610130/il_colpo_andr_ufficiale_l_annuncio_di_de_laurentiis_e_il_comunicato_del_napoli/",
+      "estratto": "Il centrocampista brasiliano classe 2006 arriva a titolo definitivo dal Corinthians",
       "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -370,
-      "pubblicato": "2026-12-31T12:59:08+00:00",
+      "pubblicato": "2026-12-31T14:17:04+00:00",
       "squadra": "Napoli"
     },
     {
@@ -1013,27 +999,51 @@
       "squadra": "AS Roma"
     },
     {
-      "id": "f84978eb95",
-      "titolo": "Calciomercato Inter, nuova idea in difesa: Kabak subito. Calhanoglu, sul rinnovo non c’è intesa",
-      "url": "https://www.tuttosport.com/news/calcio/serie-a/inter/2026/12/31-153606611/calciomercato_inter_nuova_idea_in_difesa_kabak_subito_calhanoglu_sul_rinnovo_non_c_intesa/",
-      "estratto": "Il turco dell’Hoffenheim era sotto osservazione per giugno. L’agente del centrocampista: \"Ancora nessun accordo sulle cifre. Hakan è un top\"",
-      "fonte": "Tuttosport",
+      "id": "ab0fbd95c9",
+      "titolo": "Le Normand aspetta Stones: l'Inter e il gioco a incastri sul mercato",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/inter/2026/12/31-153605533/le_normand_aspetta_stones_l_inter_e_il_gioco_a_incastri_sul_mercato/",
+      "estratto": "La squadra di Chivu ha già posti liberi in lista ma non vuole una rosa extralarge: l’ex City cerca il ritorno in Premier League",
+      "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -370,
-      "pubblicato": "2026-12-31T11:07:52+00:00",
+      "pubblicato": "2026-12-31T09:46:12+00:00",
       "squadra": "Inter Milan"
     },
     {
-      "id": "c53ee22d03",
-      "titolo": "'Mi sarei fatto espellere per questo!': James Tarkowski sbotta dopo essere stato colpito da una gomitata di Erling Haaland prima che la stella del Manchester City strappi la fascia di capitano al giocatore dell'Everton in una battaglia d'altri tempi",
-      "url": "https://www.dailymail.com/sport/football/article-16400625/James-Tarkowski-fumes-Erling-Haaland-avoids-red-card-despite-elbow-Everton-star.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Sarà anche stata una serata povera di qualità e spettacolo al Hill Dickinson Stadium, ma non è certo mancata la tensione tra Erling Haaland e James Tarkowski.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
+      "id": "4066d2424b",
+      "titolo": "Marcandalli, la Fiorentina si fa avanti: De Rossi fa resistenza e vuole tenerlo al Genoa",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/fiorentina/2026/12/31-153603745/marcandalli_la_fiorentina_si_fa_avanti_de_rossi_fa_resistenza_e_vuole_tenerlo_al_genoa/",
+      "estratto": "I viola sondano il centrale dei rossoblù per arginare la quantità di gol subiti finora dalla difesa",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -370,
+      "pubblicato": "2026-12-31T07:31:48+00:00",
+      "squadra": "Fiorentina"
+    },
+    {
+      "id": "5215a81fa4",
+      "titolo": "Gineitis, il Bologna bussa: la posizione del Torino",
+      "url": "https://www.tuttosport.com/news/calcio/serie-a/torino/2026/12/31-153605631/gineitis_il_bologna_bussa_la_posizione_del_torino/",
+      "estratto": "I discorsi tra i granata e la società emiliana non riguardano soltanto Heggem e Kulenovic: a Palladino piace anche il jolly lituano",
+      "fonte": "Tuttosport",
+      "serie": "Serie A",
       "citazione": false,
       "punteggio": -400,
-      "pubblicato": "2026-12-30T15:26:52+00:00",
+      "pubblicato": "2026-12-31T11:05:00+00:00",
+      "squadra": "Bologna"
+    },
+    {
+      "id": "b802104967",
+      "titolo": "Cosa sta frustrando Enzo Maresca al Manchester City: scambi \"franchi\" con due dei suoi giocatori negli spogliatoi, dubbi sul futuro di Rayan Cherki e la richiesta di dare di più alle stelle in difficoltà, rivelato da JACK GAUGHAN",
+      "url": "https://www.dailymail.com/sport/football/article-16396217/Whats-frustrating-Enzo-Maresca-Man-City-Frank-exchanges-two-players-dressing-room-doubts-Rayan-Cherkis-future-demanding-struggling-stars-revealed-JACK-GAUGHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "JACK GAUGHAN DAL HILL DICKINSON STADIUM: Lasciando da parte tattiche e stili, forse l'aspetto più difficile dei primi sei mesi alla guida di giocatori della qualità del Manchester City è la gestione dei rapporti.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": true,
+      "punteggio": -400,
+      "pubblicato": "2026-12-31T09:31:52+00:00",
       "squadra": "Man City"
     },
     {
@@ -1049,15 +1059,27 @@
       "squadra": "Leeds"
     },
     {
-      "id": "842065afde",
-      "titolo": "Manchester United, Pochettino chiude alle voci su Rashford: \"Non pensiamo a una sua partenza\"",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/manchester-united-pochettino-chiude-voci-rashford-non-pensiamo-partenza-2308719",
-      "estratto": "Il futuro di Marcus Rashford continua a far discutere, ma Mauricio Pochettino ha lasciato intendere che l'attaccante inglese resta parte integrante dei suoi piani al Manchester United, nonostante le voci di mercato in vista della finestra di gennaio.",
-      "fonte": "TMW",
+      "id": "9d2389751c",
+      "titolo": "Lamine Yamal trascorrerà l'intera carriera al Barcellona: la promessa dell'agente Jorge Mendes",
+      "url": "https://www.espn.com/soccer/story/_/id/50908728/lamine-yamal-barcelona-jorge-mendes",
+      "estratto": "Lamine Yamal giocherà per sempre nel Barcellona perché i campioni di Spagna non lo lasceranno mai partire, ha dichiarato l'agente del calciatore.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -400,
+      "pubblicato": "2026-12-29T11:32:28+00:00",
+      "squadra": "Barcelona"
+    },
+    {
+      "id": "b63d20a136",
+      "titolo": "Cantona: \"United, ciò che abbiamo costruito è andato distrutto. Calcio volante? Non mi pento\"",
+      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/manchester-united/2026/12/31-153611534/cantona_united_ci_che_abbiamo_costruito_andato_distrutto_calcio_volante_non_mi_pento/",
+      "estratto": "\"Si parla degli errori di allenatori e calciatori ma bisognerebbe guardare più in alto\", le parole dell'ex attaccante",
+      "fonte": "Tuttosport",
       "serie": "Estero",
       "citazione": true,
       "punteggio": -440,
-      "pubblicato": "2026-12-31T22:00:25+00:00",
+      "pubblicato": "2026-12-31T15:45:14+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1109,6 +1131,18 @@
       "squadra": "Juventus"
     },
     {
+      "id": "6803602119",
+      "titolo": "Ultimo allenamento del 2026 per il Napoli: gli aggiornamenti da Castel Volturno",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/31-153608630/ultimo_allenamento_del_2026_per_il_napoli_gli_aggiornamenti_da_castel_volturno/",
+      "estratto": "Gli azzurri hanno proseguito la preparazione in vista della trasferta al Tardini contro il Parma",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -570,
+      "pubblicato": "2026-12-31T12:59:08+00:00",
+      "squadra": "Napoli"
+    },
+    {
       "id": "0a9dc3c711",
       "titolo": "Roma, Garnacho conti permettendo. Si pensa anche a Oosterwolde",
       "url": "https://www.tuttosport.com/news/calcio/serie-a/roma/2026/12/31-153604560/roma_garnacho_conti_permettendo_si_pensa_anche_a_oosterwolde/",
@@ -1119,18 +1153,6 @@
       "punteggio": -570,
       "pubblicato": "2026-12-31T11:08:08+00:00",
       "squadra": "AS Roma"
-    },
-    {
-      "id": "ab0fbd95c9",
-      "titolo": "Le Normand aspetta Stones: l'Inter e il gioco a incastri sul mercato",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/inter/2026/12/31-153605533/le_normand_aspetta_stones_l_inter_e_il_gioco_a_incastri_sul_mercato/",
-      "estratto": "La squadra di Chivu ha già posti liberi in lista ma non vuole una rosa extralarge: l’ex City cerca il ritorno in Premier League",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -570,
-      "pubblicato": "2026-12-31T09:46:12+00:00",
-      "squadra": "Inter Milan"
     },
     {
       "id": "a44141d2a5",
@@ -1145,51 +1167,27 @@
       "squadra": "Milan"
     },
     {
-      "id": "5161b802c1",
-      "titolo": "Allegri e la buona notizia in casa Napoli: stop finito per Buongiorno. L'operazione al menisco è solo un ricordo",
-      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/31-153602905/allegri_e_la_buona_notizia_in_casa_napoli_stop_finito_per_buongiorno_l_operazione_al_menisco_solo_un_ricordo/",
-      "estratto": "Il centrale sta per tornare finalmente a disposizione del tecnico dopo l'intervento dello scorso luglio",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -570,
-      "pubblicato": "2026-12-31T07:33:18+00:00",
-      "squadra": "Napoli"
-    },
-    {
-      "id": "4066d2424b",
-      "titolo": "Marcandalli, la Fiorentina si fa avanti: De Rossi fa resistenza e vuole tenerlo al Genoa",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/fiorentina/2026/12/31-153603745/marcandalli_la_fiorentina_si_fa_avanti_de_rossi_fa_resistenza_e_vuole_tenerlo_al_genoa/",
-      "estratto": "I viola sondano il centrale dei rossoblù per arginare la quantità di gol subiti finora dalla difesa",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": -570,
-      "pubblicato": "2026-12-31T07:31:48+00:00",
-      "squadra": "Fiorentina"
-    },
-    {
-      "id": "0b8a259024",
-      "titolo": "Premier League: Gianluigi Donnarumma ESCLUSO per la visita del Manchester City a Everton, oltre agli aggiornamenti da Tottenham-Brighton e Hull-Leeds",
-      "url": "https://www.dailymail.com/sport/football/article-16396207/Everton-vs-Manchester-City-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Benvenuti alla diretta di Daily Mail Sport per gli ultimi aggiornamenti sull'azione di Premier League di martedì sera, con l'Everton che ospita il Manchester City e aggiornamenti da tutti i campi.",
+      "id": "c53ee22d03",
+      "titolo": "'Mi sarei fatto espellere per questo!': James Tarkowski sbotta dopo essere stato colpito da una gomitata di Erling Haaland prima che la stella del Manchester City strappi la fascia di capitano al giocatore dell'Everton in una battaglia d'altri tempi",
+      "url": "https://www.dailymail.com/sport/football/article-16400625/James-Tarkowski-fumes-Erling-Haaland-avoids-red-card-despite-elbow-Everton-star.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Sarà anche stata una serata povera di qualità e spettacolo al Hill Dickinson Stadium, ma non è certo mancata la tensione tra Erling Haaland e James Tarkowski.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -600,
-      "pubblicato": "2026-12-29T23:57:58+00:00",
+      "pubblicato": "2026-12-30T15:26:52+00:00",
       "squadra": "Man City"
     },
     {
-      "id": "b63d20a136",
-      "titolo": "Cantona: \"United, ciò che abbiamo costruito è andato distrutto. Calcio volante? Non mi pento\"",
-      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/manchester-united/2026/12/31-153611534/cantona_united_ci_che_abbiamo_costruito_andato_distrutto_calcio_volante_non_mi_pento/",
-      "estratto": "\"Si parla degli errori di allenatori e calciatori ma bisognerebbe guardare più in alto\", le parole dell'ex attaccante",
-      "fonte": "Tuttosport",
+      "id": "2c8c8f277d",
+      "titolo": "Mauricio Pochettino esorta la dirigenza del Manchester United a usare il «buon senso» e a sostenerlo a gennaio, nonostante la fine di un 2026 da incubo con due vittorie consecutive, e insiste: «Nessun piano» per la cessione di Marcus Rashford",
+      "url": "https://www.dailymail.com/sport/football/article-16403049/Mauricio-Pochettino-Man-Uniteds-board-common-sense.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "CHRIS WHEELER: Pochettino è entusiasta dei successi consecutivi contro Sunderland e Forest in vista della trasferta di sabato a Brighton, ma ha ribadito che ciò non cambierà i piani dello United.",
+      "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": true,
       "punteggio": -640,
-      "pubblicato": "2026-12-31T15:45:14+00:00",
+      "pubblicato": "2026-12-30T23:55:09+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1241,39 +1239,39 @@
       "squadra": "AS Roma"
     },
     {
-      "id": "83fcab40fe",
-      "titolo": "Mastantuono e la bellissima suggestione Napoli: tutto dipende da un’altra cessione. Ma prima Esposito o Varela",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/napoli/2026/12/31-153603091/mastantuono_pu_davvero_andare_al_napoli_tutto_dipende_da_unaltra_cessione_prima_esposito_o_varela/",
-      "estratto": "De Bruyne e Rrahmani restano in sospeso. Il fantasista viola nel mirino, ma serve prima vendere",
+      "id": "5161b802c1",
+      "titolo": "Allegri e la buona notizia in casa Napoli: stop finito per Buongiorno. L'operazione al menisco è solo un ricordo",
+      "url": "https://www.corrieredellosport.it/news/calcio/serie-a/napoli/2026/12/31-153602905/allegri_e_la_buona_notizia_in_casa_napoli_stop_finito_per_buongiorno_l_operazione_al_menisco_solo_un_ricordo/",
+      "estratto": "Il centrale sta per tornare finalmente a disposizione del tecnico dopo l'intervento dello scorso luglio",
       "fonte": "Corriere dello Sport",
       "serie": "Serie A",
       "citazione": false,
       "punteggio": -770,
-      "pubblicato": "2026-12-31T07:10:07+00:00",
+      "pubblicato": "2026-12-31T07:33:18+00:00",
       "squadra": "Napoli"
     },
     {
-      "id": "7ef7f5dc5c",
-      "titolo": "\"È calmo fuori, ma dentro c'ha il fuoco\": Fonti rivelano perché il mostro di mentalità Geronimo Rulli è il sostituto perfetto di Gianluigi Donnarumma, mentre Enzo Maresca valuta finalmente di escludere il numero uno del Manchester City dopo i gravi errori",
-      "url": "https://www.dailymail.com/sport/football/article-16397337/geronimo-rulli-manchester-city-donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "L'espressione di Maresca nei minuti successivi a quel gol di Jacob Murphy su a Newcastle l'altra sera raccontava una storia di turbamento e rimpianto. La consapevolezza che non si può andare avanti così.",
+      "id": "0b8a259024",
+      "titolo": "Premier League: Gianluigi Donnarumma ESCLUSO per la visita del Manchester City a Everton, oltre agli aggiornamenti da Tottenham-Brighton e Hull-Leeds",
+      "url": "https://www.dailymail.com/sport/football/article-16396207/Everton-vs-Manchester-City-Premier-League-LIVE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Benvenuti alla diretta di Daily Mail Sport per gli ultimi aggiornamenti sull'azione di Premier League di martedì sera, con l'Everton che ospita il Manchester City e aggiornamenti da tutti i campi.",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": true,
+      "citazione": false,
       "punteggio": -800,
-      "pubblicato": "2026-12-29T09:19:02+00:00",
+      "pubblicato": "2026-12-29T23:57:58+00:00",
       "squadra": "Man City"
     },
     {
-      "id": "2c8c8f277d",
-      "titolo": "Mauricio Pochettino esorta la dirigenza del Manchester United a usare il «buon senso» e a sostenerlo a gennaio, nonostante la fine di un 2026 da incubo con due vittorie consecutive, e insiste: «Nessun piano» per la cessione di Marcus Rashford",
-      "url": "https://www.dailymail.com/sport/football/article-16403049/Mauricio-Pochettino-Man-Uniteds-board-common-sense.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "CHRIS WHEELER: Pochettino è entusiasta dei successi consecutivi contro Sunderland e Forest in vista della trasferta di sabato a Brighton, ma ha ribadito che ciò non cambierà i piani dello United.",
+      "id": "77e0cf787c",
+      "titolo": "\"Giocare per il Manchester United è un privilegio\": Mauricio Pochettino promette di usare il pugno di ferro con i suoi fuoriclasse e avvisa che \"c'è ancora molto da migliorare\" mentre puntano a due vittorie consecutive in Premier League per la prima volta da maggio",
+      "url": "https://www.dailymail.com/sport/football/article-16397861/Playing-Man-United-privilege-Mauricio-Pochettino-vows-tough-stars-warns-theres-lot-improve-Premier-League-wins-time-May.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Mauricio Pochettino ha promesso di continuare a essere severo con i giocatori del Manchester United e ha avvisato che non devono montarsi la testa dopo aver battuto il Nottingham Forest.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": true,
       "punteggio": -840,
-      "pubblicato": "2026-12-30T23:55:09+00:00",
+      "pubblicato": "2026-12-29T14:00:46+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1325,15 +1323,39 @@
       "squadra": "AS Roma"
     },
     {
-      "id": "77e0cf787c",
-      "titolo": "\"Giocare per il Manchester United è un privilegio\": Mauricio Pochettino promette di usare il pugno di ferro con i suoi fuoriclasse e avvisa che \"c'è ancora molto da migliorare\" mentre puntano a due vittorie consecutive in Premier League per la prima volta da maggio",
-      "url": "https://www.dailymail.com/sport/football/article-16397861/Playing-Man-United-privilege-Mauricio-Pochettino-vows-tough-stars-warns-theres-lot-improve-Premier-League-wins-time-May.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Mauricio Pochettino ha promesso di continuare a essere severo con i giocatori del Manchester United e ha avvisato che non devono montarsi la testa dopo aver battuto il Nottingham Forest.",
+      "id": "83fcab40fe",
+      "titolo": "Mastantuono e la bellissima suggestione Napoli: tutto dipende da un’altra cessione. Ma prima Esposito o Varela",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-mercato/napoli/2026/12/31-153603091/mastantuono_pu_davvero_andare_al_napoli_tutto_dipende_da_unaltra_cessione_prima_esposito_o_varela/",
+      "estratto": "De Bruyne e Rrahmani restano in sospeso. Il fantasista viola nel mirino, ma serve prima vendere",
+      "fonte": "Corriere dello Sport",
+      "serie": "Serie A",
+      "citazione": false,
+      "punteggio": -970,
+      "pubblicato": "2026-12-31T07:10:07+00:00",
+      "squadra": "Napoli"
+    },
+    {
+      "id": "7ef7f5dc5c",
+      "titolo": "\"È calmo fuori, ma dentro c'ha il fuoco\": Fonti rivelano perché il mostro di mentalità Geronimo Rulli è il sostituto perfetto di Gianluigi Donnarumma, mentre Enzo Maresca valuta finalmente di escludere il numero uno del Manchester City dopo i gravi errori",
+      "url": "https://www.dailymail.com/sport/football/article-16397337/geronimo-rulli-manchester-city-donnarumma.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "L'espressione di Maresca nei minuti successivi a quel gol di Jacob Murphy su a Newcastle l'altra sera raccontava una storia di turbamento e rimpianto. La consapevolezza che non si può andare avanti così.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": true,
+      "punteggio": -1000,
+      "pubblicato": "2026-12-29T09:19:02+00:00",
+      "squadra": "Man City"
+    },
+    {
+      "id": "3979b99514",
+      "titolo": "Marcus Rashford \"non vuole stare al Manchester United\" e tutti i flop dovrebbero essere ceduti a gennaio, tuona Wayne Rooney, che ne indica tre \"molto difficili da mandare via\"",
+      "url": "https://www.dailymail.com/sport/football/article-16399095/Marcus-Rashford-doesnt-want-Man-United-flops-sale-January-says-Wayne-Rooney-naming-three-difficult-out.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Wayne Rooney sostiene che Marcus Rashford voglia lasciare il Manchester United, la squadra del suo cuore, e suggerisce di mettere sul mercato l'intera rosa a disposizione di Mauricio Pochettino alla riapertura della sessione di trasferimenti.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": true,
       "punteggio": -1040,
-      "pubblicato": "2026-12-29T14:00:46+00:00",
+      "pubblicato": "2026-12-29T12:02:45+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1385,15 +1407,15 @@
       "squadra": "AS Roma"
     },
     {
-      "id": "3979b99514",
-      "titolo": "Marcus Rashford \"non vuole stare al Manchester United\" e tutti i flop dovrebbero essere ceduti a gennaio, tuona Wayne Rooney, che ne indica tre \"molto difficili da mandare via\"",
-      "url": "https://www.dailymail.com/sport/football/article-16399095/Marcus-Rashford-doesnt-want-Man-United-flops-sale-January-says-Wayne-Rooney-naming-three-difficult-out.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Wayne Rooney sostiene che Marcus Rashford voglia lasciare il Manchester United, la squadra del suo cuore, e suggerisce di mettere sul mercato l'intera rosa a disposizione di Mauricio Pochettino alla riapertura della sessione di trasferimenti.",
-      "fonte": "Daily Mail",
+      "id": "b0a9c1fae4",
+      "titolo": "Come spendono le big i propri soldi? Dal miliardo e mezzo dello United ai 780 dell'Inter",
+      "url": "https://www.tuttomercatoweb.com/serie-a/spendono-big-propri-soldi-miliardo-united-780-inter-2308413",
+      "estratto": "INTER Inter, spesi 780 milioni e cessioni per 668,6.",
+      "fonte": "TMW",
       "serie": "Estero",
-      "citazione": true,
-      "punteggio": -1240,
-      "pubblicato": "2026-12-29T12:02:45+00:00",
+      "citazione": false,
+      "punteggio": -1250,
+      "pubblicato": "2026-12-31T22:57:45+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1493,15 +1515,15 @@
       "squadra": "Juventus"
     },
     {
-      "id": "ac87b43dd3",
-      "titolo": "La \"finta caduta\" di Harry Maguire contestata dal panel arbitrale della Premier League: la stella del Manchester United bacchettata per il rigore \"errato\" contro l'Arsenal, poche ore dopo un altro penalty ottenuto",
-      "url": "https://www.dailymail.com/sport/football/article-16403887/harry-maguire-premier-league-referee-arsenal-penalty.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "A Harry Maguire non sarebbe dovuto essere assegnato un rigore nella sconfitta del Manchester United in casa dell'Arsenal all'inizio di questo mese, ha stabilito un panel della Premier League.",
+      "id": "308dcc9729",
+      "titolo": "Due leggende di Anfield, l'escluso da 73 milioni di sterline e il difensore focoso che ha bruciato i ponti al Manchester United: le stelle libere di trattare con altri club per la scadenza dei contratti",
+      "url": "https://www.dailymail.com/sport/football/article-16374873/Two-Anfield-legends-73m-outcast-fiery-defender-burnt-bridges-Man-United-stars-free-hold-talks-clubs-deals-set-expire.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Con l'imminente apertura della sessione invernale di calciomercato, ogni allenatore del mondo avrà il compito di valutare la propria rosa e cercare di capire come rinforzare la squadra.",
       "fonte": "Daily Mail",
       "serie": "Estero",
-      "citazione": true,
+      "citazione": false,
       "punteggio": -1680,
-      "pubblicato": "2026-12-31T21:50:46+00:00",
+      "pubblicato": "2027-01-01T00:07:37+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1517,42 +1539,6 @@
       "squadra": "Liverpool"
     },
     {
-      "id": "d8980a71c3",
-      "titolo": "L'Arsenal potrebbe tornare alla carica per ingaggiare Vinícius Júnior a gennaio?",
-      "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
-      "estratto": "James Olley valuta le speranze dell'Arsenal nella sessione di calciomercato di gennaio.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1680,
-      "pubblicato": "2026-12-28T22:50:40+00:00",
-      "squadra": "Arsenal"
-    },
-    {
-      "id": "28a3457086",
-      "titolo": "Manchester United, oltre un miliardo di negativo in otto anni. Eppure non vince più",
-      "url": "https://www.tuttomercatoweb.com/calcio-estero/manchester-united-miliardo-negativo-anni-vince-2308401",
-      "estratto": "Come opera il Manchester United sul mercato? È uno dei club che investono di più.",
-      "fonte": "TMW",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -1880,
-      "pubblicato": "2026-12-31T21:30:55+00:00",
-      "squadra": "Man Utd"
-    },
-    {
-      "id": "d5dbca1506",
-      "titolo": "Alexis Sanchez, contratto da 3 milioni all'anno con la MLS rescisso dopo zero gol e assist in 17 partite: il flop del Manchester United, 38 anni, affronta un'altra risoluzione dopo i problemi con la fidanzata e il litigio con il tecnico",
-      "url": "https://www.dailymail.com/sport/football/article-16404267/alexis-sanchez-mls-contract-terminated.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "L'ex stella di Manchester United e Arsenal, 38 anni, si era unita al club canadese in estate dopo aver lasciato il Siviglia, club della Liga, diventando il giocatore più pagato della squadra.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -2080,
-      "pubblicato": "2026-12-31T20:05:18+00:00",
-      "squadra": "Man Utd"
-    },
-    {
       "id": "c05009d900",
       "titolo": "Il Manchester United trova finalmente l'accordo con il Real Madrid per JJ Gabriel: il sedicenne, che non ha mai giocato tra i professionisti, firma un triennale con una percentuale sulla futura rivendita tre mesi dopo l'addio ai Red Devils",
       "url": "https://www.dailymail.com/sport/football/article-16404413/man-united-real-madrid-jj-gabriel.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1560,20 +1546,8 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -2280,
-      "pubblicato": "2026-12-31T19:35:51+00:00",
-      "squadra": "Man Utd"
-    },
-    {
-      "id": "919be99739",
-      "titolo": "Il calciomercato di gennaio del Manchester United: budget, necessità e potenziali cessioni",
-      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
-      "estratto": "Kobbie Mainoo se ne va? Arriverà Robert Lewandowski? Con lo spettro della retrocessione ancora reale, Mark Ogden e Gab Marcotti discutono delle mosse audaci di gennaio che potrebbero salvare la stagione del Manchester United.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -2480,
-      "pubblicato": "2026-12-31T12:11:10+00:00",
+      "punteggio": -1880,
+      "pubblicato": "2026-12-31T23:53:04+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1584,8 +1558,56 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
+      "punteggio": -2080,
+      "pubblicato": "2026-12-31T23:32:17+00:00",
+      "squadra": "Man Utd"
+    },
+    {
+      "id": "ac87b43dd3",
+      "titolo": "La \"finta caduta\" di Harry Maguire contestata dal panel arbitrale della Premier League: la stella del Manchester United bacchettata per il rigore \"errato\" contro l'Arsenal, poche ore dopo un altro penalty ottenuto",
+      "url": "https://www.dailymail.com/sport/football/article-16403887/harry-maguire-premier-league-referee-arsenal-penalty.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "A Harry Maguire non sarebbe dovuto essere assegnato un rigore nella sconfitta del Manchester United in casa dell'Arsenal all'inizio di questo mese, ha stabilito un panel della Premier League.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": true,
+      "punteggio": -2280,
+      "pubblicato": "2026-12-31T21:50:46+00:00",
+      "squadra": "Man Utd"
+    },
+    {
+      "id": "d5dbca1506",
+      "titolo": "Alexis Sanchez, contratto da 3 milioni all'anno con la MLS rescisso dopo zero gol e assist in 17 partite: il flop del Manchester United, 38 anni, affronta un'altra risoluzione dopo i problemi con la fidanzata e il litigio con il tecnico",
+      "url": "https://www.dailymail.com/sport/football/article-16404267/alexis-sanchez-mls-contract-terminated.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "L'ex stella di Manchester United e Arsenal, 38 anni, si era unita al club canadese in estate dopo aver lasciato il Siviglia, club della Liga, diventando il giocatore più pagato della squadra.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -2480,
+      "pubblicato": "2026-12-31T20:05:18+00:00",
+      "squadra": "Man Utd"
+    },
+    {
+      "id": "e2bd905456",
+      "titolo": "Perché Ogden non esclude l'addio di Rashford al Man Utd a gennaio",
+      "url": "https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january",
+      "estratto": "Mark Ogden spiega perché il ritorno in forma di Marcus Rashford non garantisce che l'attaccante resti al Manchester United dopo la sessione di mercato di gennaio.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
       "punteggio": -2680,
-      "pubblicato": "2026-12-31T12:10:05+00:00",
+      "pubblicato": "2026-12-31T17:32:44+00:00",
+      "squadra": "Man Utd"
+    },
+    {
+      "id": "919be99739",
+      "titolo": "Il calciomercato di gennaio del Manchester United: budget, necessità e potenziali cessioni",
+      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
+      "estratto": "Kobbie Mainoo se ne va? Arriverà Robert Lewandowski? Con lo spettro della retrocessione ancora reale, Mark Ogden e Gab Marcotti discutono delle mosse audaci di gennaio che potrebbero salvare la stagione del Manchester United.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -2880,
+      "pubblicato": "2026-12-31T12:11:10+00:00",
       "squadra": "Man Utd"
     },
     {
@@ -1596,7 +1618,7 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -2880,
+      "punteggio": -3080,
       "pubblicato": "2026-12-31T11:15:46+00:00",
       "squadra": "Man Utd"
     },
@@ -1608,7 +1630,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -3080,
+      "punteggio": -3280,
       "pubblicato": "2026-12-31T07:27:51+00:00",
       "squadra": "Man Utd"
     },
@@ -1620,7 +1642,7 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -3280,
+      "punteggio": -3480,
       "pubblicato": "2026-12-30T23:33:01+00:00",
       "squadra": "Man Utd"
     },
@@ -1632,7 +1654,7 @@
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -3480,
+      "punteggio": -3680,
       "pubblicato": "2026-12-30T23:30:50+00:00",
       "squadra": "Man Utd"
     },
@@ -1644,7 +1666,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -3680,
+      "punteggio": -3880,
       "pubblicato": "2026-12-30T22:55:35+00:00",
       "squadra": "Man Utd"
     },
@@ -1656,7 +1678,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": true,
-      "punteggio": -3880,
+      "punteggio": -4080,
       "pubblicato": "2026-12-29T22:45:08+00:00",
       "squadra": "Man Utd"
     },
@@ -1668,7 +1690,7 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -4080,
+      "punteggio": -4280,
       "pubblicato": "2026-12-29T17:00:46+00:00",
       "squadra": "Man Utd"
     }
