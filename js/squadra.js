@@ -1,5 +1,5 @@
-import { fetchJSON, esc, montaPagina, nomeIt, cardPartita } from "./common.js?v=24";
-import { param, errore, stemma, foto, RUOLI, ORDINE_RUOLI, RUOLO_CODICE, nazione, trovaSquadra , caricaFoto, paginaFoto } from "./schede.js?v=24";
+import { fetchJSON, esc, montaPagina, nomeIt, cardPartita } from "./common.js?v=25";
+import { param, errore, stemma, foto, RUOLI, ORDINE_RUOLI, RUOLO_CODICE, nazione, trovaSquadra , caricaFoto, paginaFoto } from "./schede.js?v=25";
 
 montaPagina("squadre.html");
 const box = document.getElementById("scheda"), id = param("id");
@@ -11,7 +11,8 @@ const box = document.getElementById("scheda"), id = param("id");
   const { squadra: t, lega } = trovata;
   await caricaFoto();
   const club = (await fetchJSON("data/club.json").catch(() => ({})))[id] || {};
-  const allenatore = club.allenatore || (await fetchJSON("data/allenatori.json").catch(() => ({})))[id] || "";
+  // solo i campionati con una fonte aggiornata (tabella di stagione su Wikipedia): altrove niente nome, piuttosto che uno vecchio
+  const allenatore = (await fetchJSON("data/allenatori_attuali.json").catch(() => null))?.nomi?.[id] || "";
   document.title = `${t.nome}: rosa, risultati e prossime partite — Calcio Oggi`;
 
   // posizione in classifica (se c'è) dal file delle classifiche

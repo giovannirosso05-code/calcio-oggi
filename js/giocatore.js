@@ -1,5 +1,5 @@
-import { fetchJSON, esc, montaPagina, cardPartita } from "./common.js?v=24";
-import { WEB, chiedi, param, errore, stemma, foto, RUOLO_SING, RUOLO_CODICE, STAT_IT, nazione, dataNascita, trovaSquadra , caricaFoto, paginaFoto } from "./schede.js?v=24";
+import { fetchJSON, esc, montaPagina, cardPartita } from "./common.js?v=25";
+import { WEB, chiedi, param, errore, stemma, foto, RUOLO_SING, RUOLO_CODICE, STAT_IT, nazione, dataNascita, trovaSquadra , caricaFoto, paginaFoto } from "./schede.js?v=25";
 
 montaPagina("squadre.html");
 const box = document.getElementById("scheda"), id = param("id");

@@ -1,5 +1,5 @@
-import { fetchJSON, esc, montaPagina, nomeIt, logoLega, elencoPerLega, giornoRoma, oggiRoma, tabellaClassifica } from "./common.js?v=24";
-import { errore, stemma, param, indiceSquadre, fileLega } from "./schede.js?v=24";
+import { fetchJSON, esc, montaPagina, nomeIt, logoLega, elencoPerLega, giornoRoma, oggiRoma, tabellaClassifica } from "./common.js?v=25";
+import { errore, stemma, param, indiceSquadre, fileLega } from "./schede.js?v=25";
 
 montaPagina("squadre.html");
 const box = document.getElementById("campionato"), lega = param("lega");

@@ -1,5 +1,5 @@
-import { fetchJSON, esc, montaPagina, partiteLive, giornoRoma, oggiRoma, dataLunga, dataBreve, aggiornatoIl, messaggioErrore,
-  elencoPerLega, logoSq, spostaGiorno, nomeIt, sospensione, centroPartita, marcatori } from "./common.js?v=24";
+import { coloreZona, fetchJSON, esc, montaPagina, partiteLive, giornoRoma, oggiRoma, dataLunga, dataBreve, aggiornatoIl, messaggioErrore,
+  elencoPerLega, logoSq, spostaGiorno, nomeIt, sospensione, centroPartita, marcatori } from "./common.js?v=25";
 
 montaPagina("index.html");
 
@@ -101,7 +101,7 @@ async function avvia() {
     ridisegna();
     const sa = classifiche.find((c) => c.lega === "ita.1");
     const righe = sa?.gruppi[0]?.righe || [];
-    document.getElementById("mini-serie-a").innerHTML = righe.length ? righe.map((r) => `<a class="riga-mini" href="squadra.html?id=${encodeURIComponent(r.squadra.id)}"${r.zona?.colore ? ` style="--zona:${esc(r.zona.colore)}"` : ""}><span class="pos">${r.pos}</span>${logoSq(r.squadra)}<span>${esc(nomeIt(r.squadra))}</span><span class="pt">${r.pt}</span></a>`).join("") : `<div class="vuoto" style="margin:0 16px 8px">Classifica non disponibile.</div>`;
+    document.getElementById("mini-serie-a").innerHTML = righe.length ? righe.map((r) => `<a class="riga-mini" href="squadra.html?id=${encodeURIComponent(r.squadra.id)}"${coloreZona(r.zona) ? ` style="--zona:${coloreZona(r.zona)}"` : ""}><span class="pos">${r.pos}</span>${logoSq(r.squadra)}<span>${esc(nomeIt(r.squadra))}</span><span class="pt">${r.pt}</span></a>`).join("") : `<div class="vuoto" style="margin:0 16px 8px">Classifica non disponibile.</div>`;
   }).catch(() => messaggioErrore(document.getElementById("mini-serie-a")));
 
   fetchJSON("data/rassegna.json").then(({ articoli }) => {

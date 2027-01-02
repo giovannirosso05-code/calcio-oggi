@@ -181,18 +181,39 @@ export async function partiteLive(quandoAggiorna) {
 }
 
 // ---------- Classifiche ----------
+// le zone arrivano da ESPN in inglese e con qualche colore scritto male ("##B5E7CE")
+const ZONE_IT = {
+  "Relegated": "Retrocessione", "Relegation": "Retrocessione", "Relegation playoff": "Spareggio retrocessione", "Relegation playoffs": "Spareggio retrocessione",
+  "Promoted": "Promozione", "Promotion": "Promozione", "Promotion playoff": "Playoff promozione", "Promotion playoffs": "Playoff promozione", "Promotion Playoffs": "Playoff promozione",
+  "Champions League group stage": "Champions League (fase a gironi)", "Champions League qualifying": "Preliminari di Champions League", "Europa League qualifying": "Preliminari di Europa League",
+  "Conference League qualifying": "Preliminari di Conference League", "European playoffs": "Playoff per l'Europa", "Championship playoffs": "Playoff scudetto", "Eliminated": "Eliminate",
+  "Qualifies for round of 16": "Ottavi di finale", "Qualifies for Round of 16": "Ottavi di finale", "Knockout phase playoffs - seeded": "Spareggi (teste di serie)", "Knockout phase playoffs - unseeded": "Spareggi (non teste di serie)",
+  "Qualifies for KO Playoffs": "Spareggi", "Qualifies for playoffs": "Playoff", "Advances to Playoffs": "Playoff", "Qualifies for Sudamericana KO Playoffs": "Spareggi di Copa Sudamericana",
+  "Qualifies for World Cup": "Mondiali", "Qualifies for World Cup playoffs": "Spareggi per i Mondiali", "Inter-confederation playoffs": "Spareggi intercontinentali", "Possible inter-confederation playoffs": "Possibili spareggi intercontinentali",
+  "Four best runners-up to playoffs": "Le quattro migliori seconde ai playoff", "AFC playoff": "Spareggio asiatico",
+  "Qualifies for MLS Cup Playoffs - Round One Best-of-3 series": "Playoff MLS (primo turno)", "Qualifies for MLS Cup Playoffs - Wild Card Matches": "Playoff MLS (wild card)",
+  "Qualifies for playoffs + Concacaf W Champions Cup": "Playoff e Champions Cup femminile", "NWSL Shield; Qualifies for playoffs + Concacaf W Champions Cup": "NWSL Shield, playoff e Champions Cup femminile",
+  "A, B: Relegation playoffs": "Lega A e B: spareggio retrocessione", "A, B: Relegation; C: Relegation or playoffs": "Lega A e B: retrocessione; Lega C: retrocessione o spareggio",
+  "A: Qualifies for QFs; B-D: Promotion": "Lega A: quarti di finale; B-D: promozione", "A: Qualifies for QFs; B-D: Promotion playoffs": "Lega A: quarti di finale; B-D: playoff promozione",
+};
+export const coloreZona = (z) => { const c = String(z?.colore || "").replace(/^#+/, ""); return /^[0-9a-f]{6}$/i.test(c) ? "#" + c : ""; };
+
 export function tabellaClassifica(gruppo, completa = true) {
-  const zone = new Map();
+  const zone = new Map(), penalita = [];
   const righe = gruppo.righe.map((r) => {
-    if (r.zona?.testo) zone.set(r.zona.testo, r.zona.colore || "#888");
-    const bordo = r.zona?.colore ? `style="border-left-color:${esc(r.zona.colore)}"` : "";
+    const col = coloreZona(r.zona), zona = r.zona?.testo ? ZONE_IT[r.zona.testo] || r.zona.testo : "";
+    if (zona && !zone.has(zona)) zone.set(zona, col || "#888");
+    const bordo = col ? `style="border-left-color:${col}"` : "";
+    // punti in meno di quelli fatti sul campo (3 a vittoria, 1 a pareggio): senza la nota la classifica sembrerebbe sbagliata
+    const meno = [r.v, r.n, r.pt].every(Number.isFinite) ? 3 * r.v + r.n - r.pt : 0;
+    if (meno > 0) penalita.push(`${esc(nomeIt(r.squadra))} −${meno}`);
     return `<tr><td class="pos" ${bordo}>${r.pos ?? ""}</td><td class="sq"><div class="sq-cella">${sqLink(r.squadra)}</div></td>
       <td>${r.g ?? ""}</td><td class="opz">${r.v ?? ""}</td><td class="opz">${r.n ?? ""}</td><td class="opz">${r.p ?? ""}</td><td class="opz">${r.gf ?? ""}</td><td class="opz">${r.gs ?? ""}</td>
-      <td>${r.dr > 0 ? "+" : ""}${r.dr ?? ""}</td><td class="pt">${r.pt ?? ""}</td></tr>`;
+      <td>${r.dr > 0 ? "+" : ""}${r.dr ?? ""}</td><td class="pt">${r.pt ?? ""}${meno > 0 ? "*" : ""}</td></tr>`;
   }).join("");
   const legenda = [...zone].map(([t, c]) => `<span><i style="background:${esc(c)}"></i>${esc(t)}</span>`).join("");
   return `<div class="tabella-wrap"><table class="classifica"><thead><tr><th class="pos">#</th><th class="sq" style="text-align:left">Squadra</th><th>G</th><th class="opz">V</th><th class="opz">N</th><th class="opz">P</th><th class="opz">GF</th><th class="opz">GS</th><th>DR</th><th>Pt</th></tr></thead><tbody>${righe}</tbody></table></div>
-    ${completa && legenda ? `<div class="legenda">${legenda}</div>` : ""}`;
+    ${completa && legenda ? `<div class="legenda">${legenda}</div>` : ""}${penalita.length ? `<p class="legenda">* Punti in meno di quelli fatti sul campo, di norma per penalizzazione: ${penalita.join(", ")}</p>` : ""}`;
 }
 // stemma del campionato: due versioni, la scheda giusta si sceglie col tema (vedi .lg-chiaro / .lg-scuro nel CSS)
 export const logoLega = (l) => (l?.logo ? `<img class="lg lg-chiaro" src="${esc(l.logo)}" alt="" width="20" height="20" loading="lazy"><img class="lg lg-scuro" src="${esc(l.logo_scuro || l.logo)}" alt="" width="20" height="20" loading="lazy">` : "");

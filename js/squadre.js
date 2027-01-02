@@ -1,5 +1,5 @@
-import { fetchJSON, esc, montaPagina, nomeIt, logoLega } from "./common.js?v=24";
-import { errore, stemma, foto, param, indiceSquadre, fileLega , caricaFoto, paginaFoto } from "./schede.js?v=24";
+import { fetchJSON, esc, montaPagina, nomeIt, logoLega } from "./common.js?v=25";
+import { errore, stemma, foto, param, indiceSquadre, fileLega , caricaFoto, paginaFoto } from "./schede.js?v=25";
 
 montaPagina("squadre.html");
 const box = document.getElementById("contenuto-squadre"), cerca = document.getElementById("cerca"), intro = document.getElementById("intro");

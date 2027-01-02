@@ -1,20 +1,26 @@
-import { fetchJSON, esc, montaPagina, nomeIt, centroPartita } from "./common.js?v=24";
-import { param, errore, stemma, linkSquadra, linkGiocatore , caricaFoto, paginaFoto } from "./schede.js?v=24";
+import { fetchJSON, esc, montaPagina, nomeIt, centroPartita } from "./common.js?v=25";
+import { param, errore, stemma, linkSquadra, linkGiocatore , caricaFoto, paginaFoto } from "./schede.js?v=25";
 
 montaPagina("partite.html");
 const box = document.getElementById("scheda"), id = param("id");
 
 // Disposizione in campo: portiere vicino alla propria porta, poi le file del modulo (es. 4-3-3); dentro ogni fila dall'alto in basso.
 // La squadra di casa attacca verso destra, quella ospite verso sinistra (come nelle pagine delle probabili formazioni dei giornali).
-const LATO = (pos) => (/(^|-)L|^LB|^LM|^LF|^LW/.test(pos) ? 0 : /(^|-)R|^RB|^RM|^RF|^RW/.test(pos) ? 2 : 1);
+// Posti di ESPN (formationPlace) per ogni modulo: file dalla difesa all'attacco, ognuna da sinistra a destra. Il portiere è sempre l'1.
+// I numeri NON vanno in ordine dal fondo (nel 4-3-3 i centrali sono 6 e 5, il 4 è un mediano): la mappa è ricavata dai ruoli scritti nei dati.
+const POSTI = {
+  "4-2-3-1": [[3, 6, 5, 2], [4, 8], [11, 10, 7], [9]], "4-3-3": [[3, 6, 5, 2], [8, 4, 7], [11, 9, 10]], "4-4-2": [[3, 6, 5, 2], [11, 8, 4, 7], [9, 10]],
+  "4-1-4-1": [[3, 6, 5, 2], [4], [11, 10, 8, 7], [9]], "4-4-1-1": [[3, 6, 5, 2], [11, 8, 4, 7], [10], [9]], "4-1-3-2": [[3, 6, 5, 2], [4], [11, 8, 7], [10, 9]],
+  "4-3-1-2": [[3, 6, 5, 2], [11, 4, 7], [8], [10, 9]], "4-5-1": [[3, 6, 5, 2], [11, 8, 10, 4, 7], [9]], "4-2-2-2": [[3, 6, 5, 2], [8, 4], [11, 7], [9, 10]],
+  "3-4-2-1": [[4, 5, 6], [3, 8, 7, 2], [11, 10], [9]], "3-5-2": [[4, 5, 6], [3, 8, 11, 7, 2], [9, 10]], "3-4-1-2": [[4, 5, 6], [3, 8, 7, 2], [9], [11, 10]],
+  "3-4-3": [[4, 5, 6], [3, 8, 7, 2], [11, 9, 10]], "3-1-4-2": [[6, 4, 5], [8], [3, 11, 7, 2], [10, 9]], "3-5-1-1": [[4, 5, 6], [3, 8, 11, 7, 2], [10], [9]],
+  "5-3-2": [[3, 4, 5, 6, 2], [11, 8, 7], [9, 10]], "5-4-1": [[3, 4, 5, 6, 2], [11, 10, 8, 7], [9]],
+};
+// null = modulo sconosciuto o posti mancanti: si mostra l'elenco, non posizioni inventate
 function file(giocatori, modulo) {
-  const titolari = giocatori.filter((p) => p.tit).sort((a, b) => Number(a.posto) - Number(b.posto));
-  const parti = String(modulo || "").split("-").map(Number).filter(Boolean);
-  if (titolari.length !== 11 || parti.reduce((a, b) => a + b, 0) !== 10) return null;
-  const righe = [[titolari[0]]];
-  let i = 1;
-  parti.forEach((n) => { righe.push(titolari.slice(i, i + n).sort((a, b) => LATO(a.pos) - LATO(b.pos))); i += n; });
-  return righe;
+  const righe = POSTI[modulo], per = new Map(giocatori.filter((p) => p.tit).map((p) => [Number(p.posto), p]));
+  if (!righe || per.size !== 11 || ![...per.keys()].every((n) => n >= 1 && n <= 11)) return null;
+  return [[1], ...righe].map((fila) => fila.map((n) => per.get(n)));
 }
 function disegna(righe, casa, sq) {
   const n = righe.length;
@@ -22,7 +28,7 @@ function disegna(righe, casa, sq) {
     const x = (casa ? 6 : 94) + (casa ? 1 : -1) * (i * (40 / (n - 1)));            // 6%..46% per la casa, 94%..54% per gli ospiti
     const y0 = ((j + 0.5) / fila.length) * 100;
     const y = casa ? y0 : 100 - y0;                                                  // chi attacca a sinistra ha destra e sinistra invertite
-    return `<a class="gioc ${casa ? "casa" : "ospite"}${p.fuori ? " fuori" : ""}"${p.fuori ? ' title="Espulso nell\'ultima partita: probabilmente squalificato"' : ""} style="left:${x}%;top:${y}%" href="giocatore.html?id=${encodeURIComponent(p.id)}&squadra=${encodeURIComponent(sq)}"><i>${esc(p.num || "")}</i><span>${p.fuori ? "⛔ " : ""}${esc(p.breve || p.nome)}</span>${p.min != null ? `<em class="vp${p.v == null ? " sv" : ""}">${p.v == null ? "S.V." : vt(p.v)}</em>` : ""}</a>`;
+    return `<a class="gioc ${casa ? "casa" : "ospite"}${p.fuori ? " fuori" : ""}"${p.fuori ? ' title="Espulso nell\'ultima partita: probabilmente squalificato"' : ""} style="--x:${x.toFixed(1)}%;--y:${y.toFixed(1)}%;--yv:${(100 - y).toFixed(1)}%" href="giocatore.html?id=${encodeURIComponent(p.id)}&squadra=${encodeURIComponent(sq)}"><i>${esc(p.num || "")}</i><span>${p.fuori ? "⛔ " : ""}${esc(p.breve || p.nome).replace(/^(\S{1,3}\.) /, '<u class="ini">$1 </u>')}</span>${p.min != null ? `<em class="vp${p.v == null ? " sv" : ""}">${p.v == null ? "S.V." : vt(p.v)}</em>` : ""}</a>`;
   }).join("")).join("");
 }
 const campoDoppio = (r1, r2, c1, c2) => `<div class="campo-scroll"><div class="campo-o">
@@ -70,9 +76,9 @@ const titolariTesto = (r, sq) => `<ul class="liste">${r.giocatori.filter((p) => 
   let cronaca = "";
   const riga = (k) => {
     const t = k.t, a = k.chi?.[0]?.nome || "", b = k.chi?.[1]?.nome || "";
-    const classe = /goal|penalty---scored|own/.test(t) ? "gol" : /yellow/.test(t) ? "giallo" : /red/.test(t) ? "rosso" : "cambio";
-    const icona = classe === "gol" ? "⚽" : classe === "giallo" ? '<u class="cart g"></u>' : classe === "rosso" ? '<u class="cart r"></u>' : "🔁";
-    const testo = classe === "cambio" ? `<b>${esc(a)}</b><small>entra al posto di ${esc(b)}</small>` : `<b>${esc(a)}</b>${b && classe === "gol" ? `<small>assist ${esc(b)}</small>` : ""}`;
+    const classe = /penalty---(missed|saved)/.test(t) ? "errore" : /goal|penalty---scored|own/.test(t) ? "gol" : /yellow/.test(t) ? "giallo" : /red/.test(t) ? "rosso" : "cambio";
+    const icona = classe === "errore" ? "❌" : classe === "gol" ? "⚽" : classe === "giallo" ? '<u class="cart g"></u>' : classe === "rosso" ? '<u class="cart r"></u>' : "🔁";
+    const testo = classe === "cambio" ? `<b>${esc(a)}</b><small>entra al posto di ${esc(b)}</small>` : `<b>${esc(a)}</b>${classe === "errore" ? `<small>rigore ${/saved/.test(t) ? "parato" : "sbagliato"}</small>` : /own/.test(t) ? "<small>autogol</small>" : /penalty/.test(t) ? "<small>su rigore</small>" : b && classe === "gol" ? `<small>assist ${esc(b)}</small>` : ""}`;
     return `<li class="ev-${classe}"><span class="min">${esc(k.min)}</span><span class="ic">${icona}</span><span class="tx">${testo}</span></li>`;
   };
   const colonna = (s, gol) => {
@@ -102,7 +108,7 @@ const titolariTesto = (r, sq) => `<ul class="liste">${r.giocatori.filter((p) => 
   if (ha(uff[0]) && ha(uff[1])) {
     const [r1, r2] = uff;
     const f1 = file(r1.giocatori, r1.modulo), f2 = file(r2.giocatori, r2.modulo);
-    forma = `<div class="forma-testa"><span>${stemma(p.casa.logo, 26)} ${esc(p.casa.nome)} ${r1.modulo ? "· " + esc(r1.modulo) : ""}</span><span>${esc(p.ospite.nome)} ${r2.modulo ? "· " + esc(r2.modulo) : ""} ${stemma(p.ospite.logo, 26)}</span></div>`
+    forma = `<div class="forma-testa"><span>${stemma(p.casa.logo, 26)} ${esc(nomeIt(p.casa))} ${r1.modulo ? "· " + esc(r1.modulo) : ""}</span><span>${esc(nomeIt(p.ospite))} ${r2.modulo ? "· " + esc(r2.modulo) : ""} ${stemma(p.ospite.logo, 26)}</span></div>`
       + (f1 && f2 ? campoDoppio(f1, f2, { id: p.casa.id, modulo: r1.modulo }, { id: p.ospite.id, modulo: r2.modulo }) : `<div class="due-colonne"><div>${titolariTesto(r1, p.casa.id)}</div><div>${titolariTesto(r2, p.ospite.id)}</div></div>`)
       + `<div class="due-colonne"><div><h3 class="sotto">Panchina ${esc(nomeIt(p.casa))}</h3>${elencoPanchina(r1, p.casa.id)}</div><div><h3 class="sotto">Panchina ${esc(nomeIt(p.ospite))}</h3>${elencoPanchina(r2, p.ospite.id)}</div></div>`;
   } else {
@@ -110,7 +116,7 @@ const titolariTesto = (r, sq) => `<ul class="liste">${r.giocatori.filter((p) => 
     if (p.stato === "pre" && pr[0] && pr[1]) {
       const f1 = file(pr[0].giocatori, pr[0].modulo), f2 = file(pr[1].giocatori, pr[1].modulo);
       forma = `<p class="avviso">Formazioni ufficiali non ancora disponibili. Queste sono le <b>probabili</b>, costruite con l'ultimo undici schierato da ciascuna squadra: non sono una previsione degli allenatori e non tengono conto di squalifiche per somma di ammonizioni, infortuni o scelte tecniche. ⛔ = espulso nell'ultima partita, quindi probabilmente squalificato.</p>
-        <div class="forma-testa"><span>${stemma(p.casa.logo, 26)} ${esc(p.casa.nome)} ${pr[0].modulo ? "· " + esc(pr[0].modulo) : ""}</span><span>${esc(p.ospite.nome)} ${pr[1].modulo ? "· " + esc(pr[1].modulo) : ""} ${stemma(p.ospite.logo, 26)}</span></div>`
+        <div class="forma-testa"><span>${stemma(p.casa.logo, 26)} ${esc(nomeIt(p.casa))} ${pr[0].modulo ? "· " + esc(pr[0].modulo) : ""}</span><span>${esc(nomeIt(p.ospite))} ${pr[1].modulo ? "· " + esc(pr[1].modulo) : ""} ${stemma(p.ospite.logo, 26)}</span></div>`
         + (f1 && f2 ? campoDoppio(f1, f2, { id: p.casa.id, modulo: pr[0].modulo }, { id: p.ospite.id, modulo: pr[1].modulo }) : `<div class="due-colonne"><div>${titolariTesto(pr[0], p.casa.id)}</div><div>${titolariTesto(pr[1], p.ospite.id)}</div></div>`)
         + `<p class="tenue piccolo">Ultimo undici: ${esc(nomeIt(p.casa))} (${esc(pr[0].contro)}), ${esc(nomeIt(p.ospite))} (${esc(pr[1].contro)}).</p>`;
     } else forma = `<div class="vuoto">${p.stato === "pre" ? "Le formazioni vengono pubblicate poco prima del calcio d'inizio." : "Per questa partita non ho le formazioni."}</div>`;

@@ -46,7 +46,8 @@ def voto(g, minuti, ruolo, gol_fatti, gol_subiti):
         v -= 0.2
     if ruolo == "G":
         v += s.get("saves", 0) * 0.25
-    if ruolo == "G" or (("B" in ruolo or "D" in ruolo) and "M" not in ruolo):
+    # "SUB" = entrato dalla panchina: il ruolo non si conosce, quindi niente bonus o malus da difensore
+    if ruolo == "G" or (ruolo != "SUB" and ("B" in ruolo or "D" in ruolo) and "M" not in ruolo):
         if gol_subiti == 0 and minuti >= 60:
             v += 0.4
         elif gol_subiti >= 3:
@@ -106,7 +107,7 @@ def dettaglio(p):
     for r in rose:
         for g in r["giocatori"]:
             g.pop("s", None)
-    return p["id"], {"vv": 2, "eventi": eventi, "stat": stat, "rose": rose, "stadio": ((d.get("gameInfo") or {}).get("venue") or {}).get("fullName", "")}
+    return p["id"], {"vv": 3, "fin": p["stato"] == "post", "eventi": eventi, "stat": stat, "rose": rose, "stadio": ((d.get("gameInfo") or {}).get("venue") or {}).get("fullName", "")}
 
 
 SCHEDULE = "https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/{id}/schedule"
@@ -155,8 +156,9 @@ def main():
         vecchi = json.loads((DATA_DIR / "dettagli.json").read_text(encoding="utf-8")).get("partite", {})
     except (OSError, ValueError):
         pass
-    # una partita finita con i dettagli già salvati non si riscarica
-    gia = [(p["id"], vecchi[p["id"]]) for p in scelte if p["stato"] == "post" and p["id"] in vecchi and vecchi[p["id"]].get("vv") == 2]
+    # una partita finita non si riscarica, ma solo se i dettagli salvati sono stati presi A PARTITA FINITA ("fin"):
+    # quelli presi prima o durante hanno cronaca, statistiche e voti incompleti
+    gia = [(p["id"], vecchi[p["id"]]) for p in scelte if p["stato"] == "post" and p["id"] in vecchi and vecchi[p["id"]].get("vv") == 3 and vecchi[p["id"]].get("fin")]
     da_fare = [p for p in scelte if p["id"] not in dict(gia)]
     with ThreadPoolExecutor(max_workers=8) as pool:
         risultati = gia + [r for r in pool.map(dettaglio, da_fare) if r]

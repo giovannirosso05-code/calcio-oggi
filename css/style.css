@@ -2,11 +2,16 @@
 :root {
   --scuro: #14171c;
   --accento: #2bd96b;
-  --accento-testo: #08703a;
+  --accento-testo: var(--c-accento);
   --bg: #edf1ee;
   --card: #ffffff;
-  --testo: #14191a;
-  --tenue: #55605b;
+  --c-testo: #14191a;
+  --c-tenue: #55605b;
+  --c-accento: #08703a;
+  --testo: var(--c-testo);
+  --tenue: var(--c-tenue);
+  --s1: #057548; --s2: #045c47; --s3: #06323f;            /* fondo: dal prato al blu notte */
+  --luce1: rgba(170,245,60,.2); --luce2: rgba(20,170,235,.22); --luce3: rgba(0,225,130,.24);
   --linea: #dce2de;
   --hover: #f4f8f5;
   --live: #d92b3f;
@@ -20,19 +25,32 @@
 :root[data-tema="scuro"] {
   --bg: #0d110f;
   --card: #161c19;
-  --testo: #edf2ee;
-  --tenue: #9daba3;
+  --c-testo: #edf2ee;
+  --c-tenue: #9daba3;
+  --c-accento: #3fdc7b;
+  --s1: #063322; --s2: #04201d; --s3: #050f18;
+  --luce1: rgba(150,255,60,.17); --luce2: rgba(10,140,200,.24); --luce3: rgba(0,200,110,.22);
   --linea: #27302b;
   --hover: #1c2420;
   --live: #ff5a6c;
-  --accento-testo: #3fdc7b;
   --prato: #0a3a20;
   --prato-2: #0d4326;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font: 16px/1.45 var(--font); background: var(--bg); color: var(--testo); }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font: 16px/1.45 var(--font); background: var(--s2); color: var(--testo); isolation: isolate; }
+/* ---------- Sfondo: stadio di sera. Tre riflettori che si muovono piano sopra il prato, più le righe del campo ---------- */
+body::before, body::after { content: ""; position: fixed; z-index: -1; pointer-events: none; }
+body::before { inset: -18vmax; will-change: transform; animation: riflettori 26s ease-in-out infinite alternate;
+  background: radial-gradient(closest-side, var(--luce1), transparent) 88% 4% / 62vmax 62vmax no-repeat,
+    radial-gradient(closest-side, var(--luce2), transparent) 2% 62% / 78vmax 78vmax no-repeat,
+    radial-gradient(closest-side, var(--luce3), transparent) 78% 104% / 70vmax 70vmax no-repeat,
+    linear-gradient(160deg, var(--s1), var(--s2) 48%, var(--s3)); }
+body::after { inset: 0; opacity: .13;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' fill='none' stroke='%23fff' stroke-width='3'%3E%3Cg transform='rotate(-16 800 500)'%3E%3Cpath d='M800-700V1700M-100-60H1700V1060H-100z'/%3E%3Ccircle cx='800' cy='500' r='210'/%3E%3Cpath d='M-100 200H230V800H-100M1700 200H1370V800H1700M230 385a150 150 0 0 1 0 230M1370 385a150 150 0 0 0 0 230'/%3E%3C/g%3E%3C/svg%3E") center / cover no-repeat; }
+@keyframes riflettori { to { transform: translate3d(7vmax, -5vmax, 0) scale(1.08); } }
+@media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
 a { color: inherit; text-decoration: none; }
 img { max-width: 100%; }
 button { font: inherit; color: inherit; cursor: pointer; }
@@ -40,6 +58,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 8px; top: 8px; background: var(--accento); color: var(--scuro); padding: 8px 12px; z-index: 99; }
 :focus-visible { outline: 3px solid var(--accento); outline-offset: 2px; }
+/* testo chiaro sullo sfondo, colori normali dentro i riquadri */
+main { --testo: #fff; --tenue: #e3f4eb; --accento-testo: #c9ff6b; color: var(--testo); }
+main :where(.widget, .vuoto, .gruppo-lega, .griglia-partite, .altri-campionati > summary, .pill, .giorno-freccia, .giorno-scelta, .tabella-wrap, .gioco, .carta, .carta-lega, .cerca,
+  .scheda-testa, .dati-griglia > div, .riga-giocatore, .match-testa, .cronaca, .confronti, .cron-sq, .avviso, .voto-chip, .voti, .calendario, .liste, .lista-notizie, .cerca-notizie input, .btn.sec) {
+  --testo: var(--c-testo); --tenue: var(--c-tenue); --accento-testo: var(--c-accento); color: var(--testo); }
 
 /* ---------- Header ---------- */
 main { flex: 1 0 auto; }
@@ -187,7 +210,7 @@ table.classifica { width: 100%; border-collapse: collapse; font-variant-numeric:
 .riga-mini .pt { font-family: var(--font-titoli); font-weight: 600; }
 
 /* ---------- Notizie ---------- */
-.lista-notizie { display: grid; max-width: 800px; }
+.lista-notizie { display: grid; max-width: 800px; background: var(--card); border-radius: 14px; padding: 4px 20px 14px; }
 .notizia { display: block; padding: 14px 0; border-bottom: 1px solid var(--linea); }
 .notizia b { display: block; font-weight: 600; font-size: 18px; line-height: 1.3; text-wrap: pretty; }
 .notizia:hover b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; text-decoration-color: var(--accento); }
@@ -307,9 +330,9 @@ table.classifica { width: 100%; border-collapse: collapse; font-variant-numeric:
 .fila { display: flex; justify-content: space-around; align-items: flex-start; }
 .gioc { display: flex; flex-direction: column; align-items: center; width: 74px; color: #fff; text-align: center; font-size: 12px; font-weight: 600; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
 .gioc i { font: 700 15px var(--font-titoli); font-style: normal; background: #fff; color: #14171c; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 3px; text-shadow: none; }
-.liste { list-style: none; margin: 8px 0; padding: 0; columns: 2; } .liste li { padding: 3px 0; break-inside: avoid; }
+.liste { list-style: none; margin: 8px 0; padding: 10px 14px; background: var(--card); border-radius: var(--raggio); columns: 2; } .liste li { padding: 3px 0; break-inside: avoid; }
 .sotto { font: 600 14px var(--font-titoli); color: var(--tenue); margin: 14px 0 0; }
-.ev { font-weight: 700; } .ev.su { color: #1a9d4a; } .ev.giu { color: #d33; }
+.ev { font-weight: 700; } .ev.su { color: var(--accento-testo); } .ev.giu { color: #d33; }
 @media (max-width: 560px) { .scheda-testa { flex-direction: column; text-align: center; } .liste { columns: 1; } .m-sq { font-size: 15px; } .cronaca li { grid-template-columns: 44px 24px 1fr; } .cronaca li small { display: none; } }
 
 /* filtri dei campionati: una sola riga che scorre di lato (i campionati sono tanti) */
@@ -349,8 +372,9 @@ table.classifica { width: 100%; border-collapse: collapse; font-variant-numeric:
 .c-linee .c-porta.sx { left: 0; border-left: 0; } .c-linee .c-porta.dx { right: 0; border-right: 0; }
 .c-modulo { position: absolute; top: 8px; font: 700 15px var(--font-titoli); color: rgba(255,255,255,.85); }
 .c-modulo.sx { left: 12px; } .c-modulo.dx { right: 12px; }
-.campo-o .gioc { position: absolute; transform: translate(-50%, -50%); width: 84px; }
+.campo-o .gioc { position: absolute; left: var(--x); top: var(--y); transform: translate(-50%, -50%); width: 84px; }
 .campo-o .gioc i { margin-bottom: 2px; }
+.gioc .ini { text-decoration: none; white-space: pre; }
 .campo-o .gioc.ospite i { background: #14171c; color: #fff; border: 2px solid #fff; }
 .avviso { background: var(--card); border: 1px dashed var(--accento-testo); border-radius: var(--raggio); padding: 10px 14px; margin: 6px 0 10px; }
 .piccolo { font-size: 13px; }
@@ -372,7 +396,7 @@ table.classifica { width: 100%; border-collapse: collapse; font-variant-numeric:
 .gioc.fuori i { background: #b91c1c; }
 
 .voti-evidenza { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 16px; }
-.voto-chip { display: grid; gap: 2px; background: var(--card); border-left: 5px solid var(--accento); border-radius: var(--raggio); padding: 10px 14px; color: inherit; text-decoration: none; position: relative; }
+.voto-chip { display: grid; gap: 2px; background: var(--card); border-left: 5px solid var(--accento); border-radius: var(--raggio); padding: 10px 14px; text-decoration: none; position: relative; }
 .voto-chip small { font-size: 11px; color: var(--tenue); }
 .voto-chip b { font-size: 15px; padding-right: 44px; }
 .voto-chip span { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font: 700 24px var(--font-titoli, inherit); }
@@ -382,24 +406,30 @@ table.classifica { width: 100%; border-collapse: collapse; font-variant-numeric:
 .voti li { display: grid; grid-template-columns: 1fr auto 44px; gap: 10px; align-items: center; padding: 8px 14px; border-bottom: 1px solid var(--linea); }
 .voti li:last-child { border-bottom: 0; }
 .voti li b { text-align: right; }
-.voti b.alto { color: var(--accento); }
-.voti b.basso { color: #b91c1c; }
+.voti b.alto { color: var(--accento-testo); }
+.voti b.basso { color: var(--live); }
 .voti b.sv { color: var(--tenue); font-weight: 500; font-size: 13px; }
 
 .gioc em.vp { margin-top: 2px; font: 700 11px var(--font); font-style: normal; text-shadow: none; background: #0b1f12; color: #fff; border-radius: 6px; padding: 1px 5px; white-space: nowrap; }
 .gioc em.vp.sv { background: #6b7280; }
 
-/* campo stretto (telefono): niente nomi sul campo (stanno nell'elenco dei voti), solo maglia e voto, così non serve scorrere di lato */
-@container (max-width: 640px) {
-  .campo-o .gioc { width: 10cqw; }
-  .campo-o .gioc span { display: none; }
-  .campo-o .gioc i { width: 7.2cqw; height: 7.2cqw; font-size: 3.4cqw; border-width: 1px; margin-bottom: 0; }
-  .campo-o .gioc em.vp { font-size: max(8px, 2.9cqw); padding: 0 3px; margin-top: -1px; }
-  .c-modulo { font-size: 3.6cqw; top: 4px; }
+/* telefono: campo in verticale, così ci stanno anche i nomi (casa in alto che attacca verso il basso) */
+@media (max-width: 640px) {
+  .campo-o { aspect-ratio: 10 / 21; background: repeating-linear-gradient(0deg, #2f8f2f 0, #2f8f2f 8.33%, #297f29 8.33%, #297f29 16.66%); }
+  .campo-o .gioc { left: var(--yv); top: var(--x); width: 24cqw; font-size: 11px; line-height: 1.15; }
+  .campo-o .gioc span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .campo-o .gioc .ini { display: none; }
+  .campo-o .gioc i { width: 28px; height: 28px; font-size: 14px; }
+  .c-linee .c-centro { left: 0; right: 0; top: 50%; bottom: auto; width: auto; height: 0; border-width: 2px 0 0; }
+  .c-linee .c-centro::after { left: calc(50% - 46px); top: -46px; }
+  .c-linee .c-area { left: 20%; width: 60%; height: 15%; } .c-linee .c-porta { left: 36%; width: 28%; height: 5%; }
+  .c-linee .c-area.sx, .c-linee .c-porta.sx { left: 20%; top: 0; border-left: 2px solid rgba(255,255,255,.75); border-top: 0; } .c-linee .c-porta.sx { left: 36%; }
+  .c-linee .c-area.dx, .c-linee .c-porta.dx { right: auto; top: auto; bottom: 0; border-right: 2px solid rgba(255,255,255,.75); border-bottom: 0; }
+  .c-modulo.dx { top: auto; bottom: 8px; }
 }
 
 .giorno-wrap { position: relative; }
-.giorno-scelta { cursor: pointer; color: inherit; font-family: inherit; font-size: inherit; }
+.giorno-scelta { cursor: pointer; font-family: inherit; font-size: inherit; }
 .calendario { position: absolute; top: 46px; left: 0; z-index: 30; width: 300px; max-width: calc(100vw - 32px); background: var(--card); border-radius: 16px; padding: 14px; box-shadow: 0 18px 40px rgba(0,0,0,.22); }
 .calendario[hidden] { display: none; }
 .cal-testa { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
@@ -432,7 +462,7 @@ table.classifica { width: 100%; border-collapse: collapse; font-variant-numeric:
 .filtri-fonti { margin-top: -4px; }
 .filtri-fonti .pill { font-size: 13px; padding: 4px 12px; }
 .giorno-notizie { font: 700 24px var(--font-titoli); margin: 28px 0 0; }
-.notizia.in-evidenza { background: var(--card); border: 0; border-radius: 14px; padding: 20px 22px; margin: 6px 0 4px; }
+.notizia.in-evidenza { background: var(--card); border: 0; border-radius: 14px; padding: 16px 0 14px; margin: 0; }
 .notizia.in-evidenza b { font: 700 clamp(25px, 4vw, 32px)/1.12 var(--font-titoli); }
 .tag-evid { display: block; font: 600 15px var(--font); color: var(--accento-testo); margin-bottom: 6px; }
 .altre-notizie { justify-self: center; margin: 12px 0 4px; padding: 10px 22px; }
