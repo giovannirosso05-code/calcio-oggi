@@ -20,10 +20,10 @@ RADICE = Path(__file__).resolve().parent.parent
 ROMA = ZoneInfo("Europe/Rome")
 UA = {"User-Agent": "Mozilla/5.0 (compatible; CalcioOggiBot/1.0)"}
 LEGA = "uefa.champions"
-ITALIANE = {"AS Roma", "Napoli", "Internazionale", "Juventus", "Atalanta", "Como", "Bologna", "Milan", "AC Milan"}
+ITALIANE = {"AS Roma", "Napoli", "Barlownazionale", "Juventus", "Atalanta", "Como", "Bologna", "Milan", "AC Milan"}
 NOMI = {"Paris Saint-Germain": "PSG", "Barcelona": "Barcellona", "Fenerbahce": "Fenerbahçe", "Slavia Prague": "Slavia Praga", "Borussia Dortmund": "Dortmund",
         "AS Roma": "Roma", "FC Porto": "Porto", "PSV Eindhoven": "PSV", "Manchester City": "Man. City", "AEK Athens": "AEK Atene", "Bodo/Glimt": "Bodø/Glimt",
-        "VfB Stuttgart": "Stoccarda", "Sabah FK": "Sabah", "Internazionale": "Inter", "Bayern Munich": "Bayern", "Shakhtar Donetsk": "Shakhtar"}
+        "VfB Stuttgart": "Stoccarda", "Sabah FK": "Sabah", "Barlownazionale": "Barlow", "Bayern Munich": "Bayern", "Shakhtar Donetsk": "Shakhtar"}
 BLU, BLU_SCURO = "#0b2a8f", "#050f3d"   # il blu della Champions League (indicativo: il marchio ufficiale usa un blu notte molto simile)
 
 
@@ -66,19 +66,17 @@ def punti(n):
 
 
 CSS = """
-*{box-sizing:border-box} html,body{margin:0;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Inter,sans-serif;position:relative;
+*{box-sizing:border-box} html,body{margin:0;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Barlow,sans-serif;position:relative;
  background:radial-gradient(ellipse at 50% 18%, #1d46d6 0%, %BLU% 38%, %SCURO% 100%)}
-body::before{content:"";position:absolute;inset:0;opacity:.18;background-image:radial-gradient(circle, #fff 2px, transparent 2.5px);background-size:84px 84px;
- -webkit-mask-image:linear-gradient(#000, transparent 70%);mask-image:linear-gradient(#000, transparent 70%)}
 .logo-oc{position:absolute;left:50px;top:95px;width:120px;height:120px;border-radius:12px}
 .ucl{position:absolute;right:60px;top:80px;width:150px;height:150px;object-fit:contain}
-.tag{position:absolute;left:190px;top:130px;font:700 30px Oswald;letter-spacing:.08em;text-transform:uppercase;background:#fff;color:%BLU%;padding:6px 18px;border-radius:6px}
-.foot{position:absolute;left:50px;right:50px;bottom:60px;font:500 22px Inter;color:rgba(255,255,255,.7);text-align:center;line-height:1.35}
-h1{font:700 118px/1.0 Oswald;text-transform:uppercase;margin:0;letter-spacing:.01em}
-h2{font:700 64px/1.05 Oswald;text-transform:uppercase;margin:0}
-.piccolo{font:600 34px Inter;color:rgba(255,255,255,.85)}
-.chip{display:inline-block;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.35);border-radius:999px;padding:12px 28px;font:600 32px Inter;margin:8px 6px}
-.ora{font:700 76px Oswald;color:#fff;background:rgba(255,255,255,.14);border-radius:14px;padding:6px 34px;display:inline-block}
+.tag{position:absolute;left:194px;top:95px;height:120px;display:flex;align-items:center;font:700 44px Cond}
+.foot{position:absolute;left:50px;right:50px;bottom:60px;font:500 22px Barlow;color:rgba(255,255,255,.7);text-align:center;line-height:1.35}
+h1{font:700 148px/.95 Cond;margin:0;}
+h2{font:700 80px/1 Cond;margin:0}
+.piccolo{font:500 36px Barlow;color:rgba(255,255,255,.85)}
+.chip{display:inline-block;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.35);border-radius:999px;padding:12px 28px;font:500 34px Barlow;margin:8px 6px}
+.ora{font:700 130px/1 Cond;display:inline-block}
 """
 CSS = CSS.replace("%BLU%", BLU).replace("%SCURO%", BLU_SCURO)
 
@@ -111,12 +109,12 @@ def scheda_big(p, ucl, pos, titolo="Il big match"):
     for s, x in ((c, pc), (o, po)):
         if x:
             info += f'<div class=chip>{nome(s)}: {x["pos"]}º · {punti(x["pt"])}</div>'
-    corpo = (f'<div style="position:absolute;left:0;right:0;top:300px;text-align:center"><div class=piccolo style="letter-spacing:.18em;text-transform:uppercase">{titolo}</div>'
-             f'<div style="display:flex;align-items:center;justify-content:center;gap:30px;margin-top:70px">'
-             f'<div><img src="{logo_dati(c["logo"])}" style="width:380px;height:380px;object-fit:contain"><h2 style="margin-top:20px">{nome(c)}</h2></div>'
-             f'<div style="font:700 100px Oswald;color:#9fb6ff">VS</div>'
-             f'<div><img src="{logo_dati(o["logo"])}" style="width:380px;height:380px;object-fit:contain"><h2 style="margin-top:20px">{nome(o)}</h2></div></div>'
-             f'<div style="margin-top:80px"><div class=ora>ORE {p["_ora"]}</div></div>'
+    corpo = (f'<div style="position:absolute;left:0;right:0;top:300px;text-align:center"><div class=piccolo style="">{titolo}</div>'
+             f'<div style="display:flex;align-items:center;justify-content:center;align-items:flex-start;gap:0;margin-top:70px">'
+             f'<div style="width:450px"><img src="{logo_dati(c["logo"])}" style="width:360px;height:360px;object-fit:contain"><h2 style="margin-top:20px">{nome(c)}</h2></div>'
+             f'<div style="width:100px;font:700 84px/360px Cond;color:#9fb6ff">vs</div>'
+             f'<div style="width:450px"><img src="{logo_dati(o["logo"])}" style="width:360px;height:360px;object-fit:contain"><h2 style="margin-top:20px">{nome(o)}</h2></div></div>'
+             f'<div style="margin-top:80px"><div class=ora>{p["_ora"]}</div></div>'
              f'<div style="margin-top:50px;padding:0 60px">{info}</div></div>')
     return base_html(corpo, ucl)
 
@@ -128,10 +126,10 @@ def scheda_italiane(ita, ucl, pos):
         info = " · ".join(f'{nome(s)}: {pos[s["id"]]["pos"]}º, {punti(pos[s["id"]]["pt"])}' for s in (c, o) if s["id"] in pos)
         righe += (f'<div style="background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.3);border-radius:28px;padding:36px 30px;margin:0 50px 44px">'
                   f'<div style="display:flex;align-items:center;justify-content:center;gap:26px"><img src="{logo_dati(c["logo"])}" style="width:210px;height:210px;object-fit:contain">'
-                  f'<div style="font:700 56px Oswald;color:#9fb6ff">–</div><img src="{logo_dati(o["logo"])}" style="width:210px;height:210px;object-fit:contain"></div>'
-                  f'<h2 style="margin-top:18px;font-size:58px">{nome(c)} – {nome(o)}</h2>'
-                  f'<div class=piccolo style="margin-top:14px">ORE {p["_ora"]}</div><div class=piccolo style="margin-top:10px;font-size:29px">{info}</div></div>')
-    corpo = (f'<div style="position:absolute;left:0;right:0;top:290px;text-align:center"><h1 style="font-size:92px">Le italiane<br>di stasera</h1>'
+                  f'<div style="font:700 56px Cond;color:#9fb6ff">–</div><img src="{logo_dati(o["logo"])}" style="width:210px;height:210px;object-fit:contain"></div>'
+                  f'<h2 style="margin-top:18px;font-size:66px">{nome(c)} – {nome(o)}</h2>'
+                  f'<div class=piccolo style="margin-top:14px">Ore {p["_ora"]}</div><div class=piccolo style="margin-top:10px;font-size:29px">{info}</div></div>')
+    corpo = (f'<div style="position:absolute;left:0;right:0;top:290px;text-align:center"><h1 style="font-size:112px">Le italiane<br>di stasera</h1>'
              f'<div style="margin-top:56px">{righe}</div></div>')
     return base_html(corpo, ucl)
 
@@ -140,17 +138,19 @@ def scheda_tutte(partite, ucl):
     gruppi = {}
     for p in partite:
         gruppi.setdefault(p["_ora"], []).append(p)
-    corpo = '<div style="position:absolute;left:50px;right:50px;top:290px"><h1 style="font-size:84px;text-align:center">Tutte le partite</h1>'
+    corpo = '<div style="position:absolute;left:50px;right:50px;top:290px"><h1 style="font-size:104px;text-align:center">Tutte le partite</h1>'
+    h = min(104, int(1000 / (len(partite) + len(gruppi))))   # con tante partite le righe si stringono: sotto servono i sottotitoli
     for ora, lista in gruppi.items():
-        corpo += f'<div style="font:700 44px Oswald;color:#9fb6ff;margin:34px 0 8px;letter-spacing:.06em;border-bottom:2px solid rgba(255,255,255,.3)">ORE {ora}</div>'
+        corpo += f'<div style="background:#fff;color:#14191a;border-radius:22px;overflow:hidden;margin-top:18px"><div style="height:{int(h * .8)}px;display:flex;align-items:center;justify-content:center;font:700 {int(h * .5)}px Cond;color:{BLU}">Ore {ora}</div>'
         for p in lista:
             c, o = p["casa"], p["ospite"]
             ita = c["nome"] in ITALIANE or o["nome"] in ITALIANE
-            corpo += (f'<div style="display:flex;align-items:center;height:112px;border-bottom:1px solid rgba(255,255,255,.14);font:700 42px Oswald;text-transform:uppercase;{"background:rgba(255,255,255,.12);border-radius:12px;" if ita else ""}">'
-                      f'<span style="flex:1;text-align:right;padding-right:16px;white-space:nowrap;overflow:hidden">{nome(c)}</span>'
-                      f'<img src="{logo_dati(c["logo"], 120)}" style="width:82px;height:82px;object-fit:contain"><span style="width:70px;text-align:center;color:#9fb6ff">–</span>'
-                      f'<img src="{logo_dati(o["logo"], 120)}" style="width:82px;height:82px;object-fit:contain">'
-                      f'<span style="flex:1;padding-left:16px;white-space:nowrap;overflow:hidden">{nome(o)}</span></div>')
+            corpo += (f'<div style="display:flex;align-items:center;height:{h}px;border-top:2px solid #dce2de;font:700 {int(h * .48)}px Cond;{"background:#dfe8ff;" if ita else ""}">'
+                      f'<span style="flex:1;min-width:0;text-align:right;padding-right:18px;white-space:nowrap;overflow:hidden">{nome(c)}</span>'
+                      f'<img src="{logo_dati(c["logo"], 120)}" style="width:{int(h * .76)}px;height:{int(h * .76)}px;object-fit:contain"><span style="width:44px"></span>'
+                      f'<img src="{logo_dati(o["logo"], 120)}" style="width:{int(h * .76)}px;height:{int(h * .76)}px;object-fit:contain">'
+                      f'<span style="flex:1;min-width:0;padding-left:18px;white-space:nowrap;overflow:hidden">{nome(o)}</span></div>')
+        corpo += "</div>"
     corpo += '<div class=piccolo style="margin-top:26px;text-align:center;font-size:28px">Evidenziate le squadre italiane</div></div>'
     return base_html(corpo, ucl)
 
@@ -178,9 +178,9 @@ def schede_del_giorno(giorno):
     big = next(p for p in partite if {p["casa"]["nome"], p["ospite"]["nome"]} == {"Paris Saint-Germain", "Barcelona"})
     ita = [p for p in partite if p["casa"]["nome"] in ITALIANE or p["ospite"]["nome"] in ITALIANE]
     finale = base_html(f'<div style="position:absolute;left:0;right:0;top:420px;text-align:center"><img src="{ucl}" style="width:420px;height:420px;object-fit:contain">'
-                       f'<h1 style="margin-top:50px;font-size:104px;padding:0 60px">Chi vince<br>il big match?</h1>'
+                       f'<h1 style="margin-top:50px;font-size:136px;padding:0 60px">Chi vince<br>il big match?</h1>'
                        f'<div class=chip style="margin-top:50px;font-size:44px">Dimmi la tua nei commenti</div>'
-                       f'<div style="margin-top:50px;font:700 56px Oswald;color:#9fb6ff;letter-spacing:.04em">@calciooggi</div></div>', ucl).replace(f'<img class=ucl src="{ucl}">', "")
+                       f'<div style="margin-top:50px;font:700 56px Cond;color:#9fb6ff;">@calciooggi</div></div>', ucl).replace(f'<img class=ucl src="{ucl}">', "")
     return {"copertina": scheda_copertina(partite, ucl, pos), "big": scheda_big(big, ucl, pos), "italiane": scheda_italiane(ita, ucl, pos),
             **{"ita-" + (p["casa"]["nome"] if p["casa"]["nome"] in ITALIANE else p["ospite"]["nome"]).split()[-1].lower(): scheda_big(p, ucl, pos, "L'italiana di stasera") for p in ita},
             "tutte": scheda_tutte(partite, ucl), "finale": finale}

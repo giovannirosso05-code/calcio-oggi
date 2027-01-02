@@ -59,9 +59,10 @@ def componi(im):
         x = (sfondo.width - W) // 2
         sfondo = Image.eval(sfondo.crop((x, 0, x + W, H)), lambda v: int(v * 0.45))
         alto = 880
-        fg = im.resize((int(alto * im.width / im.height), alto))
-        x0 = max(0, (fg.width - W) // 2)
-        sfondo.paste(fg.crop((x0, 0, x0 + W, alto)), (0, 330))
+        sc = max(W / im.width, alto / im.height)   # deve coprire tutta la larghezza: con le foto quasi quadrate restava una fascia nera a destra
+        fg = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)
+        x0, y0 = (fg.width - W) // 2, int((fg.height - alto) * 0.2)
+        sfondo.paste(fg.crop((x0, y0, x0 + W, y0 + alto)), (0, 330))
         return sfondo
     sc = max(W / im.width, H / im.height)
     g = im.resize((int(im.width * sc) + 1, int(im.height * sc) + 1), Image.LANCZOS)

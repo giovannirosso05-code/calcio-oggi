@@ -113,7 +113,7 @@ def sorprese(partite, n=2):
     return [x[1:] for x in out[:n]]
 
 
-VISIBILI = {"inter milan": "Inter", "c palace": "Crystal Palace", "nottm forest": "Nottingham Forest", "man united": "Manchester United", "man city": "Manchester City", "le havre ac": "Le Havre"}   # come si scrivono e si dicono i nomi nei video
+VISIBILI = {"as roma": "Roma", "inter milan": "Inter", "c palace": "Crystal Palace", "nottm forest": "Nottingham Forest", "man united": "Manchester United", "man city": "Manchester City", "le havre ac": "Le Havre"}   # come si scrivono e si dicono i nomi nei video
 ALLENATORI = {"lazio": "Gennaro Gattuso", "juventus": "Luciano Spalletti"}   # per la foto del gancio: l'allenatore di chi ha vinto (solo quelli confermati dagli articoli)
 NON_SORPRESE = {"como"}   # gioca bene da tempo: non si dice che «sorprende»
 GRANDI = {"inter", "milan", "juventus", "napoli", "roma", "atalanta"}

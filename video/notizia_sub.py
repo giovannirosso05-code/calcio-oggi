@@ -118,98 +118,106 @@ def pezzi(tok, tempi):
     return [(c, tempi[c[0]][1]) for c in out]
 
 
-CSS_FONT = (f"@font-face{{font-family:Oswald;font-weight:700;src:url(data:font/woff2;base64,{b64(FONT / 'oswald-latin-700-normal.woff2')})}}"
-            f"@font-face{{font-family:Inter;font-weight:500;src:url(data:font/woff2;base64,{b64(FONT / 'inter-latin-500-normal.woff2')})}}")
+_LATIN_EXT = "unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2C60-2C7F,U+A720-A7FF"   # š, ł, ř… nei nomi
+
+
+def _faccia(famiglia, peso, file, extra=""):
+    return f"@font-face{{font-family:{famiglia};font-weight:{peso};src:url(data:font/woff2;base64,{b64(FONT / file)});{extra}}}"
+
+
+# gli stessi caratteri del sito: Cond per titoli, numeri e sottotitoli, Barlow per il testo piccolo
+CSS_FONT = (_faccia("Cond", 700, "barlow-condensed-latin-700-normal.woff2") + _faccia("Cond", 700, "barlow-condensed-latin-ext-700-normal.woff2", _LATIN_EXT)
+            + _faccia("Barlow", 500, "barlow-latin-500-normal.woff2") + _faccia("Barlow", 500, "barlow-latin-ext-500-normal.woff2", _LATIN_EXT))
+
+INCHIOSTRO, GRIGIO, LINEA = "#14191a", "#55605b", "#dce2de"   # testo, testo secondario e righe sui fogli bianchi
+# il campo della home del sito: strisce d'erba scure, riga di metà campo e cerchio
+CAMPO = ("background:#0c4426 repeating-linear-gradient(0deg,#0c4426 0 160px,#0f4c2b 160px 320px)", 
+         "<div style='position:absolute;left:0;right:0;top:958px;height:4px;background:rgba(255,255,255,.12)'></div>"
+         "<div style='position:absolute;left:220px;top:640px;width:640px;height:640px;border:4px solid rgba(255,255,255,.12);border-radius:50%'></div>")
+
+
+def _base_css(sfondo, avanzamento, barra=COL):
+    return f"""<!doctype html><meta charset=utf-8><style>{CSS_FONT}
+*{{box-sizing:border-box}} html,body{{margin:0;width:{W}px;height:{H}px;color:#fff;font-family:Barlow,sans-serif;overflow:hidden;position:relative}} html{{{sfondo}}}
+.prog{{position:absolute;left:0;top:0;height:10px;width:{avanzamento * 100:.1f}%;background:{barra};z-index:5}}
+.logo{{position:absolute;left:50px;top:95px;width:120px;height:120px;border-radius:18px}}
+.tag{{position:absolute;left:194px;top:95px;height:120px;display:flex;align-items:center;font:700 44px Cond}}
+.cred{{position:absolute;right:40px;bottom:36px;font:500 20px Barlow;color:rgba(255,255,255,.75);max-width:600px;text-align:right}}
+.sub{{position:absolute;left:70px;width:940px;text-align:center;font:700 76px/1.1 Cond;text-wrap:balance;-webkit-text-stroke:3px rgba(0,0,0,.85);paint-order:stroke fill;text-shadow:0 4px 18px rgba(0,0,0,.6);z-index:5}}
+.sub .g,.sub .s{{color:{NOM}}}
+.foglio{{background:#fff;color:{INCHIOSTRO};border-radius:22px;overflow:hidden}}
+"""
+
+
+def _sub(sub, top):
+    if not sub:
+        return ""
+    return f'<div class=sub style="top:{top}px">' + " ".join(f'<span class="{fl}">{esc(w)}</span>' for w, fl in sub) + "</div>"
+
+
+def _testata(etichetta):
+    return f'<div class=prog></div><img class=logo src="data:image/png;base64,{b64(LOGO_Q)}"><div class=tag>{esc(etichetta)}</div>'
 
 
 def pagina(spec, scena, foto_b64, credito, avanzamento, sub=None, nome=False, hook=False, finale=None):
-    logo = b64(LOGO)
     pos = str(scena.get("pos", "16%")).strip()
     pos = pos if " " in pos else f"center {pos}"
     if finale:
-        return (f"""<!doctype html><meta charset=utf-8><style>{CSS_FONT}
-*{{box-sizing:border-box}} html,body{{margin:0;width:{W}px;height:{H}px;background:#0b0b0e;color:#fff;overflow:hidden;position:relative}}
-.bg{{position:absolute;inset:-60px;background:url(data:image/jpeg;base64,{foto_b64}) center 14%/cover no-repeat;filter:blur(38px) brightness(.5)}}
-.prog{{position:absolute;left:0;top:0;height:10px;width:100%;background:{COL}}}
-.c{{position:absolute;left:0;right:0;top:520px;text-align:center}} .c img{{width:460px;border-radius:26px}}
-.q{{margin:70px 100px 0;font:700 80px/1.08 Oswald;text-transform:uppercase;-webkit-text-stroke:2px #000;paint-order:stroke fill}}
-.cm{{margin:34px 100px 0;font:700 50px/1.1 Oswald;text-transform:uppercase;color:{GIALLO};letter-spacing:.03em}}
-.u{{margin-top:50px;font:700 56px Oswald;color:{NOM};letter-spacing:.04em}}
-.n{{position:absolute;left:60px;right:60px;bottom:90px;text-align:center;font:500 22px Inter;color:rgba(255,255,255,.7)}}
-</style><div class=bg></div><div class=prog></div><div class=c><img src="data:image/png;base64,{b64(LOGO_Q)}"><div class=q>{esc(finale)}</div><div class=cm>Dimmi la tua nei commenti</div><div class=u>@calciooggi</div></div>
+        return (_base_css(CAMPO[0], 1.0) + f""".c{{position:absolute;left:0;right:0;top:470px;text-align:center}} .c img{{width:420px;border-radius:40px}}
+.q{{margin:64px 80px 0;font:700 112px/1.0 Cond;text-wrap:balance}}
+.cm{{margin:40px 100px 0;font:700 60px/1.1 Cond;color:{NOM}}} .u{{margin-top:20px;font:700 52px Cond;color:rgba(255,255,255,.8)}}
+.n{{position:absolute;left:60px;right:60px;bottom:90px;text-align:center;font:500 22px Barlow;color:rgba(255,255,255,.75)}}
+</style>{CAMPO[1]}<div class=prog></div><div class=c><img src="data:image/png;base64,{b64(LOGO_Q)}"><div class=q>{esc(finale)}</div><div class=cm>Dimmi la tua nei commenti</div><div class=u>@calciooggi</div></div>
 <div class=n>Fonte: {esc(spec['fonte'])} · Sito non ufficiale, non affiliato a Serie A, UEFA, FIGC o ai club. {esc(spec.get('_crediti', ''))}</div>""")
-    base = f"""<!doctype html><meta charset=utf-8><style>{CSS_FONT}
-*{{box-sizing:border-box}} html,body{{margin:0;width:{W}px;height:{H}px;background:#0b0b0e;color:#fff;font-family:Inter,sans-serif;overflow:hidden;position:relative}}
-.bg{{position:absolute;inset:0;background:url(data:image/jpeg;base64,{foto_b64}) {pos}/cover no-repeat}}
-.velo{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 45%,rgba(8,8,10,.92) 78%,#0b0b0e 100%)}}
-.prog{{position:absolute;left:0;top:0;height:10px;width:{avanzamento * 100:.1f}%;background:{COL}}}
-.logo{{position:absolute;left:50px;top:150px;width:150px;height:150px;border-radius:14px}}
-.tag{{position:absolute;left:224px;top:200px;font:700 30px Oswald;letter-spacing:.06em;text-transform:uppercase;background:{COL};color:{TXT};padding:4px 16px;border-radius:6px}}
-.strip{{position:absolute;left:40px;top:300px;max-width:900px;background:{COL};color:{TXT};font:700 44px/1.1 Oswald;text-transform:uppercase;padding:10px 18px}}
-.nome{{position:absolute;left:60px;top:{spec.get('nome_top', 930)}px;background:#000;font:700 38px Oswald;text-transform:uppercase;letter-spacing:.04em;padding:6px 18px}}
-.sub{{position:absolute;left:90px;width:900px;top:{scena.get('sub_top', spec.get('sub_top', 1180))}px;text-align:center;font:700 62px/1.18 Oswald;text-transform:uppercase;word-spacing:.18em;-webkit-text-stroke:2px #000;paint-order:stroke fill;text-shadow:0 4px 18px rgba(0,0,0,.7)}}
-.sub .g{{color:{NOM}}} .sub .s{{color:{NOM}}}
-.cred{{position:absolute;right:40px;bottom:36px;font:500 20px Inter;color:rgba(255,255,255,.75);max-width:600px;text-align:right}}
-</style><div class=bg></div><div class=velo></div><div class=prog></div>"""
-    etichetta = esc(spec.get("etichetta", "Ultim'ora"))
-    corpo = f'<img class=logo src="data:image/png;base64,{b64(LOGO_Q)}"><div class=tag>{etichetta}</div>'
+    corpo = _testata(spec.get("etichetta", "Ultim'ora"))
     if hook:
-        righe = "".join(f'<span style="display:inline-block;background:{COL};color:{TXT};padding:4px 16px;margin:4px 0">{esc(r.strip())}</span><br>'
-                        for r in re.findall(r".{1,16}(?:\s|$)", spec["scene"][0]["hook_titolo"].upper()))
-        corpo += f'<div style="position:absolute;left:60px;right:60px;top:860px;font:700 82px/1.12 Oswald;text-transform:uppercase">{righe}</div>'
+        corpo += f'<div class=gancio>{esc(spec["scene"][0]["hook_titolo"])}</div>'
     else:
         corpo += f'<div class=strip>{esc(spec["titolo_breve"])}</div>'
         if nome and scena.get("nome"):
             corpo += f'<div class=nome>{esc(scena["nome"])}</div>'
-        if sub:
-            corpo += '<div class=sub>' + " ".join(f'<span class="{fl}">{esc(w)}</span>' for w, fl in sub) + '</div>'
-    corpo += f'<div class=cred>{esc(credito)}</div>'
-    return base + corpo
+        corpo += _sub(sub, scena.get("sub_top", spec.get("sub_top", 1180)))
+    return (_base_css("background:#0b0b0e", avanzamento) + f""".bg{{position:absolute;inset:0;background:url(data:image/jpeg;base64,{foto_b64}) {pos}/cover no-repeat}}
+.velo{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,20,12,.72) 0%,rgba(5,20,12,0) 24%,rgba(5,20,12,0) 42%,rgba(6,30,17,.9) 74%,#082818 100%)}}
+.logo{{top:140px}} .tag{{top:140px;text-shadow:0 2px 12px rgba(0,0,0,.7)}}
+.strip{{position:absolute;left:50px;top:290px;max-width:920px;background:#fff;color:{INCHIOSTRO};font:700 54px/1.05 Cond;padding:14px 24px 16px;border-radius:14px}}
+.nome{{position:absolute;left:50px;top:{spec.get('nome_top', 930)}px;background:{COL};color:{TXT};font:700 46px/1 Cond;padding:10px 20px 12px;border-radius:12px}}
+.gancio{{position:absolute;left:60px;right:60px;bottom:400px;font:700 128px/.98 Cond;text-wrap:balance;text-shadow:0 4px 24px rgba(0,0,0,.55)}}
+</style><div class=bg></div>{"" if "stemm" in credito.lower() else "<div class=velo></div>"}""" + corpo + f"<div class=cred>{esc(credito)}</div>")
 
 
 def pagina_ucl(html_, avanzamento, sub=None):
     """Una scheda già pronta (social/champions_stasera.py) con barra di avanzamento e sottotitoli sotto."""
-    extra = (f"<style>.prog{{position:absolute;left:0;top:0;height:10px;width:{avanzamento * 100:.1f}%;background:#fff;z-index:5}}"
-             f".sub{{position:absolute;left:70px;width:940px;top:1585px;text-align:center;font:700 62px/1.18 Oswald;text-transform:uppercase;word-spacing:.18em;"
-             f"-webkit-text-stroke:2px #000;paint-order:stroke fill;text-shadow:0 4px 18px rgba(0,0,0,.7);z-index:5}} .sub .g,.sub .s{{color:{NOM}}}</style><div class=prog></div>")
-    if sub:
-        extra += '<div class=sub>' + " ".join(f'<span class="{fl}">{esc(w)}</span>' for w, fl in sub) + '</div>'
-    return html_ + extra
+    return html_ + (f"<style>.prog{{position:absolute;left:0;top:0;height:10px;width:{avanzamento * 100:.1f}%;background:#fff;z-index:5}}"
+                    f".sub{{position:absolute;left:70px;width:940px;text-align:center;font:700 76px/1.1 Cond;text-wrap:balance;-webkit-text-stroke:3px rgba(0,0,0,.85);"
+                    f"paint-order:stroke fill;text-shadow:0 4px 18px rgba(0,0,0,.6);z-index:5}} .sub .g,.sub .s{{color:{NOM}}}</style><div class=prog></div>") + _sub(sub, 1585)
 
 
 def pagina_tabella(spec, avanzamento, sub=None):
-    """Schermata con tutti i risultati della giornata (spec["tabella"]); i sottotitoli stanno sotto, nella parte libera."""
+    """Schermata con tutti i risultati della giornata (spec["tabella"]), come i tabellini del sito: un foglio per campionato. I sottotitoli stanno sotto."""
     t = spec["tabella"]
     n_righe = sum(len(g["righe"]) for g in t["gruppi"])
-    riga_h = max(34, min(104, int((1270 - len(t["gruppi"]) * 62) / max(n_righe, 1))))
-    f = min(int(riga_h * 0.56), 48)
-    logo = min(int(riga_h * 0.78), 84)
+    riga_h = max(30, min(104, int((1290 - len(t["gruppi"]) * 16) / max(n_righe + len(t["gruppi"]) * 1.1, 1))))
+    f = min(int(riga_h * 0.62), 52)
+    logo = min(int(riga_h * 0.76), 80)
     corpo = ""
     for g in t["gruppi"]:
-        corpo += f'<div class=lega>{esc(g["nome"])}</div>'
+        corpo += f'<div class="foglio g"><div class=lega>{esc(g["nome"])}</div>'
         for r in g["righe"]:
             lc = f'<img src="{r["lc"]}">' if r["lc"] else "<i></i>"
             lo = f'<img src="{r["lo"]}">' if r["lo"] else "<i></i>"
-            corpo += (f'<div class=r><span class=c>{esc(r["c"])}</span>{lc}<b>{r["gc"]} - {r["go"]}</b>{lo}<span class=o>{esc(r["o"])}</span></div>')
-    sub_html = ('<div class=sub>' + " ".join(f'<span class="{fl}">{esc(w)}</span>' for w, fl in sub) + '</div>') if sub else ""
-    return f"""<!doctype html><meta charset=utf-8><style>{CSS_FONT}
-*{{box-sizing:border-box}} html,body{{margin:0;width:{W}px;height:{H}px;background:#0b0b0e;color:#fff;font-family:Inter,sans-serif;overflow:hidden;position:relative}}
-.prog{{position:absolute;left:0;top:0;height:10px;width:{avanzamento * 100:.1f}%;background:{COL}}}
-.logo{{position:absolute;left:50px;top:95px;width:130px;height:130px;border-radius:12px}}
-.tag{{position:absolute;left:204px;top:135px;font:700 30px Oswald;letter-spacing:.06em;text-transform:uppercase;background:{COL};color:{TXT};padding:4px 16px;border-radius:6px}}
-.tit{{position:absolute;left:40px;top:250px;background:{COL};color:{TXT};font:700 50px/1.1 Oswald;text-transform:uppercase;padding:8px 18px}}
-.tit small{{font-size:34px;margin-left:14px;opacity:.75}}
-.tab{{position:absolute;left:40px;right:40px;top:350px}}
-.lega{{font:700 {int(riga_h * 0.6)}px/{int(riga_h * 1.1)}px Oswald;text-transform:uppercase;color:{COL};letter-spacing:.06em;margin-top:{int(riga_h * 0.25)}px;border-bottom:2px solid rgba(255,255,255,.18)}}
-.r{{display:flex;align-items:center;height:{riga_h}px;font:700 {f}px Oswald;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.08)}}
-.r .c{{flex:1;min-width:0;text-align:right;padding-right:14px;white-space:nowrap;overflow:hidden}} .r .o{{flex:1;min-width:0;text-align:left;padding-left:14px;white-space:nowrap;overflow:hidden}}
-.r img,.r i{{flex:none;width:{logo}px;height:{logo}px;object-fit:contain;background:#f1f4f2;border-radius:50%;padding:{max(2, int(riga_h * 0.07))}px}}
-.r b{{flex:none;width:190px;text-align:center;font-size:{int(f * 1.15)}px;color:{GIALLO}}}
-.sub{{position:absolute;left:90px;width:900px;top:1690px;text-align:center;font:700 58px/1.15 Oswald;text-transform:uppercase;word-spacing:.18em;-webkit-text-stroke:2px #000;paint-order:stroke fill}}
-.sub .g{{color:{NOM}}} .sub .s{{color:{NOM}}}
-.cred{{position:absolute;right:40px;bottom:36px;font:500 20px Inter;color:rgba(255,255,255,.7)}}
-</style><div class=prog></div><img class=logo src="data:image/png;base64,{b64(LOGO_Q)}"><div class=tag>{esc(spec.get("etichetta", "Riepilogo"))}</div>
-<div class=tit>Risultati della giornata<small>{esc(t["data"])}</small></div><div class=tab>{corpo}</div>{sub_html}<div class=cred>Dati: {esc(spec["fonte"])}</div>"""
+            corpo += (f'<div class=r><span class=c>{esc(r["c"])}</span>{lc}<b>{r["gc"]}–{r["go"]}</b>{lo}<span class=o>{esc(r["o"])}</span></div>')
+        corpo += "</div>"
+    return (_base_css(CAMPO[0], avanzamento) + f""".tit{{position:absolute;left:50px;right:50px;top:240px;font:700 76px/1 Cond}}
+.tit small{{font-size:44px;margin-left:18px;color:{NOM}}}
+.tab{{position:absolute;left:40px;right:40px;top:340px}} .foglio.g{{margin-bottom:16px}}
+.lega{{height:{int(riga_h * 1.1)}px;display:flex;align-items:center;padding:0 24px;font:700 {min(int(riga_h * 0.66), 50)}px Cond;color:#08703a}}
+.r{{display:flex;align-items:center;height:{riga_h}px;font:700 {f}px Cond;border-top:2px solid {LINEA}}}
+.r .c{{flex:1;min-width:0;text-align:right;padding:0 14px;white-space:nowrap;overflow:hidden}} .r .o{{flex:1;min-width:0;padding:0 14px;white-space:nowrap;overflow:hidden}}
+.r img,.r i{{flex:none;width:{logo}px;height:{logo}px;object-fit:contain}}
+.r b{{flex:none;width:170px;text-align:center;font-size:{int(f * 1.2)}px}}
+</style>{CAMPO[1]}{_testata(spec.get("etichetta", "Riepilogo"))}
+<div class=tit>Risultati<small>{esc(t["data"])}</small></div><div class=tab>{corpo}</div>{_sub(sub, 1675)}<div class=cred>Dati: {esc(spec["fonte"])}</div>""")
 
 
 def _logo(url):
@@ -224,15 +232,24 @@ def _logo(url):
         return None
 
 
+def _prato(S):
+    """Il campo della home del sito: strisce d'erba scure."""
+    from PIL import Image, ImageDraw
+    bg = Image.new("RGBA", (W * S, H * S), (12, 68, 38, 255))
+    d = ImageDraw.Draw(bg)
+    for y in range(0, H, 320):
+        d.rectangle([0, y * S, W * S, (y + 160) * S - 1], fill=(15, 76, 43, 255))
+    return bg, d
+
+
 def _porta():
-    """Sfondo nero come le altre pagine, con una porta e la rete in prospettiva e un pallone. Restituisce (immagine al doppio, penna, scala, funzione coordinate)."""
+    """Sfondo verde prato come le altre pagine, con una porta e la rete in prospettiva e un pallone. Restituisce (immagine al doppio, penna, scala, funzione coordinate)."""
     import math
     from PIL import Image, ImageDraw
     S = 2   # disegno al doppio e poi si riduce: linee più morbide
-    bg = Image.new("RGBA", (W * S, H * S), (11, 11, 14, 255))
-    d = ImageDraw.Draw(bg)
+    bg, d = _prato(S)
     p = lambda *c: [v * S for v in c]
-    rete, bianco, scuro = (92, 99, 106, 255), (245, 247, 246, 255), (11, 11, 14, 255)
+    rete, bianco, scuro = (92, 138, 110, 255), (255, 255, 255, 255), (8, 40, 24, 255)
     L, R, T, B = 130, 950, 600, 1050          # porta davanti
     l, r_, t, b = 270, 810, 680, 1000         # fondo della rete (più piccolo: prospettiva)
     for x in range(l, r_ + 1, 45):
@@ -250,9 +267,9 @@ def _porta():
         d.line(p(L, B, L, T, R, T, R, B), fill=col, width=w * S, joint="curve")
         for x, y in ((L, T), (R, T), (L, B), (R, B)):
             d.ellipse(p(x - w / 2, y - w / 2, x + w / 2, y + w / 2), fill=col)
-    d.line(p(60, B + 8, 1020, B + 8), fill=(60, 66, 72, 255), width=4 * S)
+    d.line(p(60, B + 8, 1020, B + 8), fill=(120, 165, 138, 255), width=4 * S)
     bx, by, br = 880, 1090, 72              # pallone fuori dalla porta (sopra la fascia dei sottotitoli)
-    d.ellipse(p(bx - br * 1.2, by + br * 0.85, bx + br * 1.2, by + br * 1.05 + 16), fill=(0, 0, 0, 255))
+    d.ellipse(p(bx - br * 1.2, by + br * 0.85, bx + br * 1.2, by + br * 1.05 + 16), fill=(8, 48, 28, 255))
     d.ellipse(p(bx - br - 7, by - br - 7, bx + br + 7, by + br + 7), fill=bianco)
     d.ellipse(p(bx - br, by - br, bx + br, by + br), fill=bianco, outline=scuro, width=6 * S)
     pen = lambda cx_, cy_, rad, rot: [(cx_ + rad * math.cos(math.radians(rot + 72 * i)), cy_ + rad * math.sin(math.radians(rot + 72 * i))) for i in range(5)]
@@ -265,14 +282,14 @@ def _porta():
 
 def _disco(bg, d, S, p, logo, cx, cy, rr):
     from PIL import Image
-    d.ellipse(p(cx - rr, cy - rr, cx + rr, cy + rr), fill=(241, 244, 242, 255))
+    d.ellipse(p(cx - rr, cy - rr, cx + rr, cy + rr), fill=(255, 255, 255, 255))
     lg = logo.copy()
     lg.thumbnail((rr * 2 - 44, rr * 2 - 44), Image.LANCZOS)
     bg.alpha_composite(lg.resize((lg.width * S, lg.height * S), Image.LANCZOS), ((cx - lg.width // 2) * S, (cy - lg.height // 2) * S))
 
 
 def stemma(url):
-    """Un solo stemma dentro la porta (ripiego quando non c'è una foto libera): sfondo nero come le altre pagine."""
+    """Un solo stemma dentro la porta (ripiego quando non c'è una foto libera): sfondo prato come le altre pagine."""
     from PIL import Image
     lg = _logo(url)
     if lg is None:
@@ -289,21 +306,18 @@ def scheda_multipla(righe):
     if any(a is None or b is None for a, b in logos):
         return None
     S = 2
-    bg = Image.new("RGBA", (W * S, H * S), (11, 11, 14, 255))
-    d = ImageDraw.Draw(bg)
+    bg, d = _prato(S)
     p = lambda *c: [v * S for v in c]
     k = len(righe)
     passo = 300 if k <= 2 else 250
     y0 = 840 - (k - 1) * passo // 2
-    f_vs = ImageFont.truetype(str(FONT / "Oswald-Bold.ttf"), 54 * S)
-    f_ora = ImageFont.truetype(str(FONT / "Oswald-Bold.ttf"), 104 * S)
+    f_ora = ImageFont.truetype(str(FONT / "BarlowCondensed-Bold.ttf"), 124 * S)
     for i, ((a, b), r) in enumerate(zip(logos, righe)):
         y = y0 + i * passo
-        d.rounded_rectangle(p(70, y - 125, 1010, y + 125), radius=28 * S, fill=(22, 24, 29, 255), outline=(60, 66, 72, 255), width=3 * S)
+        d.rounded_rectangle(p(70, y - 125, 1010, y + 125), radius=28 * S, fill=(255, 255, 255, 255))
         _disco(bg, d, S, p, a, 250, y, 95)
         _disco(bg, d, S, p, b, 830, y, 95)
-        d.text((540 * S, (y - 52) * S), "VS", font=f_vs, fill=(150, 158, 165, 255), anchor="mm")
-        d.text((540 * S, (y + 22) * S), r["ora"], font=f_ora, fill=(255, 255, 255, 255), anchor="mm", stroke_width=5 * S, stroke_fill=(11, 11, 14, 255))
+        d.text((540 * S, y * S), r["ora"], font=f_ora, fill=(20, 25, 26, 255), anchor="mm")
     return bg.resize((W, H), Image.LANCZOS).convert("RGB")
 
 
@@ -317,52 +331,44 @@ def scheda(url_casa, url_ospite, gc=None, go=None):
     _disco(bg, d, S, p, a, 320, 840, 105)
     _disco(bg, d, S, p, b, 760, 840, 105)
     try:
-        f = ImageFont.truetype(str(FONT / "Oswald-Bold.ttf"), 112 * S)
+        f = ImageFont.truetype(str(FONT / "BarlowCondensed-Bold.ttf"), 140 * S)
     except OSError:
         f = ImageFont.load_default()
-    testo = "VS" if gc is None else f"{gc}-{go}"
-    d.text((540 * S, 840 * S), testo, font=f, fill=(255, 255, 255, 255), anchor="mm", stroke_width=6 * S, stroke_fill=(11, 11, 14, 255))
+    testo = "vs" if gc is None else f"{gc}–{go}"
+    d.text((540 * S, 840 * S), testo, font=f, fill=(255, 255, 255, 255), anchor="mm", stroke_width=6 * S, stroke_fill=(8, 40, 24, 255))
     return bg.resize((W, H), Image.LANCZOS).convert("RGB")
 
 
 def pagina_classifica(spec, avanzamento, sub=None):
     """Classifica con partite giocate e punti; * = squadra che ha ancora una partita da giocare in questa giornata."""
     c = spec["classifica"]
-    riga_h = min(58, int(1230 / max(len(c["righe"]), 1)))
-    f = min(int(riga_h * 0.56), 36)
-    logo = int(riga_h * 0.8)
+    riga_h = min(62, int(1210 / max(len(c["righe"]), 1)))
+    f = min(int(riga_h * 0.64), 42)
+    logo = int(riga_h * 0.78)
     righe = ""
     for r in c["righe"]:
-        zona = {"champions": "#2bd96b", "europa": "#4da3ff", "retro": "#ff5a5f"}.get(r.get("zona", ""), "transparent")
+        zona = {"champions": "#1fae57", "europa": "#4da3ff", "retro": "#d92b3f"}.get(r.get("zona", ""), "transparent")
         lg = f'<img src="{r["logo"]}">' if r["logo"] else "<i></i>"
         var = r.get("var", 0)
         freccia = (f'<span class="v su">▲{var}</span>' if var > 0 else f'<span class="v giu">▼{-var}</span>' if var < 0 else '<span class=v></span>')
-        righe += (f'<div class=r><em style="background:{zona}"></em><span class=p>{r["pos"]}</span>{lg}<span class=n>{esc(r["nome"])}{"<sup>*</sup>" if r.get("asterisco") else ""}</span>{freccia}'
+        righe += (f'<div class=r style="border-left-color:{zona}"><span class=p>{r["pos"]}</span>{lg}<span class=n>{esc(r["nome"])}{"<sup>*</sup>" if r.get("asterisco") else ""}</span>{freccia}'
                   f'<span class=g>{r["g"]}</span><b>{r["pt"]}</b></div>')
-    sub_html = ('<div class=sub>' + " ".join(f'<span class="{fl}">{esc(w)}</span>' for w, fl in sub) + '</div>') if sub else ""
-    return f"""<!doctype html><meta charset=utf-8><style>{CSS_FONT}
-*{{box-sizing:border-box}} html,body{{margin:0;width:{W}px;height:{H}px;background:#0b0b0e;color:#fff;font-family:Inter,sans-serif;overflow:hidden;position:relative}}
-.prog{{position:absolute;left:0;top:0;height:10px;width:{avanzamento * 100:.1f}%;background:{COL}}}
-.logo{{position:absolute;left:50px;top:95px;width:130px;height:130px;border-radius:12px}}
-.tag{{position:absolute;left:204px;top:135px;font:700 30px Oswald;letter-spacing:.06em;text-transform:uppercase;background:{COL};color:{TXT};padding:4px 16px;border-radius:6px}}
-.tit{{position:absolute;left:40px;top:250px;background:{COL};color:{TXT};font:700 50px/1.1 Oswald;text-transform:uppercase;padding:8px 18px}}
-.tab{{position:absolute;left:40px;right:40px;top:345px}}
-.h{{display:flex;align-items:center;height:44px;font:700 26px Oswald;color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.08em;border-bottom:2px solid rgba(255,255,255,.18)}}
-.h .n{{flex:1;padding-left:{logo + 78}px}} .h .g,.h b{{width:120px;text-align:center;font-weight:700}}
-.r{{display:flex;align-items:center;height:{riga_h}px;font:700 {f}px Oswald;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.08);position:relative}}
-.r em{{width:8px;height:{int(riga_h * 0.7)}px;border-radius:3px;margin-right:14px}} .r .p{{width:50px;color:rgba(255,255,255,.6)}}
-.r img,.r i{{flex:none;width:{logo}px;height:{logo}px;object-fit:contain;background:#f1f4f2;border-radius:50%;padding:{max(2, int(logo * 0.1))}px;margin-right:18px}}
-.r .v{{flex:none;width:{int(f * 2.6)}px;text-align:center;font-size:{int(f * 0.8)}px}} .r .v.su{{color:#2bd96b}} .r .v.giu{{color:#ff5a5f}}
-.r .n{{flex:1;white-space:nowrap;overflow:hidden}} .r sup{{color:{GIALLO};font-size:{int(f * 1.1)}px;margin-left:4px}}
-.r .g{{width:120px;text-align:center;color:rgba(255,255,255,.8)}} .r b{{width:120px;text-align:center;color:{GIALLO};font-size:{int(f * 1.15)}px}}
-.nota{{position:absolute;left:40px;top:{345 + 44 + len(c["righe"]) * riga_h + 18}px;font:500 24px Inter;color:rgba(255,255,255,.65)}}
-.sub{{position:absolute;left:90px;width:900px;top:1690px;text-align:center;font:700 58px/1.15 Oswald;text-transform:uppercase;word-spacing:.18em;-webkit-text-stroke:2px #000;paint-order:stroke fill}}
-.sub .g{{color:{NOM}}} .sub .s{{color:{NOM}}}
-.cred{{position:absolute;right:40px;bottom:36px;font:500 20px Inter;color:rgba(255,255,255,.7)}}
-</style><div class=prog></div><img class=logo src="data:image/png;base64,{b64(LOGO_Q)}"><div class=tag>{esc(spec.get("etichetta", "Riepilogo"))}</div>
-<div class=tit>Classifica<small style="font-size:34px;margin-left:14px;opacity:.75">{esc(c.get("titolo", "Serie A"))}</small></div>
-<div class=tab><div class=h><span class=n>Squadra</span><span class=g>G</span><b>Pt</b></div>{righe}</div>
-<div class=nota>{esc(c.get("nota", ""))}</div>{sub_html}<div class=cred>Dati: {esc(spec["fonte"])}</div>"""
+    return (_base_css(CAMPO[0], avanzamento) + f""".tit{{position:absolute;left:50px;right:50px;top:240px;font:700 76px/1 Cond}}
+.tit small{{font-size:44px;margin-left:18px;color:{NOM}}}
+.tab{{position:absolute;left:40px;right:40px;top:340px}}
+.h{{display:flex;align-items:center;height:46px;font:500 24px Barlow;color:{GRIGIO}}}
+.h .n{{flex:1;padding-left:{logo + 106}px}} .h .g,.h b{{width:110px;text-align:center;font-weight:500}}
+.r{{display:flex;align-items:center;height:{riga_h}px;font:700 {f}px Cond;border-top:2px solid {LINEA};border-left:12px solid transparent}}
+.r .p{{width:76px;text-align:center;color:{GRIGIO}}}
+.r img,.r i{{flex:none;width:{logo}px;height:{logo}px;object-fit:contain;margin-right:18px}}
+.r .v{{flex:none;width:{int(f * 2.6)}px;text-align:center;font-size:{int(f * 0.8)}px}} .r .v.su{{color:#08703a}} .r .v.giu{{color:#d92b3f}}
+.r .n{{flex:1;white-space:nowrap;overflow:hidden}} .r sup{{color:#d92b3f;font-size:{int(f * .9)}px;margin-left:4px;line-height:0}}
+.r .g{{width:110px;text-align:center;color:{GRIGIO}}} .r b{{width:110px;text-align:center;font-size:{int(f * 1.15)}px}}
+.nota{{position:absolute;left:50px;right:50px;top:{340 + 46 + len(c["righe"]) * riga_h + 16}px;font:500 24px Barlow;color:rgba(255,255,255,.85)}}
+</style>{CAMPO[1]}{_testata(spec.get("etichetta", "Riepilogo"))}
+<div class=tit>Classifica<small>{esc(c.get("titolo", "Serie A"))}</small></div>
+<div class="tab foglio"><div class=h><span class=n>Squadra</span><span class=g>Giocate</span><b>Punti</b></div>{righe}</div>
+<div class=nota>{esc(c.get("nota", ""))}</div>{_sub(sub, 1695)}<div class=cred>Dati: {esc(spec["fonte"])}</div>""")
 
 
 def risolvi_foto(spec, banca):
@@ -504,7 +510,7 @@ async def genera(spec, uscita, banca):
                 img_f, cred, propria = s["s"].get("_img") or next(x["s"]["_img"] for x in lavoro if x["s"].get("_img"))
                 fb = b64(img_f)
                 if propria and "stemm" not in cred.lower() and len(s["s"].get("foto", "").split()) >= 2 and not s["s"].get("nome"):
-                    s["s"]["nome"] = s["s"]["foto"].upper()   # targhetta col nome, solo se l'immagine è di quella persona (articolo col suo nome nel titolo)
+                    s["s"]["nome"] = s["s"]["foto"]   # targhetta col nome, solo se l'immagine è di quella persona (articolo col suo nome nel titolo)
                 fine_scena = (lavoro[idx + 1]["ini"] if idx < len(lavoro) - 1 else s["ini"] + s["dur"] + 0.6)
                 if s["s"].get("finale"):
                     quadri.append((await scatta(pagina(spec, s["s"], fb, cred, 1.0, finale=s["s"]["domanda"])), s["ini"], fine_scena)); continue

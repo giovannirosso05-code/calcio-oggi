@@ -1,6 +1,6 @@
 """Copertina 1080x1920 di Calcio Oggi, nello stile dei video di GP Oggi:
 foto a tutto schermo con sfumatura scura in basso, logo e badge ULTIM'ORA in alto a sinistra,
-titolone su box colorati, credito foto in basso a destra.
+titolone bianco sulla sfumatura verde prato, credito foto in basso a destra.
 """
 from pathlib import Path
 
@@ -8,11 +8,11 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 LARGHEZZA, ALTEZZA = 1080, 1920
 RADICE = Path(__file__).resolve().parent.parent
-FONT = RADICE / "video" / "fonts" / "Oswald-Bold.ttf"
+FONT = RADICE / "video" / "fonts" / "BarlowCondensed-Bold.ttf"
 LOGO = RADICE / "img" / "logo-quadrato.png"   # il logo del profilo, in alto
 
-# Colori del marchio (gli stessi del logo): per passare al blu di GP Oggi basta cambiare queste due righe
-COLORE_BOX = (229, 34, 45)           # il rosso di GP Oggi, MMA Oggi e del badge OGGI del logo: titolo bianco su box rossi
+# Colori del marchio (gli stessi del sito)
+COLORE_BOX = (229, 34, 45)           # il rosso del badge OGGI del logo, solo per l'etichetta in alto
 COLORE_TESTO_BOX = (255, 255, 255)
 SCURO = (20, 23, 28)
 
@@ -65,30 +65,31 @@ def _sfondo(foto):
         y = int((sfocata.height - ALTEZZA) * 0.25)
         return sfocata.crop((x, y, x + LARGHEZZA, y + ALTEZZA)).convert("RGBA")
     # senza foto: sfondo del marchio con le linee del campo
-    img = Image.new("RGBA", (LARGHEZZA, ALTEZZA), SCURO + (255,))
+    img = Image.new("RGBA", (LARGHEZZA, ALTEZZA), (12, 68, 38, 255))
     d = ImageDraw.Draw(img, "RGBA")
-    linea = COLORE_BOX + (46,)
+    for yy in range(0, ALTEZZA, 320):
+        d.rectangle([0, yy, LARGHEZZA, yy + 159], fill=(15, 76, 43, 255))
+    linea = (43, 101, 70, 255)
     d.ellipse([LARGHEZZA // 2 - 330, 640 - 330, LARGHEZZA // 2 + 330, 640 + 330], outline=linea, width=10)
     d.line([0, 640, LARGHEZZA, 640], fill=linea, width=10)
-    d.rectangle([180, -10, LARGHEZZA - 180, 330], outline=linea, width=10)
     return img
 
 
-def _sfumatura(img):
+def _sfumatura(img, da):
+    """Verde scuro che parte da `da` (poco sopra il titolo): il bianco si deve leggere anche sopra una maglia bianca."""
     ombra = Image.new("RGBA", img.size, (0, 0, 0, 0))
     px = ombra.load()
     for y in range(ALTEZZA):
-        t = min(max((y - 760) / (ALTEZZA - 760), 0), 1)
-        a = int(235 * t ** 1.1)
+        a = int(235 * min(max((y - da) / 300, 0), 1))
         if a:
             for x in range(LARGHEZZA):
-                px[x, y] = (6, 8, 12, a)
+                px[x, y] = (6, 34, 20, a)
     return Image.alpha_composite(img, ombra)
 
 
 def _righe(titolo: str, f, massimo: int):
     righe, corrente = [], ""
-    for parola in titolo.upper().split():
+    for parola in titolo.split():
         prova = f"{corrente} {parola}".strip()
         if f.getlength(prova) <= massimo or not corrente:
             corrente = prova
@@ -99,11 +100,21 @@ def _righe(titolo: str, f, massimo: int):
 
 
 def crea_copertina(titolo: str, fonte: str = "", serie: str = "", foto=None, credito: str = "",
-                   file_uscita: str | Path = "output/card.png", etichetta: str = "ULTIM'ORA") -> Path:
+                   file_uscita: str | Path = "output/card.png", etichetta: str = "Ultim'ora") -> Path:
     uscita = Path(file_uscita)
     uscita.parent.mkdir(parents=True, exist_ok=True)
 
-    img = _sfumatura(_sfondo(foto))
+    # titolone bianco, allineato a sinistra: la dimensione scende finché sta in 4 righe
+    massimo = LARGHEZZA - 120
+    for dim in (176, 160, 146, 132, 118, 104, 92):
+        f = font(dim)
+        righe = _righe(titolo, f, massimo)
+        if len(righe) <= 4:
+            break
+    righe = righe[:5]
+    alt_riga = int(dim * 1.0)
+    y = 1530 - alt_riga * len(righe)
+    img = _sfumatura(_sfondo(foto), y - 260)
     d = ImageDraw.Draw(img)
 
     # in alto a sinistra: logo piccolo con il badge accanto, come GP Oggi (sotto la fascia coperta dall'interfaccia di Instagram/TikTok)
@@ -113,25 +124,13 @@ def crea_copertina(titolo: str, fonte: str = "", serie: str = "", foto=None, cre
         ImageDraw.Draw(mask).rounded_rectangle([0, 0, 189, 189], radius=18, fill=255)
         logo.putalpha(mask)
         img.alpha_composite(logo, (60, 250))
-    fb = font(34)
+    fb = font(42)
     larg = int(fb.getlength(etichetta)) + 50
-    d.rounded_rectangle([280, 318, 280 + larg, 318 + 62], radius=6, fill=COLORE_BOX)
+    d.rounded_rectangle([280, 318, 280 + larg, 318 + 62], radius=12, fill=COLORE_BOX)
     d.text((280 + 25, 318 + 31), etichetta, font=fb, fill=COLORE_TESTO_BOX, anchor="lm")
 
-    # titolone su box, allineato a sinistra: la dimensione scende finché sta in 4 righe
-    massimo = LARGHEZZA - 120
-    for dim in (150, 136, 122, 110, 98, 88):
-        f = font(dim)
-        righe = _righe(titolo, f, massimo - 60)
-        if len(righe) <= 4:
-            break
-    righe = righe[:5]
-    alt_riga = int(dim * 1.18)
-    y = 1530 - alt_riga * len(righe)
     for r in righe:
-        larg = int(f.getlength(r)) + 60
-        d.rectangle([60, y, 60 + larg, y + alt_riga], fill=COLORE_BOX)
-        d.text((60 + 30, y + alt_riga // 2 + 4), r, font=f, fill=COLORE_TESTO_BOX, anchor="lm")
+        d.text((60, y + alt_riga // 2), r, font=f, fill=(255, 255, 255), anchor="lm")
         y += alt_riga
 
     if credito:
