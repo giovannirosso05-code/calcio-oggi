@@ -3,6 +3,7 @@ Si prendono solo i fatti: modulo, undici, percentuali, ballottaggi. Una lettura 
 Se la pagina cambia o una squadra non torna (11 nomi e modulo da 10), quella partita resta senza probabili: niente dati inventati."""
 import html
 import json
+import os
 import re
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -62,9 +63,9 @@ def squadra(modulo, titolari, ballottaggi, rosa):
 def main():
     ora = datetime.now(timezone.utc)
     file = DATA / "probabili.json"
-    try:
+    try:                                     # avviato a mano da GitHub: rilegge subito
         vecchio = json.loads(file.read_text(encoding="utf-8"))
-        if ora - datetime.fromisoformat(vecchio["generato"]) < timedelta(minutes=55):
+        if os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch" and ora - datetime.fromisoformat(vecchio["generato"]) < timedelta(minutes=55):
             return print("probabili.json: letto da meno di un'ora, salto")
     except (OSError, ValueError, KeyError):
         pass
