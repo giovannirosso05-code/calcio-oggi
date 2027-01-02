@@ -1,7 +1,16 @@
 {
-  "aggiornato": "2027-01-02T00:43:17.578984+00:00",
-  "totale": 43,
+  "aggiornato": "2027-01-02T02:43:51.553256+00:00",
+  "totale": 45,
   "articoli": [
+    {
+      "id": "3b83cfed22",
+      "titolo": "Dentro la mente \"inquisitiva e curiosa\" di Austin MacPhee, il guru dei calci piazzati \"passione e creatività\" con una laurea in psicologia che sta guidando la raffica di gol del Chelsea",
+      "url": "https://www.dailymail.com/sport/football/article-16404097/Austin-MacPhee-set-piece-Chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "ESCLUSIVA: È una testimonianza della considerazione di cui gode Austin MacPhee nel mondo del calcio il fatto che trovare voci per un articolo sullo specialista dei calci piazzati del Chelsea non sia affatto difficile",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "pubblicato": "2027-01-02T02:00:59+00:00"
+    },
     {
       "id": "6c5b6757ac",
       "titolo": "David Moyes sembra nei guai e ammette di sentirsi \"malissimo\", con i tifosi dell'Everton furiosi contro la squadra... mentre il Leeds trova la formula perfetta e vede l'Europa, scrive TOM COLLOMOSSE",
@@ -46,6 +55,15 @@
       "fonte": "Daily Mail",
       "serie": "Estero",
       "pubblicato": "2027-01-01T19:19:45+00:00"
+    },
+    {
+      "id": "c338ca7ac4",
+      "titolo": "Icardi e China Suarez si sposano: la proposta di matrimonio con un anello Cartier a Capodanno",
+      "url": "https://www.corrieredellosport.it/news/calcio/2027/01/01-153616489/icardi_e_china_suarez_si_sposano_la_proposta_di_matrimonio_con_un_anello_cartier_a_capodanno/",
+      "estratto": "L'ex attaccante dell'Inter dimentica defintiivamente la precedente relazione con Wanda Nara: è pronto a sposare la modella argentina",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "pubblicato": "2027-01-01T18:17:17+00:00"
     },
     {
       "id": "d16169707b",

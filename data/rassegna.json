@@ -1,7 +1,31 @@
 {
-  "aggiornato": "2027-01-02T00:43:17.605736+00:00",
-  "totale": 131,
+  "aggiornato": "2027-01-02T02:43:51.587066+00:00",
+  "totale": 132,
   "articoli": [
+    {
+      "id": "640c0e516e",
+      "titolo": "\"Oggi andava oltre il calcio\": Dominic Calvert-Lewin rivela le minacce di morte ricevute da lui e dalla sua famiglia dai tifosi dell'Everton dopo il passaggio al Leeds, mentre la moglie punzecchia il suo ex club",
+      "url": "https://www.dailymail.com/sport/football/article-16406311/Dominic-Calvert-Lewin-reveals-received-death-threats-Everton-fans-Leeds-brutally-honest-live-interview-scoring-win-former-side.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Dominic Calvert-Lewin ha parlato a cuore aperto delle terrificanti minacce di morte ricevute dalla sua famiglia dopo l'addio all'Everton, all'indomani del gol segnato al suo ex club con la maglia del Leeds.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": true,
+      "punteggio": 160,
+      "pubblicato": "2027-01-01T23:21:57+00:00",
+      "squadra": "Everton"
+    },
+    {
+      "id": "799c9ef9db",
+      "titolo": "Il Leeds di Muharemovic stende l'Everton e aggancia il Liverpool al 4° posto: Alcaraz non basta a Moyes",
+      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2027/01/01-153619076/il_leeds_di_muharemovic_stende_l_everton_e_aggancia_il_liverpool_al_4_posto_alcaraz_non_basta_a_moyes/",
+      "estratto": "Tris casalingo degli Whites nell'anticipo della 19ª giornata di Premier League: la squadra di Farke, in attesa delle altre sfide, raggiunge i Reds a quota 33 punti",
+      "fonte": "Tuttosport",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": 120,
+      "pubblicato": "2027-01-01T22:10:47+00:00",
+      "squadra": "Leeds"
+    },
     {
       "id": "8ed0567171",
       "titolo": "Simone Inzaghi torna in panchina e batte Cristiano Ronaldo: l'Al Hilal vince la sfida scudetto",
@@ -73,18 +97,6 @@
       "punteggio": 70,
       "pubblicato": "2027-01-01T12:48:33+00:00",
       "squadra": "AS Roma"
-    },
-    {
-      "id": "640c0e516e",
-      "titolo": "\"Oggi andava oltre il calcio\": Dominic Calvert-Lewin rivela le minacce di morte ricevute da lui e dalla sua famiglia dai tifosi dell'Everton dopo il passaggio al Leeds, mentre la moglie punzecchia il suo ex club",
-      "url": "https://www.dailymail.com/sport/football/article-16406311/Dominic-Calvert-Lewin-reveals-received-death-threats-Everton-fans-Leeds-brutally-honest-live-interview-scoring-win-former-side.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Dominic Calvert-Lewin ha parlato a cuore aperto delle terrificanti minacce di morte ricevute dalla sua famiglia dopo l'addio all'Everton, all'indomani del gol segnato al suo ex club con la maglia del Leeds.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": true,
-      "punteggio": 40,
-      "pubblicato": "2027-01-01T23:21:57+00:00",
-      "squadra": "Everton"
     },
     {
       "id": "043275017f",
@@ -319,6 +331,18 @@
       "squadra": "Chelsea"
     },
     {
+      "id": "219f8b555a",
+      "titolo": "Il corpo della stella del calcio Diogenes è stato scoperto \"impigliato nelle reti da pesca\" mentre viene rivelata la causa ufficiale della morte dopo il terribile incidente in barca che è costato la vita al portiere e al figlioletto",
+      "url": "https://www.dailymail.com/sport/football/article-16406247/diogenes-cause-death-santos-soccer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Diogenes, 25 anni, è annegato al largo della costa di Armação dos Búzios, a Rio de Janeiro, insieme al figlio Miguel di 11 mesi, a sua madre Vilma Maria Silva e alla bambinaia della famiglia, Katia Regina Nunes.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": true,
+      "punteggio": 0,
+      "pubblicato": "2027-01-02T01:51:33+00:00",
+      "squadra": "Barcelona"
+    },
+    {
       "id": "73da2d067b",
       "titolo": "Mikel Arteta: Declan Rice è il \"termostato\" dell'Arsenal nella corsa al titolo",
       "url": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
@@ -384,19 +408,8 @@
       "serie": "Serie A",
       "citazione": false,
       "punteggio": 0,
-      "pubblicato": "2027-01-01T22:38:47+00:00"
-    },
-    {
-      "id": "a624170ff0",
-      "titolo": "Voci di mercato, notizie: Barcellona e Manchester United puntano su Vangelis Pavlidis del Benfica",
-      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
-      "estratto": "L'attaccante del Benfica Vangelis Pavlidis è monitorato da Barcellona, Manchester United e Tottenham Hotspur. Transfer Talk ha le ultime novità.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2027-01-01T22:27:35+00:00",
-      "squadra": "Barcelona"
+      "pubblicato": "2027-01-01T22:38:47+00:00",
+      "squadra": "Cremonese"
     },
     {
       "id": "7c229a8d9e",
@@ -420,18 +433,6 @@
       "punteggio": 0,
       "pubblicato": "2027-01-01T22:11:28+00:00",
       "squadra": "Parma"
-    },
-    {
-      "id": "799c9ef9db",
-      "titolo": "Il Leeds di Muharemovic stende l'Everton e aggancia il Liverpool al 4° posto: Alcaraz non basta a Moyes",
-      "url": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/2027/01/01-153619076/il_leeds_di_muharemovic_stende_l_everton_e_aggancia_il_liverpool_al_4_posto_alcaraz_non_basta_a_moyes/",
-      "estratto": "Tris casalingo degli Whites nell'anticipo della 19ª giornata di Premier League: la squadra di Farke, in attesa delle altre sfide, raggiunge i Reds a quota 33 punti",
-      "fonte": "Tuttosport",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2027-01-01T22:10:47+00:00",
-      "squadra": "Leeds"
     },
     {
       "id": "bd17016487",
@@ -489,17 +490,6 @@
       "punteggio": 0,
       "pubblicato": "2027-01-01T19:21:11+00:00",
       "squadra": "Celtic"
-    },
-    {
-      "id": "c338ca7ac4",
-      "titolo": "Icardi e China Suarez si sposano: la proposta di matrimonio con un anello Cartier a Capodanno",
-      "url": "https://www.corrieredellosport.it/news/calcio/2027/01/01-153616489/icardi_e_china_suarez_si_sposano_la_proposta_di_matrimonio_con_un_anello_cartier_a_capodanno/",
-      "estratto": "L'ex attaccante dell'Inter dimentica defintiivamente la precedente relazione con Wanda Nara: è pronto a sposare la modella argentina",
-      "fonte": "Corriere dello Sport",
-      "serie": "Serie A",
-      "citazione": false,
-      "punteggio": 0,
-      "pubblicato": "2027-01-01T18:17:17+00:00"
     },
     {
       "id": "ddcd6cf79f",
@@ -704,6 +694,18 @@
       "pubblicato": "2026-12-30T10:58:17+00:00"
     },
     {
+      "id": "f65660e823",
+      "titolo": "Il Leeds batte l'Everton 3-1 e aggancia il Liverpool: decisivo Okafor",
+      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/premier-league/2027/01/01-153619070/il_leeds_batte_l_everton_3-1_e_aggancia_il_liverpool_decisivo_okafor/",
+      "estratto": "L'ex attaccante del Milan a segno nell'anticipo della 19esima giornata di campionato",
+      "fonte": "Corriere dello Sport",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -80,
+      "pubblicato": "2027-01-01T21:59:29+00:00",
+      "squadra": "Leeds"
+    },
+    {
       "id": "bd3da926e7",
       "titolo": "Inzaghi torna e batte Ronaldo: Al Hilal in vetta a +6 sull'Al Nassr, CR7 a secco nella corsa ai 1000",
       "url": "https://www.tuttosport.com/news/calcio/calcio-estero/saudi-league/2027/01/01-153616766/inzaghi_torna_e_batte_ronaldo_al_hilal_in_vetta_a_6_sull_al_nassr_cr7_a_secco_nella_corsa_ai_1000/",
@@ -714,6 +716,18 @@
       "punteggio": -80,
       "pubblicato": "2027-01-01T18:36:22+00:00",
       "squadra": "Al Hilal"
+    },
+    {
+      "id": "a63c739332",
+      "titolo": "I segnali che l'Everton PUÒ ribaltare la sua stagione dopo il pari con il Manchester City e perché dovrebbe essere un modello per un futuro migliore sotto la guida di David Moyes dopo il tracollo con il Sunderland, scrive LEWIS STEELE",
+      "url": "https://www.dailymail.com/sport/football/article-16396215/The-signs-Everton-turn-season-draw-Man-City-shoulf-blueprint-brighter-future-David-Moyes-Sunderland-debacle-writes-LEWIS-STEELE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "LEWIS STEELE: David Moyes e soci si sono dovuti accontentare di un pareggio che lui e la maggior parte dei tifosi di casa avrebbero accettato a occhi chiusi prima che l'arbitro fischiasse l'inizio della partita.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -80,
+      "pubblicato": "2026-12-30T16:23:04+00:00",
+      "squadra": "Everton"
     },
     {
       "id": "fee434a31e",
@@ -750,6 +764,18 @@
       "punteggio": -130,
       "pubblicato": "2027-01-01T11:19:45+00:00",
       "squadra": "AS Roma"
+    },
+    {
+      "id": "24a36b9ad4",
+      "titolo": "RIATH AL-SAMARRAI: La carriera di Phil Foden al Manchester City si sta arenando. È ora che cerchi nuovi orizzonti per ritrovare la vecchia magia e, da quanto mi risulta, c'è l'interesse del Bayern Monaco",
+      "url": "https://www.dailymail.com/sport/football/article-16404099/RIATH-AL-SAMARRAI-Phil-Foden-Man-City-Bayern-Munich.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "RIATH AL-SAMARRAI: Ecco un augurio complesso per il 2027: liberate Phil Foden. Se il nuovo anno offre nuovi inizi, chi tra i nostri ormai rari fuoriclasse creativi ne ha più bisogno?",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -170,
+      "pubblicato": "2027-01-02T02:00:46+00:00",
+      "squadra": "Man City"
     },
     {
       "id": "edbc803176",
@@ -812,28 +838,16 @@
       "squadra": "Man Utd"
     },
     {
-      "id": "da2939d105",
-      "titolo": "Onuoha: Man City-Tottenham è da vincere a tutti i costi per la squadra di Maresca",
-      "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
-      "estratto": "Nedum Onuoha presenta la sfida di Premier League tra Manchester City e Tottenham.",
+      "id": "a624170ff0",
+      "titolo": "Voci di mercato, notizie: Barcellona e Manchester United puntano su Vangelis Pavlidis del Benfica",
+      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+      "estratto": "L'attaccante del Benfica Vangelis Pavlidis è monitorato da Barcellona, Manchester United e Tottenham Hotspur. Transfer Talk ha le ultime novità.",
       "fonte": "ESPN",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -200,
-      "pubblicato": "2027-01-01T23:28:02+00:00",
-      "squadra": "Man City"
-    },
-    {
-      "id": "f65660e823",
-      "titolo": "Il Leeds batte l'Everton 3-1 e aggancia il Liverpool: decisivo Okafor",
-      "url": "https://www.corrieredellosport.it/news/calcio/calcio-estero/premier-league/2027/01/01-153619070/il_leeds_batte_l_everton_3-1_e_aggancia_il_liverpool_decisivo_okafor/",
-      "estratto": "L'ex attaccante del Milan a segno nell'anticipo della 19esima giornata di campionato",
-      "fonte": "Corriere dello Sport",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2027-01-01T21:59:29+00:00",
-      "squadra": "Leeds"
+      "pubblicato": "2027-01-01T22:27:35+00:00",
+      "squadra": "Barcelona"
     },
     {
       "id": "b0cb57f53f",
@@ -908,28 +922,16 @@
       "squadra": "Newcastle"
     },
     {
-      "id": "e2471ffb18",
-      "titolo": "Conducente di una barca arrestato dopo la morte della stella del calcio Diogenes e del figlioletto, mentre i testimoni sostengono che sia 'fuggito a nuoto' mentre l'atleta e la sua famiglia annegavano",
-      "url": "https://www.dailymail.com/sport/football/article-16402147/boat-driver-arrested-diogenes-death-buzios.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "È stato confermato il decesso del venticinquenne Diogenes Vinicius da Silva nell'incidente al largo della costa di Armação dos Búzios, nello stato di Rio de Janeiro, insieme al figlio di 11 mesi, alla madre e a una tata.",
+      "id": "8829cad77e",
+      "titolo": "LE PAGELLE DI CAPODANNO DELLA PREMIER LEAGUE: il Leeds punta all'Europa e il circo del Man United continua a girare... ma come se la cava il VOSTRO club nel nostro bilancio di fine anno?",
+      "url": "https://www.dailymail.com/sport/football/article-16403589/Leeds-Europe-Newcastle-Man-United-circus-Premier-League-New-Year-report-cards.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Daily Mail Sport presenta i propri voti sul rendimento offerto finora dalle squadre di Premier League in questa stagione, in vista del nuovo anno.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-30T19:20:39+00:00",
-      "squadra": "Barcelona"
-    },
-    {
-      "id": "a63c739332",
-      "titolo": "I segnali che l'Everton PUÒ ribaltare la sua stagione dopo il pari con il Manchester City e perché dovrebbe essere un modello per un futuro migliore sotto la guida di David Moyes dopo il tracollo con il Sunderland, scrive LEWIS STEELE",
-      "url": "https://www.dailymail.com/sport/football/article-16396215/The-signs-Everton-turn-season-draw-Man-City-shoulf-blueprint-brighter-future-David-Moyes-Sunderland-debacle-writes-LEWIS-STEELE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "LEWIS STEELE: David Moyes e soci si sono dovuti accontentare di un pareggio che lui e la maggior parte dei tifosi di casa avrebbero accettato a occhi chiusi prima che l'arbitro fischiasse l'inizio della partita.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -200,
-      "pubblicato": "2026-12-30T16:23:04+00:00",
-      "squadra": "Everton"
+      "punteggio": -280,
+      "pubblicato": "2026-12-31T22:05:31+00:00",
+      "squadra": "Leeds"
     },
     {
       "id": "45e0bba165",
@@ -1004,6 +1006,18 @@
       "squadra": "Napoli"
     },
     {
+      "id": "da2939d105",
+      "titolo": "Onuoha: Man City-Tottenham è da vincere a tutti i costi per la squadra di Maresca",
+      "url": "https://www.espn.com/video/clip/_/id/50941311/man-city-vs-tottenham-win-maresca-side",
+      "estratto": "Nedum Onuoha presenta la sfida di Premier League tra Manchester City e Tottenham.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -400,
+      "pubblicato": "2027-01-01T23:28:02+00:00",
+      "squadra": "Man City"
+    },
+    {
       "id": "92969662d3",
       "titolo": "\"Non sono niente\", \"bambinoni\" e \"dito medio al club\": le feroci critiche delle leggende del Man United Gary Neville, Roy Keane e Wayne Rooney che hanno \"stroncato\" le stelle di Mauricio Pochettino",
       "url": "https://www.dailymail.com/sport/football/article-16405701/brutal-criticism-Man-United-legends-Gary-Neville-Roy-Keane-Wayne-Rooney-killed-Mauricio-Pochettino-stars.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1040,18 +1054,6 @@
       "squadra": "Chelsea"
     },
     {
-      "id": "5f72da42db",
-      "titolo": "Dalla paura e dalla tensione alla sfida e alla determinazione, Jack Gaughan parla con i tifosi del Manchester City e racconta come il verdetto di colpevolezza li stia lacerando",
-      "url": "https://www.dailymail.com/sport/football/article-16404035/Man-City-guilty-verdict-fans.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Richard Burns ha 38 anni. Follemente innamorato del Manchester City, proprio come il suo bambino di sei anni. Il piccolo Burns è un appassionato di Erling Haaland. È la loro passione, li unisce ancora di più. Una passione che ora non è più così facil",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -400,
-      "pubblicato": "2027-01-01T11:19:27+00:00",
-      "squadra": "Man City"
-    },
-    {
       "id": "8176b10321",
       "titolo": "Mikel Arteta si fida dei giovani dell'Arsenal? Il caso Lewis-Skelly offre indizi",
       "url": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly",
@@ -1076,15 +1078,27 @@
       "squadra": "Real Madrid"
     },
     {
-      "id": "8829cad77e",
-      "titolo": "LE PAGELLE DI CAPODANNO DELLA PREMIER LEAGUE: il Leeds punta all'Europa e il circo del Man United continua a girare... ma come se la cava il VOSTRO club nel nostro bilancio di fine anno?",
-      "url": "https://www.dailymail.com/sport/football/article-16403589/Leeds-Europe-Newcastle-Man-United-circus-Premier-League-New-Year-report-cards.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Daily Mail Sport presenta i propri voti sul rendimento offerto finora dalle squadre di Premier League in questa stagione, in vista del nuovo anno.",
+      "id": "e2471ffb18",
+      "titolo": "Conducente di una barca arrestato dopo la morte della stella del calcio Diogenes e del figlioletto, mentre i testimoni sostengono che sia 'fuggito a nuoto' mentre l'atleta e la sua famiglia annegavano",
+      "url": "https://www.dailymail.com/sport/football/article-16402147/boat-driver-arrested-diogenes-death-buzios.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "È stato confermato il decesso del venticinquenne Diogenes Vinicius da Silva nell'incidente al largo della costa di Armação dos Búzios, nello stato di Rio de Janeiro, insieme al figlio di 11 mesi, alla madre e a una tata.",
       "fonte": "Daily Mail",
       "serie": "Estero",
       "citazione": false,
       "punteggio": -400,
-      "pubblicato": "2026-12-31T22:05:31+00:00",
+      "pubblicato": "2026-12-30T19:20:39+00:00",
+      "squadra": "Barcelona"
+    },
+    {
+      "id": "7136e6a81d",
+      "titolo": "Daniel Farke firma un nuovo contratto con il Leeds United nelle zone alte della classifica",
+      "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
+      "estratto": "Il tecnico del Leeds United Daniel Farke ha firmato un nuovo contratto fino all'estate del 2029.",
+      "fonte": "ESPN",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -480,
+      "pubblicato": "2026-12-31T14:11:10+00:00",
       "squadra": "Leeds"
     },
     {
@@ -1160,6 +1174,18 @@
       "squadra": "Man Utd"
     },
     {
+      "id": "5f72da42db",
+      "titolo": "Dalla paura e dalla tensione alla sfida e alla determinazione, Jack Gaughan parla con i tifosi del Manchester City e racconta come il verdetto di colpevolezza li stia lacerando",
+      "url": "https://www.dailymail.com/sport/football/article-16404035/Man-City-guilty-verdict-fans.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Richard Burns ha 38 anni. Follemente innamorato del Manchester City, proprio come il suo bambino di sei anni. Il piccolo Burns è un appassionato di Erling Haaland. È la loro passione, li unisce ancora di più. Una passione che ora non è più così facil",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -600,
+      "pubblicato": "2027-01-01T11:19:27+00:00",
+      "squadra": "Man City"
+    },
+    {
       "id": "5deb8d4e2b",
       "titolo": "Dove si posizionerà Chizaram Ezenwata del Chelsea tra i wonderkid nigeriani della Premier League?",
       "url": "https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids",
@@ -1194,30 +1220,6 @@
       "punteggio": -600,
       "pubblicato": "2026-12-31T20:02:59+00:00",
       "squadra": "Liverpool"
-    },
-    {
-      "id": "7136e6a81d",
-      "titolo": "Daniel Farke firma un nuovo contratto con il Leeds United nelle zone alte della classifica",
-      "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
-      "estratto": "Il tecnico del Leeds United Daniel Farke ha firmato un nuovo contratto fino all'estate del 2029.",
-      "fonte": "ESPN",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -600,
-      "pubblicato": "2026-12-31T14:11:10+00:00",
-      "squadra": "Leeds"
-    },
-    {
-      "id": "b802104967",
-      "titolo": "Cosa sta frustrando Enzo Maresca al Manchester City: scambi \"franchi\" con due dei suoi giocatori negli spogliatoi, dubbi sul futuro di Rayan Cherki e la richiesta di dare di più alle stelle in difficoltà, rivelato da JACK GAUGHAN",
-      "url": "https://www.dailymail.com/sport/football/article-16396217/Whats-frustrating-Enzo-Maresca-Man-City-Frank-exchanges-two-players-dressing-room-doubts-Rayan-Cherkis-future-demanding-struggling-stars-revealed-JACK-GAUGHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "JACK GAUGHAN DAL HILL DICKINSON STADIUM: Lasciando da parte tattiche e stili, forse l'aspetto più difficile dei primi sei mesi alla guida di giocatori della qualità del Manchester City è la gestione dei rapporti.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": true,
-      "punteggio": -600,
-      "pubblicato": "2026-12-31T09:31:52+00:00",
-      "squadra": "Man City"
     },
     {
       "id": "e1343266d1",
@@ -1292,6 +1294,18 @@
       "squadra": "Chelsea"
     },
     {
+      "id": "b802104967",
+      "titolo": "Cosa sta frustrando Enzo Maresca al Manchester City: scambi \"franchi\" con due dei suoi giocatori negli spogliatoi, dubbi sul futuro di Rayan Cherki e la richiesta di dare di più alle stelle in difficoltà, rivelato da JACK GAUGHAN",
+      "url": "https://www.dailymail.com/sport/football/article-16396217/Whats-frustrating-Enzo-Maresca-Man-City-Frank-exchanges-two-players-dressing-room-doubts-Rayan-Cherkis-future-demanding-struggling-stars-revealed-JACK-GAUGHAN.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "JACK GAUGHAN DAL HILL DICKINSON STADIUM: Lasciando da parte tattiche e stili, forse l'aspetto più difficile dei primi sei mesi alla guida di giocatori della qualità del Manchester City è la gestione dei rapporti.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": true,
+      "punteggio": -800,
+      "pubblicato": "2026-12-31T09:31:52+00:00",
+      "squadra": "Man City"
+    },
+    {
       "id": "18086e2549",
       "titolo": "Il Liverpool barcolla prima che l'espulsione folle di Tyrone Mings dia il via alla spettacolare ecatombe dell'Aston Villa: i Reds chiudono l'anno con una straordinaria rimonta per 5-2, scrive LEWIS STEELE",
       "url": "https://www.dailymail.com/sport/football/article-16396243/Liverpool-Tyrone-Mings.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1302,18 +1316,6 @@
       "punteggio": -800,
       "pubblicato": "2026-12-31T00:13:36+00:00",
       "squadra": "Liverpool"
-    },
-    {
-      "id": "c53ee22d03",
-      "titolo": "'Mi sarei fatto espellere per questo!': James Tarkowski sbotta dopo essere stato colpito da una gomitata di Erling Haaland prima che la stella del Manchester City strappi la fascia di capitano al giocatore dell'Everton in una battaglia d'altri tempi",
-      "url": "https://www.dailymail.com/sport/football/article-16400625/James-Tarkowski-fumes-Erling-Haaland-avoids-red-card-despite-elbow-Everton-star.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "estratto": "Sarà anche stata una serata povera di qualità e spettacolo al Hill Dickinson Stadium, ma non è certo mancata la tensione tra Erling Haaland e James Tarkowski.",
-      "fonte": "Daily Mail",
-      "serie": "Estero",
-      "citazione": false,
-      "punteggio": -800,
-      "pubblicato": "2026-12-30T15:26:52+00:00",
-      "squadra": "Man City"
     },
     {
       "id": "b5309ea587",
@@ -1374,6 +1376,18 @@
       "punteggio": -1000,
       "pubblicato": "2026-12-30T23:05:40+00:00",
       "squadra": "Chelsea"
+    },
+    {
+      "id": "c53ee22d03",
+      "titolo": "'Mi sarei fatto espellere per questo!': James Tarkowski sbotta dopo essere stato colpito da una gomitata di Erling Haaland prima che la stella del Manchester City strappi la fascia di capitano al giocatore dell'Everton in una battaglia d'altri tempi",
+      "url": "https://www.dailymail.com/sport/football/article-16400625/James-Tarkowski-fumes-Erling-Haaland-avoids-red-card-despite-elbow-Everton-star.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "estratto": "Sarà anche stata una serata povera di qualità e spettacolo al Hill Dickinson Stadium, ma non è certo mancata la tensione tra Erling Haaland e James Tarkowski.",
+      "fonte": "Daily Mail",
+      "serie": "Estero",
+      "citazione": false,
+      "punteggio": -1000,
+      "pubblicato": "2026-12-30T15:26:52+00:00",
+      "squadra": "Man City"
     },
     {
       "id": "b4232364ae",
