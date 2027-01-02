@@ -1,5 +1,5 @@
-import { fetchJSON, esc, montaPagina, logoLega } from "./common.js?v=22";
-import { errore, stemma, foto, param, indiceSquadre, fileLega , caricaFoto, paginaFoto } from "./schede.js?v=21";
+import { fetchJSON, esc, montaPagina, nomeIt, logoLega } from "./common.js?v=24";
+import { errore, stemma, foto, param, indiceSquadre, fileLega , caricaFoto, paginaFoto } from "./schede.js?v=24";
 
 montaPagina("squadre.html");
 const box = document.getElementById("contenuto-squadre"), cerca = document.getElementById("cerca"), intro = document.getElementById("intro");
@@ -32,7 +32,7 @@ async function squadreDi(lega) {
   const squadre = [...per.values()].sort((a, b) => a.nome.localeCompare(b.nome, "it"));
   box.innerHTML = `<p><a class="indietro" href="squadre.html">← Tutti i campionati</a></p>
     <h2 class="titolo-lega">${info ? logoLega(info) : ""}<span>${esc(info?.nome || f.nome)}</span></h2>
-    <div class="carte carte-lega">${squadre.map((t) => cartaSquadra(t.id, t.breve || t.nome, t.logo)).join("")}</div>`;
+    <div class="carte carte-lega">${squadre.map((t) => cartaSquadra(t.id, nomeIt(t), t.logo)).join("")}</div>`;
 }
 
 // ---------- ricerca: squadre subito, giocatori dall'indice (si scarica solo se cerchi) ----------

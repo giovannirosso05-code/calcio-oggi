@@ -22,8 +22,8 @@
 <link rel="canonical" href="https://giovannirosso05-code.github.io/calcio-oggi/index.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=23">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=24">
 <script>try{var t=localStorage.getItem("tema");if(t!=="chiaro"&&t!=="scuro")t=matchMedia("(prefers-color-scheme: dark)").matches?"scuro":"chiaro";document.documentElement.dataset.tema=t}catch(e){document.documentElement.dataset.tema="chiaro"}</script>
 </head>
 <body>
@@ -34,19 +34,18 @@
   <div class="home-layout">
     <section class="hero home-hero">
       <h1>Tutto il <span class="accent">calcio</span> di oggi, in italiano</h1>
-      <p>Partite del giorno, risultati, classifiche e notizie. Dati aggiornati, mai quote né pronostici.</p>
-      <div class="agg" id="agg"></div>
-      <div class="stat-strip" id="stat-strip"></div>
+      <p><span id="conteggio"></span> <span id="agg"></span></p>
+      <div id="big" hidden></div>
     </section>
     <aside class="home-aside">
       <div class="widget">
-        <div class="widget-titolo">🏆 Serie A</div>
+        <div class="widget-titolo">Serie A</div>
         <div id="mini-serie-a" data-carica></div>
         <a class="widget-tutti" href="classifiche.html">Classifiche complete →</a>
       </div>
       <div class="widget">
-        <div class="widget-titolo">📰 Ultime notizie</div>
-        <div id="mini-notizie" data-carica style="padding:0 16px 4px"></div>
+        <div class="widget-titolo">Ultime notizie</div>
+        <div id="mini-notizie" class="mini" data-carica style="padding:0 16px"></div>
         <a class="widget-tutti" href="notizie.html">Tutte le notizie →</a>
       </div>
     </aside>
@@ -64,6 +63,6 @@
 </div>
 </main>
 <footer id="site-footer" class="site-footer"></footer>
-<script type="module" src="js/home.js?v=22"></script>
+<script type="module" src="js/home.js?v=24"></script>
 </body>
 </html>

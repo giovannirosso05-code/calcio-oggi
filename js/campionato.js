@@ -1,5 +1,5 @@
-import { fetchJSON, esc, montaPagina, logoLega, elencoPerLega, giornoRoma, oggiRoma, tabellaClassifica } from "./common.js?v=22";
-import { errore, stemma, param, indiceSquadre, fileLega } from "./schede.js?v=21";
+import { fetchJSON, esc, montaPagina, nomeIt, logoLega, elencoPerLega, giornoRoma, oggiRoma, tabellaClassifica } from "./common.js?v=24";
+import { errore, stemma, param, indiceSquadre, fileLega } from "./schede.js?v=24";
 
 montaPagina("squadre.html");
 const box = document.getElementById("campionato"), lega = param("lega");
@@ -28,7 +28,7 @@ const dataEt = (g) => new Intl.DateTimeFormat("it-IT", { timeZone: "UTC", weekda
       return giorni.map((g) => `<h2 class="section-title"><span>${esc(g === oggi ? "Oggi" : dataEt(g))}</span></h2>${elencoPerLega(sue.filter((p) => giornoRoma(p.data) === g), pa.leghe)}`).join("");
     },
     classifica: () => classifica.gruppi.map((g) => `${classifica.gruppi.length > 1 || /phase|girone|group/i.test(g.nome) ? `<h2 class="section-title"><span>${esc(g.nome)}</span></h2>` : ""}${tabellaClassifica(g)}`).join(""),
-    squadre: () => `<div class="carte carte-lega">${[...squadre.values()].sort((a, b) => a.nome.localeCompare(b.nome, "it")).map((t) => `<a class="carta-lega" href="squadra.html?id=${encodeURIComponent(t.id)}">${stemma(t.logo, 56)}<span>${esc(t.breve || t.nome)}</span></a>`).join("")}</div>`,
+    squadre: () => `<div class="carte carte-lega">${[...squadre.values()].sort((a, b) => a.nome.localeCompare(b.nome, "it")).map((t) => `<a class="carta-lega" href="squadra.html?id=${encodeURIComponent(t.id)}">${stemma(t.logo, 56)}<span>${esc(nomeIt(t))}</span></a>`).join("")}</div>`,
   };
   const disegna = () => {
     box.innerHTML = `<h2 class="titolo-lega">${logoLega(info)}<span>${esc(info.nome)}</span></h2>

@@ -53,23 +53,16 @@ export function messaggioErrore(el) {
 
 // ---------- Scheda partita ----------
 // nomi all'italiana (ESPN usa l'inglese): solo quelli sicuri
-const NOMI_IT = { "Inter Milan": "Inter", "AS Roma": "Roma", "Saudi Arabia": "Arabia Saudita", "Sudtirol": "Südtirol", "Mumbai City ": "Mumbai City" };
-const nomeIt = (s) => { const n = s.breve || s.nome; return NOMI_IT[n] || n; };
+const NOMI_IT = { "Internazionale": "Inter", "Inter Milan": "Inter", "AS Roma": "Roma", "Saudi Arabia": "Arabia Saudita", "Sudtirol": "Südtirol", "Mumbai City ": "Mumbai City" };
+export const nomeIt = (s) => { const n = s.breve || s.nome; return NOMI_IT[n] || n; };
 const logoSq = (s) => (s.logo ? `<img src="${esc(s.logo)}" alt="" loading="lazy" width="22" height="22">` : `<span class="logo-sq-vuoto"></span>`);
 
-function colonnaStato(p) {
-  if (p.stato === "in") return `<div class="p-stato"><b>${esc(p.minuto || "LIVE")}</b>in corso</div>`;
-  const sospesa = sospensione(p);
-  if (sospesa) return `<div class="p-stato"><b>${sospesa}</b>${esc(giornoLabel(p.data))}</div>`;
-  if (p.stato === "post") return `<div class="p-stato"><b>FINE</b>${esc(giornoLabel(p.data))}</div>`;
-  return `<div class="p-stato"><b>${esc(oraRoma(p.data))}</b>${esc(giornoLabel(p.data))}</div>`;
-}
 // partita che non si è giocata (ESPN la dà "post" ma con dettaglio Canceled/Postponed/Abandoned…)
-function sospensione(p) {
+export function sospensione(p) {
   const d = String(p.dettaglio || "").toLowerCase();
-  if (/cancel/.test(d)) return "ANNULLATA";
-  if (/postpon|delay/.test(d)) return "RINVIATA";
-  if (/abandon|suspend/.test(d)) return "SOSPESA";
+  if (/cancel/.test(d)) return "annullata";
+  if (/postpon|delay/.test(d)) return "rinviata";
+  if (/abandon|suspend/.test(d)) return "sospesa";
   return "";
 }
 function giornoLabel(iso) {
@@ -80,57 +73,69 @@ function giornoLabel(iso) {
   return new Intl.DateTimeFormat("it-IT", { timeZone: FUSO, day: "numeric", month: "short" }).format(new Date(iso));
 }
 
-function marcatori(p) {
+export function marcatori(p) {
   if (!p.gol?.length) return "";
-  const nome = (g) => `<span class="mg"><i>⚽</i><b>${esc(g.marcatore)}</b> <small>${esc(g.minuto)}${g.rigore ? " rig." : ""}${g.autogol ? " aut." : ""}</small></span>`;
-  // i gol sono divisi per squadra: a sinistra quelli della squadra di casa, a destra quelli dell'ospite (l'autogol conta per l'avversario, ESPN lo assegna già così)
+  // un marcatore per riga, con tutti i suoi minuti: "Servais 15', 23' rig."
+  const righe = (lista) => {
+    const per = new Map();
+    lista.forEach((g) => { const m = `${esc(g.minuto)}${g.rigore ? " rig." : ""}${g.autogol ? " aut." : ""}`; per.set(g.marcatore, [...(per.get(g.marcatore) || []), m]); });
+    return [...per].map(([nome, min]) => `<span class="mg">${esc(nome)} ${min.map((m, i) => `<small>${m}${i < min.length - 1 ? "," : ""}</small>`).join(" ")}</span>`).join("");
+  };
+  // i gol sono divisi per squadra (l'autogol conta per l'avversario, ESPN lo assegna già così)
   const di = (s) => p.gol.filter((g) => String(g.squadra) === String(s.id));
   const l1 = di(p.casa), l2 = di(p.ospite);
-  if (l1.length + l2.length !== p.gol.length) return `<div class="marcatori"><div class="m-col">${p.gol.map(nome).join("")}</div></div>`;
-  return `<div class="marcatori"><div class="m-col">${l1.map(nome).join("")}</div><div class="m-col dx">${l2.map(nome).join("")}</div></div>`;
+  if (l1.length + l2.length !== p.gol.length) return `<div class="marcatori"><div class="m-col">${righe(p.gol)}</div></div>`;
+  return `<div class="marcatori"><div class="m-col">${righe(l1)}</div><div class="m-col">${righe(l2)}</div></div>`;
 }
 
-// nome della squadra: porta alla sua scheda (sopra il link della partita)
-const nomeSq = (s) => (s.id ? `<a class="nome-sq" href="squadra.html?id=${encodeURIComponent(s.id)}">${esc(nomeIt(s))}</a>` : `<span>${esc(nomeIt(s))}</span>`);
 
 // stemma + nome insieme: cliccando su uno dei due si apre la rosa della squadra
 const sqLink = (s) => (s.id ? `<a class="nome-sq sq-link" href="squadra.html?id=${encodeURIComponent(s.id)}">${logoSq(s)}<span>${esc(nomeIt(s))}</span></a>` : `${logoSq(s)}<span>${esc(nomeIt(s))}</span>`);
 
-export function cardPartita(p, senzaOra = false) {
-  const nascondi = senzaOra && p.stato === "pre";   // l'orario è già nell'etichetta della fascia
+// quello che sta al centro della riga: orario, punteggio o motivo per cui non si è giocata
+export function centroPartita(p) {
+  const stop = sospensione(p);
+  if (stop) return { testo: "–", sotto: stop };
+  if (p.stato === "pre") return { testo: oraRoma(p.data), sotto: "" };
+  const testo = `${p.casa.gol ?? 0}–${p.ospite.gol ?? 0}`;
+  if (p.stato === "in") return { testo, sotto: p.minuto || "in corso" };
+  return { testo, sotto: p.casa.rigori != null && p.ospite.rigori != null ? `${p.casa.rigori}–${p.ospite.rigori} ai rigori` : "finita" };
+}
+
+// Riga partita: casa | orario o punteggio | ospite. conGiorno aggiunge "ieri", "domani", "4 gen"…
+export function cardPartita(p, conGiorno = true) {
   const { casa, ospite } = p;
-  const gol = p.stato === "pre" || sospensione(p) ? ["", ""] : [casa.gol ?? 0, ospite.gol ?? 0];
+  const c = centroPartita(p);
+  const giorno = conGiorno && p.stato !== "in" ? giornoLabel(p.data) : "";
+  const sotto = giorno ? (c.sotto && c.sotto !== "finita" ? `${c.sotto}, ${giorno}` : giorno) : c.sotto;
   const vince = (s) => (p.stato === "post" && s.vince ? " vince" : "");
-  return `<div class="partita${p.stato === "in" ? " live" : ""}${nascondi ? " senza-stato" : ""}">
-    ${nascondi ? "" : colonnaStato(p)}
-    <div class="p-squadre">
-      <div class="p-sq${vince(casa)}">${sqLink(casa)}</div>
-      <div class="p-sq${vince(ospite)}">${sqLink(ospite)}</div>
-    </div>
-    <div class="p-gol"><b>${gol[0]}</b><b>${gol[1]}</b></div>
-    ${casa.rigori != null && ospite.rigori != null && p.stato !== "pre" ? `<div class="p-rigori">ai rigori ${casa.rigori}-${ospite.rigori}</div>` : ""}
+  return `<div class="partita${p.stato === "in" ? " live" : ""}">
+    <div class="p-sq${vince(casa)}">${sqLink(casa)}</div>
+    <div class="p-centro${p.stato === "pre" ? " ora" : ""}"><b>${esc(c.testo)}</b>${sotto ? `<small>${esc(sotto)}</small>` : ""}</div>
+    <div class="p-sq${vince(ospite)}">${sqLink(ospite)}</div>
     ${p.stato !== "pre" ? marcatori(p) : ""}
     ${p.id && p.lega ? `<a class="partita-link" href="partita.html?id=${encodeURIComponent(p.id)}&lega=${encodeURIComponent(p.lega)}" aria-label="${esc(casa.nome)} – ${esc(ospite.nome)}: formazioni e cronaca"></a>` : ""}
   </div>`;
 }
 
-// Elenco raggruppato per competizione (ordine: quello di data/partite.json)
-export function elencoPerLega(partite, leghe) {
+// Elenco raggruppato per competizione (ordine: quello di data/partite.json): un foglio per campionato, righe in ordine d'orario
+export function elencoPerLega(partite, leghe, { conGiorno = false, colonne = false } = {}) {
   const ordine = new Map(leghe.map((l, i) => [l.id, i]));
-  const nomi = new Map(leghe.map((l) => [l.id, l.nome]));
+  const info = new Map(leghe.map((l) => [l.id, l]));
   const gruppi = new Map();
   [...partite].sort((a, b) => (ordine.get(a.lega) - ordine.get(b.lega)) || (a.data < b.data ? -1 : 1)).forEach((p) => {
     if (!gruppi.has(p.lega)) gruppi.set(p.lega, []);
     gruppi.get(p.lega).push(p);
   });
-  // dentro ogni competizione le partite sono divise per fascia d'orario (se ce n'è più di una)
-  const fasce = (lista) => {
-    const per = new Map();
-    lista.forEach((p) => { const o = oraRoma(p.data); if (!per.has(o)) per.set(o, []); per.get(o).push(p); });
-    if (per.size < 2) return `<div class="griglia-partite">${lista.map(cardPartita).join("")}</div>`;
-    return [...per].map(([ora, l]) => `<div class="fascia"><span>ore ${esc(ora)}</span></div><div class="griglia-partite">${l.map((p) => cardPartita(p, true)).join("")}</div>`).join("");
-  };
-  return [...gruppi].map(([id, lista]) => `<div class="gruppo-lega"><div class="lega-nome">${esc(nomi.get(id) || id)}</div>${fasce(lista)}</div>`).join("");
+  const fogli = [...gruppi].map(([id, lista], i) => ({
+    peso: 1 + lista.reduce((n, p) => n + 1 + (p.stato !== "pre" ? (p.gol?.length || 0) * .25 : 0), 0),
+    html: `<section class="gruppo-lega" style="order:${i}"><a class="lega-nome" href="campionato.html?lega=${encodeURIComponent(id)}">${logoLega(info.get(id))}<span>${esc(info.get(id)?.nome || id)}</span></a>${lista.map((p) => cardPartita(p, conGiorno)).join("")}</section>`,
+  }));
+  if (!colonne || fogli.length < 2) return fogli.map((f) => f.html).join("");
+  // schermo largo: due colonne riempite alla pari; su telefono tornano una sola, nell'ordine giusto
+  const col = [{ n: 0, h: "" }, { n: 0, h: "" }];
+  fogli.forEach((f) => { const c = col[1].n < col[0].n ? col[1] : col[0]; c.n += f.peso; c.h += f.html; });
+  return `<div class="due-fogli"><div>${col[0].h}</div><div>${col[1].h}</div></div>`;
 }
 
 // ---------- Dati partite con aggiornamento in diretta da ESPN ----------

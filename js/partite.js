@@ -1,4 +1,4 @@
-import { fetchJSON, logoLega, esc, montaPagina, partiteLive, giornoRoma, oggiRoma, dataSolo, spostaGiorno, elencoPerLega, messaggioErrore } from "./common.js?v=22";
+import { fetchJSON, logoLega, esc, montaPagina, partiteLive, giornoRoma, oggiRoma, dataSolo, spostaGiorno, elencoPerLega, messaggioErrore } from "./common.js?v=24";
 
 montaPagina("partite.html");
 
@@ -67,7 +67,7 @@ function disegna(oggi, minimo, massimo) {
   document.getElementById("filtri").innerHTML = opzioni.map(([v, t, lg]) => `<button type="button" class="pill" data-f="${esc(v)}" aria-pressed="${v === stato.lega}">${lg || ""}<span>${esc(t)}</span></button>`).join("");
 
   const lista = delGiorno.filter((p) => stato.lega === "tutte" || p.lega === stato.lega);
-  document.getElementById("elenco").innerHTML = lista.length ? elencoPerLega(lista, leghe) : `<div class="vuoto">Nessuna partita trovata in questo giorno.</div>`;
+  document.getElementById("elenco").innerHTML = lista.length ? elencoPerLega(lista, leghe, { colonne: true }) : `<div class="vuoto">Nessuna partita trovata in questo giorno.</div>`;
 }
 
 let ridisegna = () => {};

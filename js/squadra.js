@@ -1,5 +1,5 @@
-import { fetchJSON, esc, montaPagina, cardPartita } from "./common.js?v=22";
-import { param, errore, stemma, foto, RUOLI, ORDINE_RUOLI, RUOLO_CODICE, nazione, trovaSquadra , caricaFoto, paginaFoto } from "./schede.js?v=21";
+import { fetchJSON, esc, montaPagina, nomeIt, cardPartita } from "./common.js?v=24";
+import { param, errore, stemma, foto, RUOLI, ORDINE_RUOLI, RUOLO_CODICE, nazione, trovaSquadra , caricaFoto, paginaFoto } from "./schede.js?v=24";
 
 montaPagina("squadre.html");
 const box = document.getElementById("scheda"), id = param("id");
@@ -22,7 +22,7 @@ const box = document.getElementById("scheda"), id = param("id");
     for (const g of c.gruppi) { const r = g.righe.find((x) => String(x.squadra.id) === String(id)); if (r) posizione = `${r.pos}° in ${c.nome} · ${r.pt} punti`; }
   }
   const testa = `<div class="scheda-testa" style="--col:${t.colore ? "#" + esc(t.colore) : "var(--accento)"}">${stemma(t.logo, 88)}
-    <div><h1>${esc(t.nome)}</h1>${posizione ? `<p>${esc(posizione)}</p>` : ""}</div></div>`;
+    <div><h1>${esc(nomeIt(t))}</h1>${posizione ? `<p>${esc(posizione)}</p>` : ""}</div></div>`;
 
   // scheda del club: solo i dati che Wikidata conferma (niente campo = dato non trovato, non inventato)
   const datiClub = [["Fondazione", club.fondazione], ["Città", club.citta], ["Stadio", club.stadio], ["Allenatore", allenatore], ["Giocatori in rosa", t.giocatori.length || ""]].filter(([, v]) => v);
