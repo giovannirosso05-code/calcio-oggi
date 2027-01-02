@@ -29,9 +29,11 @@ jobs:
         run: python fetch_dati.py
       - name: Formazioni e cronaca delle partite vicine
         run: python fetch_dettagli.py || true
+      - name: Probabili formazioni di Serie A (al massimo una lettura all'ora)
+        run: python fetch_probabili.py || true
       - name: Salva dati
         run: |
           git config user.name "calcio-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/rassegna.json data/rassegna_scartate.json data/traduzioni.json data/partite.json data/classifiche.json data/dettagli.json data/video_ok.json 2>/dev/null || true
+          git add data/rassegna.json data/rassegna_scartate.json data/traduzioni.json data/partite.json data/classifiche.json data/dettagli.json data/probabili.json data/video_ok.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "dati: aggiornamento" && git pull --rebase origin main && git push)

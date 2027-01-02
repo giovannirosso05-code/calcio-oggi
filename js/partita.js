@@ -1,5 +1,5 @@
-import { fetchJSON, esc, montaPagina, nomeIt, centroPartita } from "./common.js?v=25";
-import { param, errore, stemma, linkSquadra, linkGiocatore , caricaFoto, paginaFoto } from "./schede.js?v=25";
+import { aggiornatoIl, fetchJSON, esc, montaPagina, nomeIt, centroPartita } from "./common.js?v=26";
+import { param, errore, stemma, linkSquadra, linkGiocatore , caricaFoto, paginaFoto } from "./schede.js?v=26";
 
 montaPagina("partite.html");
 const box = document.getElementById("scheda"), id = param("id");
@@ -28,7 +28,7 @@ function disegna(righe, casa, sq) {
     const x = (casa ? 6 : 94) + (casa ? 1 : -1) * (i * (40 / (n - 1)));            // 6%..46% per la casa, 94%..54% per gli ospiti
     const y0 = ((j + 0.5) / fila.length) * 100;
     const y = casa ? y0 : 100 - y0;                                                  // chi attacca a sinistra ha destra e sinistra invertite
-    return `<a class="gioc ${casa ? "casa" : "ospite"}${p.fuori ? " fuori" : ""}"${p.fuori ? ' title="Espulso nell\'ultima partita: probabilmente squalificato"' : ""} style="--x:${x.toFixed(1)}%;--y:${y.toFixed(1)}%;--yv:${(100 - y).toFixed(1)}%" href="giocatore.html?id=${encodeURIComponent(p.id)}&squadra=${encodeURIComponent(sq)}"><i>${esc(p.num || "")}</i><span>${p.fuori ? "⛔ " : ""}${esc(p.breve || p.nome).replace(/^(\S{1,3}\.) /, '<u class="ini">$1 </u>')}</span>${p.min != null ? `<em class="vp${p.v == null ? " sv" : ""}">${p.v == null ? "S.V." : vt(p.v)}</em>` : ""}</a>`;
+    return `<a class="gioc ${casa ? "casa" : "ospite"}${p.fuori ? " fuori" : ""}"${p.fuori ? ' title="Espulso nell\'ultima partita: probabilmente squalificato"' : ""} style="--x:${x.toFixed(1)}%;--y:${y.toFixed(1)}%;--yv:${(100 - y).toFixed(1)}%" ${p.id ? `href="giocatore.html?id=${encodeURIComponent(p.id)}&squadra=${encodeURIComponent(sq)}"` : ""}><i>${esc(p.num || "")}</i><span>${p.fuori ? "⛔ " : ""}${esc(p.breve || p.nome).replace(/^(\S{1,3}\.) /, '<u class="ini">$1 </u>')}</span>${p.pct && p.pct < 90 ? `<em class="vp dubbio">${p.pct}%</em>` : ""}${p.min != null ? `<em class="vp${p.v == null ? " sv" : ""}">${p.v == null ? "S.V." : vt(p.v)}</em>` : ""}</a>`;
   }).join("")).join("");
 }
 const campoDoppio = (r1, r2, c1, c2) => `<div class="campo-scroll"><div class="campo-o">
@@ -99,7 +99,7 @@ const titolariTesto = (r, sq) => `<ul class="liste">${r.giocatori.filter((p) => 
   const tuttiZero = s1 && s2 && Object.keys(NOMI).every((n) => !Number(s1[n]) && !Number(s2[n]));   // ESPN a volte manda solo zeri: meglio niente che dati falsi
   const stat = righeS.length && !tuttiZero && p.stato !== "pre" ? `<h2 class="section-title"><span>Statistiche</span></h2><div class="confronti">${righeS.join("")}</div>` : "";
 
-  // formazioni: ufficiali se ci sono, altrimenti "probabili" = ultimo undici schierato da ciascuna squadra
+  // formazioni: ufficiali se ci sono, altrimenti le probabili di un sito specializzato (fetch_probabili.py), con fonte e link
   const corr = (await fetchJSON("data/pagella-correzioni.json").catch(() => ({})))[id] || {};
   for (const r of d?.rose || []) for (const g of r.giocatori) if (g.min > 15 && corr[g.id] != null) { g.v = Math.max(4, Math.min(9, Number(corr[g.id]))); g.corretto = true; }
   const uff = d?.rose ? [p.casa, p.ospite].map((s) => d.rose.find((r) => String(r.sq) === String(s.id))) : [];
@@ -112,14 +112,14 @@ const titolariTesto = (r, sq) => `<ul class="liste">${r.giocatori.filter((p) => 
       + (f1 && f2 ? campoDoppio(f1, f2, { id: p.casa.id, modulo: r1.modulo }, { id: p.ospite.id, modulo: r2.modulo }) : `<div class="due-colonne"><div>${titolariTesto(r1, p.casa.id)}</div><div>${titolariTesto(r2, p.ospite.id)}</div></div>`)
       + `<div class="due-colonne"><div><h3 class="sotto">Panchina ${esc(nomeIt(p.casa))}</h3>${elencoPanchina(r1, p.casa.id)}</div><div><h3 class="sotto">Panchina ${esc(nomeIt(p.ospite))}</h3>${elencoPanchina(r2, p.ospite.id)}</div></div>`;
   } else {
-    const pr = [p.casa, p.ospite].map((s) => det?.probabili?.[s.id]);
-    if (p.stato === "pre" && pr[0] && pr[1]) {
-      const f1 = file(pr[0].giocatori, pr[0].modulo), f2 = file(pr[1].giocatori, pr[1].modulo);
-      forma = `<p class="avviso">Formazioni ufficiali non ancora disponibili. Queste sono le <b>probabili</b>, costruite con l'ultimo undici schierato da ciascuna squadra: non sono una previsione degli allenatori e non tengono conto di squalifiche per somma di ammonizioni, infortuni o scelte tecniche. ⛔ = espulso nell'ultima partita, quindi probabilmente squalificato.</p>
-        <div class="forma-testa"><span>${stemma(p.casa.logo, 26)} ${esc(nomeIt(p.casa))} ${pr[0].modulo ? "· " + esc(pr[0].modulo) : ""}</span><span>${esc(nomeIt(p.ospite))} ${pr[1].modulo ? "· " + esc(pr[1].modulo) : ""} ${stemma(p.ospite.logo, 26)}</span></div>`
-        + (f1 && f2 ? campoDoppio(f1, f2, { id: p.casa.id, modulo: pr[0].modulo }, { id: p.ospite.id, modulo: pr[1].modulo }) : `<div class="due-colonne"><div>${titolariTesto(pr[0], p.casa.id)}</div><div>${titolariTesto(pr[1], p.ospite.id)}</div></div>`)
-        + `<p class="tenue piccolo">Ultimo undici: ${esc(nomeIt(p.casa))} (${esc(pr[0].contro)}), ${esc(nomeIt(p.ospite))} (${esc(pr[1].contro)}).</p>`;
-    } else forma = `<div class="vuoto">${p.stato === "pre" ? "Le formazioni vengono pubblicate poco prima del calcio d'inizio." : "Per questa partita non ho le formazioni."}</div>`;
+    const prob = p.stato === "pre" ? await fetchJSON("data/probabili.json").catch(() => null) : null, pr = prob?.partite?.[id];
+    if (pr) {
+      const ballottaggi = (x, s) => `<div><h3 class="sotto">Ballottaggi ${esc(nomeIt(s))}</h3><ul class="ballottaggi">${x.ballottaggi.length ? x.ballottaggi.map((b) => `<li>${esc(b)}</li>`).join("") : "<li>Nessun dubbio segnalato</li>"}</ul></div>`;
+      forma = `<p class="avviso">Le <b>probabili formazioni</b> di <a class="lk" href="${esc(prob.url)}" target="_blank" rel="noopener">${esc(prob.fonte)}</a>, lette ${esc(aggiornatoIl(prob.generato).replace(/^Aggiornato /i, ""))}. In giallo chi è in dubbio, con la percentuale di partire titolare. Le ufficiali arrivano circa un'ora prima della partita.</p>
+        <div class="forma-testa"><span>${stemma(p.casa.logo, 26)} ${esc(nomeIt(p.casa))} · ${esc(pr.casa.modulo)}</span><span>${esc(nomeIt(p.ospite))} · ${esc(pr.ospite.modulo)} ${stemma(p.ospite.logo, 26)}</span></div>`
+        + campoDoppio(pr.casa.righe, pr.ospite.righe, { id: p.casa.id, modulo: pr.casa.modulo }, { id: p.ospite.id, modulo: pr.ospite.modulo })
+        + `<div class="due-colonne">${ballottaggi(pr.casa, p.casa)}${ballottaggi(pr.ospite, p.ospite)}</div>`;
+    } else forma = `<div class="vuoto">${p.stato === "pre" ? "Le formazioni ufficiali arrivano circa un'ora prima del calcio d'inizio. Le probabili ci sono solo per la Serie A." : "Per questa partita non ho le formazioni."}</div>`;
   }
   const voti = d && p.stato === "post" && ha(uff[0]) && ha(uff[1]) ? votiHtml(p, uff[0], uff[1]) : "";
   box.innerHTML = testa + cronaca + stat + `<h2 class="section-title"><span>Formazioni</span></h2>` + forma + voti;

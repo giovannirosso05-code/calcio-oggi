@@ -1,6 +1,6 @@
 // Aiuti per le pagine di squadre, giocatori e partite. I dati arrivano da ESPN direttamente dal browser
 // (le richieste sono aperte a tutti i siti), quindi ogni squadra e ogni giocatore ha la sua scheda senza file da rigenerare.
-import { esc, fetchJSON } from "./common.js?v=25";
+import { stemmaDoppio, esc, fetchJSON } from "./common.js?v=26";
 
 export const API = "https://site.api.espn.com/apis/site/v2/sports/soccer";
 export const WEB = "https://site.web.api.espn.com/apis/common/v3";
@@ -69,7 +69,7 @@ export const linkSquadra = (id, testo) => (id ? `<a class="lk" href="squadra.htm
 export const linkGiocatore = (id, testo, squadra) => (id ? `<a class="lk" href="giocatore.html?id=${encodeURIComponent(id)}${squadra ? "&squadra=" + encodeURIComponent(squadra) : ""}">${testo}</a>` : testo);
 
 export function stemma(logo, dim = 22) {
-  return logo ? `<img src="${esc(logo)}" alt="" width="${dim}" height="${dim}" loading="lazy" style="width:${dim}px;height:${dim}px;object-fit:contain">` : `<span class="logo-sq-vuoto"></span>`;
+  return logo ? stemmaDoppio(logo, dim, `width:${dim}px;height:${dim}px;object-fit:contain`) : `<span class="logo-sq-vuoto"></span>`;
 }
 
 // nomi delle statistiche ESPN in italiano

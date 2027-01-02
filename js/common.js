@@ -55,7 +55,13 @@ export function messaggioErrore(el) {
 // nomi all'italiana (ESPN usa l'inglese): solo quelli sicuri
 const NOMI_IT = { "Internazionale": "Inter", "Inter Milan": "Inter", "AS Roma": "Roma", "Saudi Arabia": "Arabia Saudita", "Sudtirol": "Südtirol", "Mumbai City ": "Mumbai City" };
 export const nomeIt = (s) => { const n = s.breve || s.nome; return NOMI_IT[n] || n; };
-const logoSq = (s) => (s.logo ? `<img src="${esc(s.logo)}" alt="" loading="lazy" width="22" height="22">` : `<span class="logo-sq-vuoto"></span>`);
+// Stemma in due versioni: normale e per fondo scuro (ESPN la pubblica in /500-dark/). Il CSS mostra quella giusta; se la scura non esiste si torna alla normale.
+export const stemmaDoppio = (logo, dim, stile = "") => {
+  const img = (src, classe, extra = "") => `<img class="${classe}" src="${esc(src)}" alt="" width="${dim}" height="${dim}" loading="lazy"${stile ? ` style="${stile}"` : ""}${extra}>`;
+  const scuro = String(logo).replace("/soccer/500/", "/soccer/500-dark/");
+  return scuro === logo ? img(logo, "st") : img(logo, "st st-chiaro") + img(scuro, "st st-scuro", ` data-norm="${esc(logo)}" onerror="this.onerror=null;this.src=this.dataset.norm"`);
+};
+const logoSq = (s) => (s.logo ? stemmaDoppio(s.logo, 22) : `<span class="logo-sq-vuoto"></span>`);
 
 // partita che non si è giocata (ESPN la dà "post" ma con dettaglio Canceled/Postponed/Abandoned…)
 export function sospensione(p) {

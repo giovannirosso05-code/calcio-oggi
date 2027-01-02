@@ -1,5 +1,5 @@
-import { coloreZona, fetchJSON, esc, montaPagina, partiteLive, giornoRoma, oggiRoma, dataLunga, dataBreve, aggiornatoIl, messaggioErrore,
-  elencoPerLega, logoSq, spostaGiorno, nomeIt, sospensione, centroPartita, marcatori } from "./common.js?v=25";
+import { stemmaDoppio, coloreZona, fetchJSON, esc, montaPagina, partiteLive, giornoRoma, oggiRoma, dataLunga, dataBreve, aggiornatoIl, messaggioErrore,
+  elencoPerLega, logoSq, spostaGiorno, nomeIt, sospensione, centroPartita, marcatori } from "./common.js?v=26";
 
 montaPagina("index.html");
 
@@ -32,7 +32,7 @@ function disegnaBig(deOggi, leghe) {
   box.hidden = !p;
   if (!p) return null;
   const c = centroPartita(p);
-  const lato = (s) => { const r = posto(p, s); return `<div class="big-sq">${s.logo ? `<img src="${esc(s.logo)}" alt="" width="76" height="76">` : ""}<b>${esc(nomeIt(s))}</b>${r ? `<small>${r.pos}ª, ${r.pt} ${r.pt === 1 ? "punto" : "punti"}</small>` : ""}</div>`; };
+  const lato = (s) => { const r = posto(p, s); return `<div class="big-sq">${s.logo ? stemmaDoppio(s.logo, 76) : ""}<b>${esc(nomeIt(s))}</b>${r ? `<small>${r.pos}ª, ${r.pt} ${r.pt === 1 ? "punto" : "punti"}</small>` : ""}</div>`; };
   box.innerHTML = `<a class="big${p.stato === "in" ? " live" : ""}" href="partita.html?id=${encodeURIComponent(p.id)}&lega=${encodeURIComponent(p.lega)}">
     <div class="big-lega">${esc(info.get(p.lega).nome)}${p.stadio ? `, ${esc(p.stadio)}` : ""}</div>
     <div class="big-riga">${lato(p.casa)}<div class="big-centro"><b>${esc(c.testo)}</b><small>${esc(c.sotto || "oggi")}</small></div>${lato(p.ospite)}</div>

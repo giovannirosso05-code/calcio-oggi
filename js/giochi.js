@@ -1,4 +1,4 @@
-import { esc, montaPagina } from "./common.js?v=25";
+import { esc, montaPagina } from "./common.js?v=26";
 
 montaPagina("giochi.html");
 

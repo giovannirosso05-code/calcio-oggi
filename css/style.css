@@ -127,7 +127,7 @@ main { flex: 1 0 auto; }
 .big-lega { font-weight: 600; font-size: 15px; color: #cfe6d8; }
 .big-riga { display: grid; grid-template-columns: 1fr minmax(96px, auto) 1fr; align-items: center; gap: 10px; margin: 14px 0 0; }
 .big-sq { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; }
-.big-sq img { width: 76px; height: 76px; padding: 10px; object-fit: contain; background: #fff; border-radius: 50%; }
+.big-sq img { width: 84px; height: 84px; object-fit: contain; }
 .big-sq b { font: 700 clamp(23px, 4.6vw, 34px)/1 var(--font-titoli); overflow-wrap: anywhere; }
 .big-sq small, .big-centro small { font-size: 14px; color: #cfe6d8; }
 .big-centro b { display: block; font: 700 clamp(40px, 8vw, 60px)/1 var(--font-titoli); font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -136,7 +136,7 @@ main { flex: 1 0 auto; }
 .big .marcatori { color: #fff; }
 .big .marcatori small { color: #cfe6d8; }
 .big:hover { box-shadow: 0 0 0 3px var(--accento); }
-@media (max-width: 480px) { .big { padding: 16px 12px 18px; } .big-sq img { width: 62px; height: 62px; } }
+@media (max-width: 480px) { .big { padding: 16px 12px 18px; } .big-sq img { width: 72px; height: 72px; } }
 
 /* ---------- Partite: un foglio per campionato, una riga per partita ---------- */
 .gruppo-lega, .griglia-partite { background: var(--card); border-radius: var(--raggio); overflow: hidden; }
@@ -285,8 +285,9 @@ table.classifica { width: 100%; border-collapse: collapse; font-variant-numeric:
 .cerca { width: 100%; max-width: 420px; padding: 11px 16px; border: 1px solid var(--linea); border-radius: var(--raggio); background: var(--card); color: var(--testo); font: 500 15px var(--font); margin: 4px 0 6px; }
 .indietro { display: inline-block; font-weight: 600; color: var(--tenue); padding: 4px 0; }
 .indietro:hover { color: var(--testo); }
-/* tema scuro: gli stemmi neri (Juventus, Spurs, Lecce…) spariscono sul fondo, quindi un cerchio chiaro dietro */
-:root[data-tema="scuro"] .p-sq img, :root[data-tema="scuro"] .sq-cella img, :root[data-tema="scuro"] .riga-mini img { background: rgba(255,255,255,.92); border-radius: 50%; padding: 2px; }
+/* stemmi: versione per fondo scuro nel tema scuro e, sempre, dove il fondo è scuro anche nel tema chiaro */
+.st-scuro, :root[data-tema="scuro"] .st-chiaro, :is(.big, .forma-testa, .cron-sq header) .st-chiaro { display: none; }
+:root[data-tema="scuro"] .st-scuro, :is(.big, .forma-testa, .cron-sq header) .st-scuro { display: inline; }
 
 /* ---------- schede: squadra, giocatore, partita ---------- */
 .partita-link { position: absolute; inset: 0; border-radius: var(--raggio); z-index: 1; }
@@ -468,3 +469,9 @@ table.classifica { width: 100%; border-collapse: collapse; font-variant-numeric:
 .altre-notizie { justify-self: center; margin: 12px 0 4px; padding: 10px 22px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
+
+/* probabili formazioni */
+.ballottaggi { list-style: none; margin: 8px 0; padding: 10px 14px; background: var(--card); border-radius: var(--raggio); --testo: var(--c-testo); --tenue: var(--c-tenue); color: var(--testo); }
+.ballottaggi li { padding: 4px 0; }
+.gioc em.vp.dubbio { background: #ffc53d; color: #14171c; }
+.avviso .lk { text-decoration: underline; font-weight: 600; }

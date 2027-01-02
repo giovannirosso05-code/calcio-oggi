@@ -1,4 +1,4 @@
-import { fetchJSON, esc, montaPagina, dataBreve, giornoRoma, oggiRoma, spostaGiorno, dataLunga, aggiornatoIl, messaggioErrore } from "./common.js?v=25";
+import { fetchJSON, esc, montaPagina, dataBreve, giornoRoma, oggiRoma, spostaGiorno, dataLunga, aggiornatoIl, messaggioErrore } from "./common.js?v=26";
 
 montaPagina("notizie.html");
 
